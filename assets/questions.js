@@ -522,7 +522,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "马克思主义的世界观和方法论就是辩证唯物主义和历史唯物主义。A、B各取一半，D\"唯物主义\"还包括旧唯物主义，都不准确。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -544,7 +544,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "马克思主义哲学是开放的、不断发展的学说，它的革命变革在于开辟了认识和发展真理的道路。A\"最终完成\"、B\"达到顶峰\"把哲学封闭化，C否认真理的相对性，都是错误的。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -566,7 +566,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "马克思主义创立唯物史观之后，历史领域才出现唯物史观与唯心史观的对立。A、B、C三种对立在马克思主义产生之前早已存在。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -588,7 +588,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "马克思主义哲学的生命力在于它植根于实践并随实践而发展。A把哲学当成\"科学之科学\"，D混淆了哲学与具体科学的共性与个性。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -610,7 +610,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "马克思主义哲学是全部马克思主义学说的理论基础，政治经济学是它的深刻论证，科学社会主义是它的核心和结论。本题问\"理论基础\"，故选B而不是\"核心\"的科学社会主义。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -632,7 +632,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "1848年2月《共产党宣言》发表，标志着马克思主义公开问世。它是世界上第一个无产阶级政党的党纲，也是传播最广的马克思主义著作。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -654,7 +654,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "《德意志意识形态》（1845—1846）第一次比较系统地阐述了历史唯物主义基本原理。《共产党宣言》是公开问世的标志，《资本论》阐述的是剩余价值学说。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -676,7 +676,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "马克思主义理论体系的主体是哲学、政治经济学和科学社会主义，其中科学社会主义处于核心地位，是马克思主义的核心和落脚点。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -698,7 +698,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "1847年马克思、恩格斯把正义者同盟改组为共产主义者同盟，这是第一个国际性的无产阶级政党，《共产党宣言》就是为它起草的纲领。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -720,7 +720,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "马克思、恩格斯创立科学社会主义，根本在于把参加工人运动的社会实践同理论研究结合起来。A、B、C都只是其中一个方面。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -742,7 +742,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "马克思主义生命力的根源在于以实践为基础的科学性与革命性的统一。与时俱进是其理论品质，\"科学性\"单说也不全面。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -764,7 +764,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "人民性是马克思主义的本质属性，科学性、革命性、实践性、发展性是其鲜明特征。本题问\"本质属性\"，故选D。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -786,7 +786,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "马克思一生的两大发现是唯物史观和剩余价值学说，正是这两大发现使社会主义从空想变为科学。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -808,7 +808,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "19世纪空想社会主义的代表人物是圣西门、傅立叶、欧文。A是英国古典政治经济学代表，C是德国古典哲学代表。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -830,7 +830,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "对黑格尔辩证法和费尔巴哈唯物主义都应批判地继承，取其合理内核、去其唯心主义或形而上学杂质。全盘否定与全盘肯定都是形而上学态度。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -852,7 +852,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "马克思主义哲学的直接理论来源是德国古典哲学，即黑格尔的辩证法和费尔巴哈的唯物主义。\"哲学史上所有优秀成果\"过于笼统，不是直接来源。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -874,7 +874,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "《共产党宣言》是马克思、恩格斯为共产主义者同盟起草的党纲，1848年2月发表，是世界上第一个无产阶级政党的纲领。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -896,7 +896,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "《神圣家族》是1844年马克思、恩格斯合作完成的第一部著作，《德意志意识形态》是他们的第二部合作著作。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -918,7 +918,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "中华优秀传统文化是我们党创新理论的\"根\"，马克思主义是\"魂脉\"，二者结合形成新的理论成果。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -940,7 +940,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "马克思主义的鲜明特征是科学性、实践性、人民性和发展性（开放性）。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -1390,7 +1390,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "马克思主义的三大直接理论来源是德国古典哲学、英国古典政治经济学、英法空想社会主义。法国启蒙思想不属于直接理论来源。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -1413,7 +1413,7 @@ window.QUESTION_BANK = [
    0,
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：AB。",
+  "explanation": "马克思主义的科学世界观和方法论就是辩证唯物主义和历史唯物主义。劳动价值论、剩余价值论属于政治经济学的内容，不是世界观方法论本身。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -1436,7 +1436,7 @@ window.QUESTION_BANK = [
    1,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：BD。",
+  "explanation": "19世纪三大工人运动指法国里昂工人两次起义、英国宪章运动、德国西里西亚纺织工人起义。1830年七月革命是资产阶级革命，巴黎公社发生在1871年。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -1460,9 +1460,9 @@ window.QUESTION_BANK = [
    1,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABD。",
-  "quote": "",
-  "page": 0,
+  "explanation": "德国古典哲学只是理论来源而非组成部分；\"马克思主义基本理论\"也不是并列的一项，故只能选哲学、政治经济学、科学社会主义。",
+  "quote": "马克思主义哲学、马克思主义政治经济学和科学社会主义是其三个基本组成部分，它们有机统一并共同构成了马克思主义理论体系的主体内容。",
+  "page": 2,
   "difficulty": 2,
   "source": "mp"
  },
@@ -1483,9 +1483,9 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：CD。",
-  "quote": "",
-  "page": 0,
+  "explanation": "\"两个结合\"指同中国具体实际相结合、同中华优秀传统文化相结合，是马克思主义中国化时代化的基本途径；A、B所讲同各国国情、时代特征结合，不属于这里所指的\"两个结合\"。",
+  "quote": "中国共产党坚持把马克思主义基本原理同中国具体实际相结合、同中华优秀传统文化相结合，不断推进马克思主义中国化时代化。",
+  "page": 47,
   "difficulty": 2,
   "source": "mp"
  },
@@ -1507,7 +1507,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ACD。",
+  "explanation": "中国特色社会主义理论体系是马克思主义中国化时代化的最新成果，是当代中国的马克思主义，具有中国特色、中国风格、中国气派。\"唯一成果\"的说法错误，毛泽东思想等也是中国化成果。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -1531,9 +1531,9 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：BCD。",
-  "quote": "",
-  "page": 0,
+  "explanation": "三大组成部分是哲学、政治经济学、科学社会主义；德国古典哲学只是马克思主义的理论来源，不能算组成部分，故排除A。",
+  "quote": "马克思主义哲学、马克思主义政治经济学和科学社会主义是其三个基本组成部分，它们有机统一并共同构成了马克思主义理论体系的主体内容。",
+  "page": 2,
   "difficulty": 2,
   "source": "mp"
  },
@@ -1555,7 +1555,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "马克思主义的直接理论来源是德国古典哲学、英国古典政治经济学和英法空想社会主义。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -1579,7 +1579,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "德国古典哲学的代表人物是康德、黑格尔和费尔巴哈。笛卡尔是法国唯理论哲学家。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -1603,7 +1603,7 @@ window.QUESTION_BANK = [
    1,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABD。",
+  "explanation": "资产阶级古典政治经济学的代表人物有配第、亚当·斯密、大卫·李嘉图、西斯蒙第等。马尔萨斯被马克思归入庸俗政治经济学。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -1626,7 +1626,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：CD。",
+  "explanation": "马克思、恩格斯最重要的理论贡献是唯物史观和剩余价值学说这两大发现，它们使社会主义由空想变成科学。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -1649,7 +1649,7 @@ window.QUESTION_BANK = [
    0,
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：AB。",
+  "explanation": "马克思主义的根本特性是阶级性和实践性。科学性是它的特征，客观性则不是它独有的。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -1674,7 +1674,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "马克思主义是科学的理论、开放的理论、人民的理论、实践的理论，四者统一于马克思主义理论体系之中。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7278,9 +7278,9 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
-  "quote": "",
-  "page": 0,
+  "explanation": "三大规律各揭示一个方面：对立统一规律揭示源泉和动力，质量互变规律揭示形式和状态，否定之否定规律揭示方向和道路。\"结构和功能\"不是三大规律的内容。",
+  "quote": "对立统一规律揭示了事物普遍联系的根本内容和变化发展的内在动力，从根本上回答了事物为什么会发展的问题。",
+  "page": 43,
   "difficulty": 2,
   "source": "mp"
  },
@@ -7300,9 +7300,9 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
-  "quote": "",
-  "page": 0,
+  "explanation": "命题强调观念来自物质又经过人脑改造：内容客观、形式主观。A抹杀了二者的区别，B把感觉器官当成源泉，D把意识说成了物质。",
+  "quote": "观念的东西不外是移入人的头脑并在人的头脑中改造过的物质的东西而已。",
+  "page": 56,
   "difficulty": 2,
   "source": "mp"
  },
@@ -7322,9 +7322,9 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
-  "quote": "",
-  "page": 0,
+  "explanation": "物质统一性原理落实到实际工作中，就是一切从实际出发、实事求是。\"多样性统一\"\"反对二元论\"只是理论表述，\"承认物质根源性\"是一切唯物主义共有的前提，都不是\"彻底一元论的根本要求\"。",
+  "quote": "一切从实际出发，是世界的物质统一性原理在现实生活中和实际工作中的生动体现，是在坚持和发展中国特色社会主义伟大实践中想问题、办事情的根本立足点。",
+  "page": 40,
   "difficulty": 2,
   "source": "mp"
  },
@@ -7344,7 +7344,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "惠能认为不是风动幡动而是\"仁者心动\"，把精神当作运动的主体，是主观唯心主义的运动观。A、B是唯物主义观点，C虽承认精神运动却把它归入物质运动形式。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7366,7 +7366,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "个别中包含一般，特殊性中包含着普遍性，普遍性寓于特殊性之中。B把二者关系颠倒了，A、D则把个别与一般相等同。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7388,7 +7388,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "意识是对客观存在的主观映象，主体的立场、知识、情感等会影响反映的结果，所以同一事物不同的人有不同的反映。A、B、D都否认了意识的客观来源。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7410,7 +7410,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "庸俗唯物主义把意识等同于物质，例如说大脑分泌思想如同肝脏分泌胆汁，抹杀了意识的主观特征。它并不否认意识对物质的依赖，故A、C不选。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7432,7 +7432,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "唯心主义夸大意识的能动作用，把意识说成世界的本原。A是形而上学唯物主义的缺陷，C、D是唯物主义观点。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7454,7 +7454,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "鬼的形象是人把客观存在的人、兽等形象加以歪曲组合的结果，说明意识的内容来自外部世界，只是形式是主观的。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7476,9 +7476,9 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
-  "quote": "",
-  "page": 0,
+  "explanation": "度是保持事物质的数量界限，量变一旦超出度就发生质变，所以\"是否超出度\"才是根本标志；持续时间、显著与否只是外在表现。",
+  "quote": "事物的量和质是统一的，量和质的统一在度中得到体现。度是保持事物质的稳定性的数量界限，即事物的限度、幅度和范围。",
+  "page": 47,
   "difficulty": 2,
   "source": "mp"
  },
@@ -7498,7 +7498,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "否定之否定规律表明事物发展是螺旋式上升、波浪式前进的过程，而不是周而复始的简单循环。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7520,7 +7520,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "量是事物存在和发展的规模、程度、速度等，是同质事物相互区别的依据；质则是一事物区别于他事物的内在规定性。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7542,7 +7542,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "\"近朱者赤，近墨者黑\"强调的是外部环境对人的影响，即外因的作用。A、C强调内因，D讲内外因共同作用。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7564,7 +7564,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "意识是客观世界的主观映像：内容是客观的，形式是主观的。A把意识归结为生理过程，B是客观唯心主义，C是庸俗唯物主义。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7586,7 +7586,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "\"白马非马\"割裂了矛盾的普遍性（马）与特殊性（白马）的关系，即共性与个性的关系。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7608,7 +7608,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "肯定中包含着否定、否定中包含着肯定，这是辩证法的观点。相对主义诡辩论否认二者的确定界限，形而上学则把肯定与否定绝对对立。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7630,7 +7630,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "物质和意识何者为第一性，是划分唯物主义和唯心主义的根本依据；是否承认思维能够认识存在，才划分可知论与不可知论。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7652,9 +7652,9 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
-  "quote": "",
-  "page": 0,
+  "explanation": "否定之否定规律说明发展是前进性与曲折性的统一，前途光明、道路曲折。源泉和动力、形式和状态分别由对立统一规律和质量互变规律揭示。",
+  "quote": "否定之否定规律揭示了事物发展的前进性与曲折性的统一。",
+  "page": 50,
   "difficulty": 2,
   "source": "mp"
  },
@@ -7674,7 +7674,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "防止\"过\"与\"不及\"，就是要把量变控制在度的范围内，把握事物的度。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7696,7 +7696,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "辩证唯物主义一元论要求从客观存在的事实出发，实事求是。A、B、C都是从原则、愿望或意图出发的主观主义。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7718,9 +7718,9 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
-  "quote": "",
-  "page": 0,
+  "explanation": "诗中\"坐地\"是相对静止，\"日行八万里\"是绝对运动，二者统一说明运动是绝对的、静止是相对的；B、C、D与诗句内容不符。",
+  "quote": "运动和静止相互依赖、相互渗透、相互包含，“动中有静、静中有动”。无条件的绝对运动和有条件的相对静止构成了对立统一的关系。",
+  "page": 30,
   "difficulty": 2,
   "source": "mp"
  },
@@ -7740,7 +7740,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "否认思维和存在具有同一性、否认世界可知的，是不可知论，其代表是休谟和康德。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7762,7 +7762,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "规律是事物内在的、本质的、必然的、稳定的联系。A把规律当成主观思维形式，B、D把规律说成思维对本质的反映或概括，都不准确。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7784,7 +7784,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "在世界统一性问题上，唯物论与唯心论的根本分歧在于世界统一于物质还是统一于精神。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7806,7 +7806,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "唯物主义经历了三种历史形态：古代朴素唯物主义、近代形而上学唯物主义、辩证唯物主义与历史唯物主义。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7828,7 +7828,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "意识是社会的产物，社会性是意识固有的本质属性，离开社会就没有人的意识。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7850,9 +7850,9 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
-  "quote": "",
-  "page": 0,
+  "explanation": "客观实在性是物质的唯一特性，它把物质同意识根本区别开来；可知性、运动是物质的属性或存在方式，不是\"唯一特性\"。",
+  "quote": "物质是标志客观实在的哲学范畴，这种客观实在是人通过感觉感知的，它不依赖于我们的感觉而存在，为我们的感觉所复写、摄影、反映。",
+  "page": 28,
   "difficulty": 2,
   "source": "mp"
  },
@@ -7872,9 +7872,9 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
-  "quote": "",
-  "page": 0,
+  "explanation": "恩格斯把这一问题概括为思维和存在的关系问题，并以此作为划分哲学派别的依据；同一性问题、本原问题只是它的两个方面。",
+  "quote": "全部哲学，特别是近代哲学的重大的基本问题，是思维和存在的关系问题。",
+  "page": 26,
   "difficulty": 2,
   "source": "mp"
  },
@@ -7894,7 +7894,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "唯心主义一元论与唯物主义一元论对立的根本问题，是世界的本原问题，即世界统一于精神还是统一于物质。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7916,7 +7916,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "\"主观映像\"是指意识的内容和源泉是客观的，而它的反映形式（感觉、表象、概念等）是主观的。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -7938,7 +7938,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "建筑师在动手之前已在头脑中把蜂房建成，说明人的活动具有目的性和计划性；动物只能凭本能活动，没有意识，意识是人类特有的。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10032,9 +10032,9 @@ window.QUESTION_BANK = [
    3,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCDE。",
-  "quote": "",
-  "page": 0,
+  "explanation": "五项缺陷都源于把哲学物质范畴同自然科学物质结构理论相混淆，E则指出这种唯物主义在历史观上不能把唯物主义贯彻到底。",
+  "quote": "把物质等同于物质的微观结构层次原子，虽然使唯物主义对物质概念的理解建立在自然科学发现的基础上，却不能正确理解哲学的物质概念与自然科学的物质概念之间共性与个性的关系。",
+  "page": 27,
   "difficulty": 2,
   "source": "mp"
  },
@@ -10057,7 +10057,7 @@ window.QUESTION_BANK = [
    2,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：BCE。",
+  "explanation": "客观唯心主义把世界本原归结为客观精神，如宇宙精神、\"理在事先\"、客观精神的发展。A是主观唯心主义，D（存在就是被感知）是贝克莱的主观唯心主义。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10081,7 +10081,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：CD。",
+  "explanation": "\"绝对观念的异化\"\"上帝意志的创造物\"属于客观唯心主义。A\"世界统一于存在\"是折中说法，B、E是主观唯心主义。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10107,7 +10107,7 @@ window.QUESTION_BANK = [
    3,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABDE。",
+  "explanation": "物质世界是多样性的统一：多样性中包含着统一性，统一性存在于多样性之中，没有多样性就没有统一性，统一性以多样性为前提并通过多样性表现出来。C断言二者不相容，错误。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10132,7 +10132,7 @@ window.QUESTION_BANK = [
    3,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：BDE。",
+  "explanation": "\"自由选择的意志高于一切\"\"人为自然界立法\"\"心包万物，心包万理\"都是主观唯心主义。A（理念世界的影子）、C（天命主宰）属于客观唯心主义。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10158,9 +10158,9 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
-  "quote": "",
-  "page": 0,
+  "explanation": "辩证法的总特征就是联系的观点和发展的观点，要求用整体、发展、条件的眼光看问题；E把联系绝对化、否认对部分的分析，恰恰违背辩证法。",
+  "quote": "联系和发展的观点是唯物辩证法的总观点，集中体现了唯物辩证法的总特征。",
+  "page": 40,
   "difficulty": 2,
   "source": "mp"
  },
@@ -10185,7 +10185,7 @@ window.QUESTION_BANK = [
    3,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCDE。",
+  "explanation": "意识的主观性表现为反映形式的主观性、不同主体意识之间的差别性、反映的近似性、虚幻性和超前性等。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10212,7 +10212,7 @@ window.QUESTION_BANK = [
    3,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCDE。",
+  "explanation": "两点论与重点论相互渗透：两点论内在地包含着重点论，重点论以两点论为前提，二者共同反对均衡论和一点论。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10239,7 +10239,7 @@ window.QUESTION_BANK = [
    3,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCDE。",
+  "explanation": "\"九层之台\"\"不积跬步\"讲量的积累，\"防微杜渐\"讲防止坏的量变，\"拔苗助长\"违背量变质变规律，\"适可而止\"讲把握度，都体现量变与质变的关系。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10265,7 +10265,7 @@ window.QUESTION_BANK = [
    2,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCE。",
+  "explanation": "\"九层之台\"\"不积跬步\"\"防微杜渐\"\"千里之堤，溃于蚁穴\"都体现量变引起质变；D\"有无相生，前后相随\"体现的是矛盾双方的相互依存。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10291,7 +10291,7 @@ window.QUESTION_BANK = [
    3,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：BCDE。",
+  "explanation": "矛盾普遍性与特殊性的关系是共性与个性、绝对与相对的关系，二者相互联结、相互转化。它不是整体与部分的关系。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10316,7 +10316,7 @@ window.QUESTION_BANK = [
    3,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：CDE。",
+  "explanation": "辩证的否定是事物的自我否定，是既克服又保留的扬弃，是发展环节和联系环节的统一。A、B是形而上学否定观。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10339,7 +10339,7 @@ window.QUESTION_BANK = [
    1,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：BD。",
+  "explanation": "发展的实质是新事物的产生和旧事物的灭亡，是前进上升的运动。A把发展等同于一般变化（包括倒退），C是循环论。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10364,7 +10364,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "列宁的物质定义：物质是不依赖于人的意识并能为人的意识所反映的客观实在，它不依赖于意识而存在，能为感觉所复写、摄影、反映，通过感觉感知，是标志客观实在的哲学范畴。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10388,7 +10388,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "唯物主义发展的三个阶段是古代朴素唯物主义、近代形而上学唯物主义、辩证唯物主义与历史唯物主义。庸俗唯物主义只是形而上学唯物主义的一个变种，不是独立阶段。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10412,7 +10412,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "\"千里之堤，溃于蚁穴\"\"九层之台，起于垒土\"\"为山九仞，功亏一篑\"都体现量变引起质变；D体现矛盾双方的相互依存。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10435,7 +10435,7 @@ window.QUESTION_BANK = [
    0,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：AC。",
+  "explanation": "哲学基本问题包括两方面：物质和意识何者为第一性；世界能否为人们所认识。B、D不属于哲学基本问题的内容。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10460,9 +10460,9 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
-  "quote": "",
-  "page": 0,
+  "explanation": "这四组是同一事物联系的不同划分角度（按中介、按范围、按性质、按必然性），共同体现联系的多样性，而不是彼此并列的\"另一种联系\"。",
+  "quote": "事物联系的主要方式有直接联系与间接联系、内部联系与外部联系、本质联系与非本质联系、必然联系与偶然联系。",
+  "page": 41,
   "difficulty": 2,
   "source": "mp"
  },
@@ -10484,7 +10484,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "矛盾同一性在事物发展中的作用是：双方相互依存并在相互依存中得到发展，相互吸取有利于自身发展的因素，规定事物发展的基本趋势。D\"调和矛盾\"是取消矛盾的错误观点。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10508,7 +10508,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：BCD。",
+  "explanation": "鬼神观念是人脑对客观世界的歪曲反映，可以在人世间找到原型（人体），是人们按照自己的形象塑造出来的。A认为意识是头脑自生的，错误。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10532,7 +10532,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：BCD。",
+  "explanation": "对传统文化全盘继承、对外国文化照搬照抄、对中外文化全盘抛弃，都违背了辩证否定观\"既克服又保留\"的要求。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10557,7 +10557,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "联系具有普遍性、客观性、多样性和条件性。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10582,7 +10582,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "意识的能动性表现为：活动具有目的性和计划性，具有创造性，能够指导实践改造客观世界，能够调控人的行为和生理活动。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -10606,7 +10606,7 @@ window.QUESTION_BANK = [
    1,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABD。",
+  "explanation": "人工智能没有社会性，不具有人的主观能动性，也不具备人的全部意识形式。C\"不够发达\"只是发展程度问题，不是本质差别。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12448,7 +12448,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "真理的客观性决定了真理的一元性：对同一对象，真理性认识只有一个，不因主体而改变。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12470,7 +12470,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "实践性是马克思主义哲学区别于其他一切哲学的最显著特点，马克思主义哲学以实践为基础。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12492,7 +12492,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "一个完整的认识过程是实践—认识—实践的循环往复，即从实践到认识、再从认识到实践。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12514,7 +12514,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "实践标准的不确定性，是因为作为检验真理标准的社会实践总要受一定历史条件的限制，因而具有相对性。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12536,7 +12536,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "旧唯物主义承认真理的客观性，但不懂得真理的辩证法，不理解真理的绝对性与相对性、真理与谬误的相互转化。二者的根本区别在于是否承认真理的辩证法。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12558,7 +12558,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "\"机遇偏爱有准备的头脑\"强调理性认识、理论知识对感性观察的指导作用，有理论准备才能抓住机遇。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12580,7 +12580,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "一种认识是不是真理，要看它能否在实践中最终取得预期的效果，即是否与客观实际相符合。能否满足需要、是否被多数人认可、能否付诸实践都不是真理标准。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12602,7 +12602,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "\"从物到感觉和思想\"是唯物主义的认识路线，\"从思想和感觉到物\"是唯心主义的认识路线，二者的对立是唯物论与唯心论在认识论上的对立。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12624,7 +12624,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "马克思主义认为自由是对必然的认识和对客观世界的改造，自由不在于摆脱必然性，更不是为所欲为。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12646,7 +12646,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "人的价值包括自我价值和社会价值：自我价值是社会对个人需要的满足和尊重，社会价值是个人对社会的责任和贡献。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12668,7 +12668,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "轻视感性经验、把书本理论当作万古不变的教条，是把理性认识绝对化的唯理论错误，与经验论相反。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12690,7 +12690,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "感性认识是对事物现象、外部联系的认识，理性认识是对事物本质、内部联系的认识，二者相互依赖、辩证统一。A、C、D的说法都错误。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12712,7 +12712,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "马克思主义认为，全部社会生活在本质上是实践的。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12734,7 +12734,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "一切唯物主义在认识论上都坚持反映论，认为认识是主体对客体的反映；唯心主义则坚持先验论。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12756,7 +12756,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "实践过程中，主体与客体相互作用表现为主体客体化和客体主体化的双向运动。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12778,7 +12778,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "全部社会生活在本质上是实践的，实践是社会关系形成的基础，也是社会生活的基本领域。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12800,7 +12800,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "马克思主义新世界观创立的关键，在于马克思确立了科学的实践观，并在此基础上创立了唯物史观。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12822,7 +12822,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "辩证唯物主义认识论的首要的和基本的观点是实践的观点，实践是认识的基础。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12844,7 +12844,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "实践具有直接现实性，能够把理论转化为现实，因而成为检验真理的唯一标准。有用、多数人参加、带主观性都不能说明这一点。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12866,7 +12866,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "马克思主义认为人类社会的本质是实践。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12888,7 +12888,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "真理的发展过程是从相对真理走向绝对真理、由相对走向绝对的过程。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12910,7 +12910,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "\"纸上得来终觉浅，绝知此事要躬行\"强调实践是认识的来源，只有亲身实践才能获得真切的认识。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12932,7 +12932,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "实践主体和客体的相互作用，是通过主体客体化和客体主体化的双向运动实现的。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -13625,7 +13625,7 @@ window.QUESTION_BANK = [
    3,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ACDE。",
+  "explanation": "主体与客体的关系包括实践关系、认识关系、价值关系和审美关系。主从关系不是主体与客体关系的内涵。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -13651,7 +13651,7 @@ window.QUESTION_BANK = [
    3,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：BCDE。",
+  "explanation": "解放思想和实事求是是内在统一的：解放思想是为了做到实事求是，科学意义上的解放思想必须坚持实事求是，做不到实事求是就是盲目蛮干。A讲的是主观与客观的关系，不是二者的直接关系。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -13677,7 +13677,7 @@ window.QUESTION_BANK = [
    3,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ACDE。",
+  "explanation": "\"实践、认识、再实践、再认识\"表明认识运动具有反复性和无限性，是主观与客观的矛盾运动，体现了认识论与辩证法、马克思主义认识论与群众路线的一致性。B认为认识不可靠，错误。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -13702,7 +13702,7 @@ window.QUESTION_BANK = [
    2,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：BCE。",
+  "explanation": "任何真理都是绝对性和相对性的统一，绝对真理和相对真理相互联结、相互包含、相互渗透。A认为绝对真理可以离开相对真理，错误；D的\"相互转化\"表述不当。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -13727,7 +13727,7 @@ window.QUESTION_BANK = [
    1,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABE。",
+  "explanation": "同一棵树被木匠、画家、植物学家看出不同内容，说明人的感觉受理性指导、认识具有能动性、已有的认识影响感觉活动。C、D把意识说成建构对象、把理性认识当作感性认识的基础，都错误。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -13752,7 +13752,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "价值评价以主客体之间的价值关系为认识对象，评价结果与评价主体直接相关，其正确与否依赖于对客体状况和主体需要的认识，并有科学与非科学之别。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -13777,7 +13777,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "科学实践观为辩证唯物主义的创立奠定基础，揭示了实践对认识的决定作用，为唯物史观的创立奠定基础，也为人们能动地认识世界和改造世界提供了基本的思想方法和工作方法。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -13801,7 +13801,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ACD。",
+  "explanation": "实践的基本要素是实践主体、实践客体和实践中介。实践关系是主体与客体之间的关系，不是要素。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -13825,7 +13825,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ACD。",
+  "explanation": "认识的辩证过程是从相对真理走向绝对真理、实践—认识—实践的无限循环、从感性认识到理性认识再从理性认识到实践。B把认识过程说成由间接经验转化为直接经验，错误。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -13848,7 +13848,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：BC。",
+  "explanation": "实践与认识的统一、真理与价值的统一，都是具体的、历史的，不是抽象的、永恒不变的。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -13871,7 +13871,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：BC。",
+  "explanation": "主观统一于客观、认识统一于实践，这种统一是具体的、历史的，随实践的发展而发展。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -13894,7 +13894,7 @@ window.QUESTION_BANK = [
    0,
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：AB。",
+  "explanation": "真理的客观性在于：真理的内容是客观的，检验真理的标准即社会实践是客观的。真理的形式是主观的，真理也不等于客观实在本身。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -13918,7 +13918,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "理性认识的基本形式是概念、判断和推理。直觉不是理性认识的形式。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -13941,7 +13941,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：CD。",
+  "explanation": "实践中介系统分为作为人的肢体延长、感官延伸、体能放大的物质性工具系统，以及语言符号工具系统，即通常所说的硬件与软件两个子系统。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16417,7 +16417,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "普遍交往是世界历史的基本特征，世界历史正是随着普遍交往的形成而出现的。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16439,9 +16439,9 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
-  "quote": "",
-  "page": 0,
+  "explanation": "生产力是内容、生产关系是形式，二者统一构成生产方式，所以A、B、D都只取了其中一个侧面。",
+  "quote": "物质生产方式，即马克思所说的“物质生活的生产方式”，通常简称为生产方式，是指人们为获取物质生活资料而进行的生产活动的方式，是生产力和生产关系的统一体。",
+  "page": 126,
   "difficulty": 2,
   "source": "mp"
  },
@@ -16461,7 +16461,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "英雄史观的理论出发点是社会意识决定社会存在，把历史归结为少数英雄人物的意志和活动。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16483,7 +16483,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "意识形态的核心是政治法律思想，它最直接地反映经济基础并制约其他意识形态形式。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16505,7 +16505,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "生产劳动发展史是理解整个人类社会发展史的钥匙，劳动是人与自然之间的物质变换过程，是社会历史的起点。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16527,7 +16527,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "把英雄人物的活动当作理解历史发展的基本线索，是历史唯心主义（英雄史观）的观点。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16549,7 +16549,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "法律思想、哲学、宗教属于意识形态；自然科学、语言学、逻辑学不反映特定经济基础，不属于意识形态。故只有D全部属于意识形态。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16571,7 +16571,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "我国社会主义社会的基本矛盾仍然是生产力和生产关系、经济基础和上层建筑的矛盾，这是社会基本矛盾的一般规定在我国的具体表现。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16593,7 +16593,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "推动人类社会发展的最深刻原因是生产力的发展，生产力是社会发展的最终决定力量。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16615,7 +16615,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "先进的社会意识之所以能促进社会存在的发展，是因为它正确反映了社会发展规律，符合社会发展的客观要求。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16637,7 +16637,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "把人民群众看作\"剧中人\"、把英雄人物看作\"剧作者\"，是把历史归结为英雄创造的观点，属于英雄史观。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16659,7 +16659,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "物质生产方式是社会存在中最能集中体现人类社会物质性的内容，它决定社会的性质、结构和面貌。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16681,7 +16681,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "正确的路线、方针、政策属于上层建筑，它们促进国民经济发展，说明上层建筑对经济基础具有能动的反作用。B、C、D都夸大了上层建筑的作用或否认了规律的客观性。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16703,7 +16703,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "科学技术不是生产力的独立要素，而是渗透到生产力的劳动者、劳动资料、劳动对象诸要素之中，转化为现实的生产力，所以它是生产力。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16725,9 +16725,9 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
-  "quote": "",
-  "page": 0,
+  "explanation": "上层建筑包括意识形态和政治法律制度及设施两大部分；经济制度、生产关系属于经济基础，法律体系只是政治上层建筑的一部分。",
+  "quote": "上层建筑是建立在一定经济基础之上的意识形态以及与之相适应的制度、组织和设施。",
+  "page": 137,
   "difficulty": 2,
   "source": "mp"
  },
@@ -16747,7 +16747,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "\"一方水土养育一方人\"说明自然地理环境影响文化的外在特征。A夸大文化的作用，C、D与题意不符。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16769,7 +16769,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "马克思在《关于费尔巴哈的提纲》中指出，人的本质不是单个人所固有的抽象物，在其现实性上，它是一切社会关系的总和。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16791,7 +16791,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "划分唯物史观与唯心史观的根本标准，是是否承认社会存在决定社会意识。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16813,7 +16813,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "生产力是最活跃、最革命的因素，生产关系则相对稳定，生产力的发展必然要求生产关系与之相适应，所以生产力决定生产关系。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16835,7 +16835,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "经济基础是由社会一定发展阶段的生产力所决定的生产关系的总和，不包括意识形态。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16857,7 +16857,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "社会基本矛盾即生产力和生产关系、经济基础和上层建筑的矛盾，是人类社会发展的最基本动力。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16879,7 +16879,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "阶级斗争是阶级社会发展的直接动力，社会基本矛盾则是根本动力。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16901,7 +16901,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "群体意识是群体成员共同具有的意识，是群体实践的产物，不是个体意识的简单相加，也不是固定不变的。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16923,7 +16923,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "1859年马克思在《〈政治经济学批判〉序言》中系统阐述了社会结构理论，提出经济基础与上层建筑学说。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16945,7 +16945,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "政治上层建筑包括政治法律制度和国家机构等，其中国家政权是核心。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -17737,7 +17737,7 @@ window.QUESTION_BANK = [
    2,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCE。",
+  "explanation": "社会的物质性表现为：社会形态的发展是自然历史过程，生产方式是社会发展的决定力量，社会基本矛盾决定着社会历史的一般过程，物质生活的生产方式制约着精神生活的过程。D把社会看作独立于人之外的客观过程，错误。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -17762,7 +17762,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "交往的作用包括促进生产力的发展、促进社会关系的进步、促进文化的发展与传播、促进人的全面发展。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -17787,7 +17787,7 @@ window.QUESTION_BANK = [
    3,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：CDE。",
+  "explanation": "人的本质不是单个人所固有的抽象物，也不是抽象的自由，而在于人的社会性，是具体的、历史的，形成于人的各种社会关系之中。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -17812,7 +17812,7 @@ window.QUESTION_BANK = [
    2,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ACE。",
+  "explanation": "社会发展的一般规律有：社会存在决定社会意识的规律，生产关系适合生产力状况的规律，上层建筑适合经济基础变革要求的规律。阶级斗争规律只在阶级社会起作用，地理环境决定论错误。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -17836,7 +17836,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：BCD。",
+  "explanation": "文化为社会发展提供思想指引、精神动力和凝聚力量。A把文化说成决定社会制度更替和生产力发展的力量，是文化决定论。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -17860,7 +17860,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "交往促进生产力的发展、促进社会关系的进步、促进文化的发展与传播。D不是交往的作用。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -17884,7 +17884,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：BCD。",
+  "explanation": "每一次科技革命都对生产方式、生活方式产生深刻影响，并促进思维方式的变革。A把科技说成根本推动力，表述不准确。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -17908,7 +17908,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "生产力的实体要素是劳动者、劳动资料和劳动对象。科学技术是渗透性要素，不是独立的实体要素。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -17931,7 +17931,7 @@ window.QUESTION_BANK = [
    0,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：AD。",
+  "explanation": "政治思想、哲学、艺术，以及政治思想、法律思想、宗教都属于意识形态。逻辑学、军事科学不属于意识形态，故B、C不能全选。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -17956,7 +17956,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "社会意识的相对独立性表现为：与社会存在变化发展的不完全同步性，与经济发展水平的不平衡性，各种形式之间相互影响，发展具有历史继承性。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -17981,7 +17981,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "社会形态的更替具有统一性、必然性、多样性和选择性，是客观规律性与主体选择性的统一。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -18005,7 +18005,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "社会形态包括经济形态、政治形态和意识形态，是经济基础与上层建筑的统一体。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -18030,7 +18030,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "群众路线的内容是：一切为了群众，一切依靠群众，从群众中来，到群众中去。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -18954,7 +18954,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "劳动的二重性是指具体劳动和抽象劳动：具体劳动创造使用价值，抽象劳动形成价值。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -18976,7 +18976,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "价值规律通过价格机制、竞争机制等市场机制实现，价格围绕价值上下波动正是价值规律作用的表现形式。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -18998,7 +18998,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "形成商品价值量的劳动以简单劳动为尺度，复杂劳动折算为倍加的简单劳动。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19020,7 +19020,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "价值规律是商品经济的基本规律，它支配着商品生产和商品交换。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19042,7 +19042,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "剩余价值规律是资本主义的基本经济规律，它决定资本主义生产的实质和发展方向。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19064,9 +19064,9 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
-  "quote": "",
-  "page": 0,
+  "explanation": "社会总产品既要实现价值补偿，又要实现实物补偿，二者都通过市场交换完成，所以\"实现\"是核心问题；A、B、C只是实现过程中的环节。",
+  "quote": "社会再生产的核心问题是社会总产品的实现问题，即社会总产品的价值补偿和实物补偿问题。",
+  "page": 218,
   "difficulty": 2,
   "source": "mp"
  },
@@ -19086,7 +19086,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "分析资本主义生产过程是劳动过程和价值增殖过程的统一，关键是运用劳动二重性原理：具体劳动转移旧价值，抽象劳动创造新价值。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19108,7 +19108,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "相对剩余价值是各个资本家追逐超额剩余价值、竞相提高劳动生产率的结果，它使整个社会劳动生产率提高、劳动力价值下降。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19130,7 +19130,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "生产价格形成以后，部门内部的先进企业因个别生产价格低于社会生产价格，仍可获得超额利润。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19152,7 +19152,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "资本家竞相改进技术的直接动因是追逐超额剩余价值，由此在竞争中取得优势。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19174,7 +19174,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "资本主义再生产过程既是物质资料的再生产，又是资本主义生产关系的再生产，二者是统一的。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19196,7 +19196,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "在价值增殖过程中，具体劳动转移生产资料的价值，抽象劳动创造新价值，其中大于劳动力价值的部分即剩余价值。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19218,7 +19218,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "社会劳动生产率提高后，单位时间生产的使用价值量增加，而单位商品所包含的价值量下降，二者成反比。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19240,7 +19240,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "使用价值是价值的物质承担者，物没有用，生产它的劳动就不形成价值；但有用并不等于有价值，价值由抽象劳动形成。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19262,7 +19262,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "劳动力商品使用价值的特殊性在于，它在使用过程中能创造出比自身价值更大的价值，这正是剩余价值的源泉。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19284,7 +19284,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "商品内在的使用价值和价值的矛盾，其完备的外在表现是商品与货币的对立。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19306,7 +19306,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "劳动力成为商品，是货币转化为资本的决定性条件。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19328,7 +19328,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "大规模的固定资本更新是资本主义经济危机周期性的物质基础。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19350,9 +19350,9 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
-  "quote": "",
-  "page": 0,
+  "explanation": "同一生产过程既是劳动过程（创造使用价值），又是价值增殖过程（生产剩余价值），二者不可分割；单纯的价值形成过程是简单商品生产的特征。",
+  "quote": "资本主义生产过程是劳动过程和价值增殖过程的统一。",
+  "page": 207,
   "difficulty": 2,
   "source": "mp"
  },
@@ -19372,7 +19372,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "商品的本质属性是价值，使用价值是它的自然属性，交换价值和价格是价值的表现形式。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19394,7 +19394,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "私人劳动和社会劳动的矛盾是私有制商品经济的基本矛盾，它决定着商品生产者的命运，是其他矛盾（使用价值与价值、具体劳动与抽象劳动）的根源。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19416,7 +19416,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "区分不变资本与可变资本的依据，是资本在剩余价值生产中所起的作用不同：不变资本只转移价值，可变资本则带来剩余价值。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19438,7 +19438,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "\"一只看不见的手\"是亚当·斯密在《国富论》中提出的，用以说明市场机制的自发调节作用。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19460,7 +19460,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "商品对所有者是非使用价值、对非所有者才是使用价值，说明商品是使用价值和价值的对立统一，二者只有通过交换才能分别得到实现。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19482,9 +19482,9 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
-  "quote": "",
-  "page": 0,
+  "explanation": "社会必要劳动时间是在现有社会正常生产条件下、按社会平均的劳动熟练程度和强度生产某种使用价值所需的时间；个别劳动时间只形成个别价值。",
+  "quote": "商品的价值量由生产商品的社会必要劳动时间决定，商品交换以价值量为基础，按照等价交换的原则进行。",
+  "page": 189,
   "difficulty": 2,
   "source": "mp"
  },
@@ -19504,7 +19504,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "资本积累即剩余价值的资本化，是资本主义扩大再生产的重要源泉。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19526,7 +19526,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "资本有机构成的价值构成，是不变资本与可变资本之间的比例；技术构成则是生产资料与劳动力的比例。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19548,9 +19548,9 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
-  "quote": "",
-  "page": 0,
+  "explanation": "剩余价值生产是资本主义生产方式的绝对规律，提高劳动生产率、增加社会财富都服从于这一目的，因此其他选项都不是\"直接目的\"。",
+  "quote": "资本主义生产的直接目的和决定性动机，就是无休止地获取尽可能多的剩余价值。",
+  "page": 206,
   "difficulty": 2,
   "source": "mp"
  },
@@ -19570,7 +19570,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "资本主义无法根除的基本矛盾，是生产社会化与生产资料资本主义私人占有之间的矛盾。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19880,7 +19880,7 @@ window.QUESTION_BANK = [
    2,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCE。",
+  "explanation": "价格由价值决定，受供求关系影响并围绕价值上下波动；价格既反映价值，也反映供求关系，并反过来制约供求。D否认价格反映供求，错误。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19905,7 +19905,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "劳动力商品的使用价值能够创造新价值，能够创造出比劳动力自身价值更大的价值，是价值的源泉，从而能创造剩余价值。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19929,7 +19929,7 @@ window.QUESTION_BANK = [
    0,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：AC。",
+  "explanation": "绝对剩余价值生产和相对剩余价值生产是资本家榨取剩余价值的两种最基本方法。超额剩余价值是相对剩余价值生产过程中的个别现象，不是基本方法。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19954,7 +19954,7 @@ window.QUESTION_BANK = [
    3,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ADE。",
+  "explanation": "价值规律作用的表现形式依次为：价格围绕价值上下波动；生产价格形成后市场价格围绕生产价格上下波动；垄断价格形成后市场价格围绕垄断价格上下波动。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19978,7 +19978,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：CD。",
+  "explanation": "资产阶级意识形态是为资本主义经济基础服务的，是资产阶级阶级意识的集中体现。A、B、E的表述都不成立。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -20002,7 +20002,7 @@ window.QUESTION_BANK = [
    1,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABD。",
+  "explanation": "把预付资本区分为不变资本和可变资本，揭示了剩余价值的真正源泉，揭示了资产阶级与无产阶级对立的经济根源，从而揭示了资本主义剥削的实质。C\"揭示价值的源泉\"不是这一区分的意义。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -20025,7 +20025,7 @@ window.QUESTION_BANK = [
    0,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：AD。",
+  "explanation": "以劳动资料形式存在的资本属于不变资本（价值只转移不增殖），同时属于固定资本（价值逐步转移）。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -20049,9 +20049,9 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ACD。",
-  "quote": "",
-  "page": 0,
+  "explanation": "有价值的东西必定有使用价值，有使用价值的东西却不一定有价值（如空气、阳光）；B把二者的关系说反了。",
+  "quote": "使用价值是价值的物质承担者，价值寓于使用价值之中。",
+  "page": 185,
   "difficulty": 2,
   "source": "mp"
  },
@@ -20073,7 +20073,7 @@ window.QUESTION_BANK = [
    1,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABD。",
+  "explanation": "以劳动资料形式存在的资本，按在剩余价值生产中的作用属于不变资本，按价值周转方式属于固定资本，按循环阶段属于生产资本。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -20097,7 +20097,7 @@ window.QUESTION_BANK = [
    0,
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：AB。",
+  "explanation": "货币的基本职能是价值尺度和流通手段，贮藏手段、支付手段和世界货币是在此基础上发展起来的派生职能。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -20122,7 +20122,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "货币的职能包括价值尺度、流通手段、贮藏手段、支付手段和世界货币。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -20146,7 +20146,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "产业资本循环经历购买阶段、生产阶段和售卖阶段；消费不是产业资本循环的阶段。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -20170,7 +20170,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：BCD。",
+  "explanation": "资本主义国家机器包括军队、警察、监狱、法庭和政府机构等。政党属于政治组织，不属于国家机器。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -21084,7 +21084,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "各国垄断组织从经济上瓜分世界，产生了国际垄断同盟，如国际卡特尔。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -21106,7 +21106,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "资本社会化的最高形式是国家垄断资本主义，即国家政权与私人垄断资本融合在一起。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -21128,7 +21128,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "国家垄断资本主义的发展符合垄断资本家的整体利益，它没有改变资本主义的经济性质，也没有消除私人垄断资本的基础。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -21150,7 +21150,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "社会主义必然代替资本主义的主要依据，是生产社会化与生产资料资本主义私人占有制之间的矛盾，即资本主义基本矛盾。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -21172,7 +21172,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "经济全球化为发展中国家提供了发展机遇，不能说\"经济发展机会大大减少\"。A、B、C都是经济全球化给发展中国家带来的消极影响。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -21194,7 +21194,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "早期的国际垄断同盟是国际卡特尔，即各国垄断组织通过协定划分市场、规定价格。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -21216,7 +21216,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "国家垄断资本主义的宏观管理和调节，从根本上体现的是垄断资产阶级的整体利益和长远利益。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -21238,7 +21238,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "国家垄断资本主义的产生和发展，从根本上说是资本主义社会基本矛盾发展的结果，即生产社会化与私人垄断资本矛盾的产物。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -21260,7 +21260,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "金融寡头在经济上的统治主要通过\"参与制\"实现，即通过掌握股票控制额层层控制企业。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -21282,7 +21282,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "当代资本主义国家大公司的经营活动实际控制在高级职业经理手中，这是所谓\"经理革命\"的表现。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -21304,7 +21304,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "垄断资本主义最本质的经济特征是垄断在经济生活中起决定作用，其他特征都是在此基础上产生的。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -21570,7 +21570,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "私人垄断资本主义向国家垄断资本主义过渡，是资本主义生产社会化的客观要求，是资本主义基本矛盾发展的必然结果，并在一定程度上促进了资本主义生产的发展。D、E夸大了它的作用，它不能从根本上解决基本矛盾。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -21595,7 +21595,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ACD。",
+  "explanation": "垄断价格不能完全脱离商品的价值，全社会商品价格总额与价值总额仍然一致，垄断价格只是改变了价值规律作用的表现形式，并没有否定价值规律。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -21620,7 +21620,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "金融寡头操纵、控制社会的主要方式有：通过\"参与制\"实现经济统治，通过同政府的\"个人联合\"控制国家机器，通过政策咨询机构影响内外政策。D、E不属于金融寡头控制社会的方式。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -21645,7 +21645,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "垄断高价和垄断低价并不否定价值规律：全社会价格总额与价值总额一致，垄断高价实际是把其他生产者的一部分利润转移过来，垄断价格只改变价值规律的表现形式，且不能完全离开商品价值。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -21670,7 +21670,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "列宁概括的垄断资本主义基本经济特征包括：垄断组织在经济生活中起决定作用，在金融资本基础上形成金融寡头，国际垄断同盟从经济上瓜分世界，最大资本主义列强已把世界领土分割完毕。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -21695,9 +21695,9 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
-  "quote": "",
-  "page": 0,
+  "explanation": "四项分别从生产力、动力机制、政治制度和意识形态说明资本主义的进步性；承认其历史进步性，并不否认它的历史局限性和被社会主义取代的必然性。",
+  "quote": "与封建社会相比，资本主义显示了巨大的历史进步性：第一，资本主义将科学技术转变为强大的生产力。",
+  "page": 271,
   "difficulty": 2,
   "source": "mp"
  },
@@ -21720,9 +21720,9 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
-  "quote": "",
-  "page": 0,
+  "explanation": "四条来源分别是：加重对本国劳动者的剥削、通过垄断价格转移他人利润、对外掠夺、借助国家政权再分配。它们都不创造新价值，只是价值的转移和再分配。",
+  "quote": "垄断利润的来源大体有以下几个方面：第一，通过对本国无产阶级和其他劳动人民剥削的加强获得更多利润；第二，由于垄断资本可以通过垄断高价和垄断低价来控制市场，使得它能获得一些其他企业特别是非垄断企业的利润；第三，通过加强对其他国家劳动人民的剥削和掠夺从国外获取利润；第四，通过资本主义国家政权进行有利于垄断资本的再分配，从而将劳动人民创造的国民收入的一部分变成垄断资本的收入。",
+  "page": 241,
   "difficulty": 2,
   "source": "mp"
  },
@@ -21744,9 +21744,9 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
-  "quote": "",
-  "page": 0,
+  "explanation": "经济全球化的\"另一刃\"在于：地位和收益不平等、资源环境代价、金融风险传导；但它同时带来机遇，所以不能说发展机会\"大大减少\"。",
+  "quote": "经济全球化也是一把“双刃剑”，它在促进经济发展的同时也带来了一些负面影响：第一，发达国家与发展中国家在经济全球化进程中的地位和收益不平等、不平衡。",
+  "page": 255,
   "difficulty": 2,
   "source": "mp"
  },
@@ -21768,7 +21768,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "经济全球化主要表现在生产全球化、贸易全球化和金融全球化。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -21793,9 +21793,9 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
-  "quote": "",
-  "page": 0,
+  "explanation": "在四条原因中，科技革命和生产力发展是根本推动力量，工人斗争、社会主义制度的示范效应、改良主义政党的改革是重要因素。",
+  "quote": "第二次世界大战后，资本主义发生变化的原因主要有以下几个方面：首先，科学技术革命和生产力的发展，是资本主义发生变化的根本推动力量。",
+  "page": 261,
   "difficulty": 2,
   "source": "mp"
  },
@@ -21817,7 +21817,7 @@ window.QUESTION_BANK = [
    1,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABD。",
+  "explanation": "垄断资本主义为向社会主义过渡准备的物质条件，主要表现在生产全面社会化、生产管理日益社会化和资本日益社会化。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -22575,9 +22575,9 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
-  "quote": "",
-  "page": 0,
+  "explanation": "战时共产主义以余粮收集制和取消商品货币关系为特征，是战争环境下的非常措施，暴露出脱离生产力水平的弊端，后来被新经济政策取代。",
+  "quote": "从1918年夏到1921年春，列宁领导的苏维埃政权实行了以余粮收集制和取消商品货币关系为主要特征的战时共产主义政策，在经济上采取一系列特殊又带有强制性的非常措施。",
+  "page": 286,
   "difficulty": 2,
   "source": "mp"
  },
@@ -22597,7 +22597,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "无产阶级夺取政权的根本目的是解放和促进社会生产力的发展，建立社会主义最终是为了发展生产力、实现人的解放。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -22619,7 +22619,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "社会主义政治制度的基本特征是无产阶级专政（在我国即人民民主专政）的政权。党的领导、社会主义方向、马克思主义指导是重要方面，但政治制度的根本特征在于政权性质。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -22641,7 +22641,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "列宁依据帝国主义时代资本主义政治经济发展不平衡的规律，得出社会主义可能在一国或数国首先取得胜利的结论。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -22663,7 +22663,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "民主社会主义实质上是改良的资本主义，它不触动资本主义私有制，主张在资本主义框架内进行改良。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -22685,7 +22685,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "《共产党宣言》的发表，标志着社会主义实现了从空想到科学的发展。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -22707,7 +22707,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "\"两个决不会\"出自马克思《〈政治经济学批判〉序言》：无论哪一个社会形态，在它所能容纳的全部生产力发挥出来以前，是决不会灭亡的；而新的更高的生产关系，在它的物质存在条件在旧社会的胎胞里成熟以前，是决不会出现的。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -22729,7 +22729,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "社会主义的根本任务是解放生产力、发展生产力，这是由社会主义的本质决定的。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -22751,7 +22751,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "社会和谐是中国特色社会主义的本质属性，这是党的十六届六中全会作出的重要论断。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -22773,7 +22773,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "1824年欧文在美国印第安纳州创办\"新和谐公社\"，进行共产主义实验。傅立叶、圣西门是法国空想社会主义者。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -22795,7 +22795,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "空想社会主义的开山之作是托马斯·莫尔的《乌托邦》（1516年）。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -22817,7 +22817,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "列宁新经济政策的主要特征是发展商品经济，利用商品货币关系、市场和外资来恢复和发展经济。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -22839,7 +22839,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "社会主义民主政治的本质特征是人民当家作主。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -22861,7 +22861,7 @@ window.QUESTION_BANK = [
   "answer": [
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：D。",
+  "explanation": "1824年欧文在美洲建立的共产主义试验场叫\"新和谐公社\"。法郎吉是傅立叶设想的协作社，实业制度是圣西门的主张。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -22883,7 +22883,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "\"拔剑四顾心茫然\"表达的是迷茫无措、找不到方向，不能用来形容社会主义在中国的发展；其余三句都可用于形容发展历程或前景。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -22905,7 +22905,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "马克思、恩格斯的两大发现——唯物史观和剩余价值学说，为实现社会主义从空想到科学的飞跃奠定了坚实的理论基础。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23195,7 +23195,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ACD。",
+  "explanation": "社会主义发展经历了三次历史性飞跃：从空想到科学、从理想到现实、从一国到多国。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23220,7 +23220,7 @@ window.QUESTION_BANK = [
    3,
    4
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：CDE。",
+  "explanation": "19世纪初期英法空想社会主义的代表人物是圣西门、傅立叶和欧文。莫尔、摩莱里属于更早的空想社会主义者。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23244,7 +23244,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "社会主义建设的几种主要模式是苏联模式、南斯拉夫模式和中国特色社会主义道路。民主社会主义不是社会主义模式，其实质是改良的资本主义。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23268,7 +23268,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "空想社会主义的发展经历了三个阶段：16—17世纪早期空想社会主义、18世纪空想平均共产主义、19世纪批判的空想社会主义。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23292,7 +23292,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "无产阶级政党的领导主要是政治领导、组织领导和思想领导。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23316,7 +23316,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "无产阶级之所以能承担历史使命，是因为它是先进的阶级、最革命的阶级、受剥削受压迫最重的阶级。D\"最强大的阶级\"说法不准确。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23340,7 +23340,7 @@ window.QUESTION_BANK = [
    1,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABD。",
+  "explanation": "经济文化相对落后的国家首先进入社会主义，是帝国主义时代历史发展的必然，是生产关系一定要适合生产力状况规律的必然表现，也是资本主义基本矛盾在新的历史条件下发生作用的必然结果。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23363,7 +23363,7 @@ window.QUESTION_BANK = [
    0,
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：AB。",
+  "explanation": "列宁指出的革命形势主要特征是：被压迫阶级的贫苦和灾难超乎寻常地加剧，统治阶级遭受危机、不能照旧维持统治。C、D属于革命的主观条件，不是革命形势的特征。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23388,7 +23388,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "《共产党宣言》提出的任务包括：用革命暴力镇压资产阶级的反抗，一步步夺取资产阶级的全部资本、彻底消灭私有制，把全部生产资料集中在国家手中并有计划地组织生产，大力发展生产力、尽快增加生产力总量。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23412,7 +23412,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "空想平均共产主义的代表人物是摩莱里、马布利和巴贝夫。莫尔是早期空想社会主义的代表。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23435,7 +23435,7 @@ window.QUESTION_BANK = [
    1,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：BD。",
+  "explanation": "我国社会主义初级阶段包括两层含义：我国已经是社会主义社会；我国的社会主义还处在初级阶段。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23458,7 +23458,7 @@ window.QUESTION_BANK = [
    0,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：AD。",
+  "explanation": "中国共产党探索出的跳出\"历史周期率\"的两个答案是：民主（让人民来监督政府）和党的自我革命。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23483,7 +23483,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "苏联模式曾促进社会主义制度的巩固和发展，为苏联反法西斯战争的胜利提供了坚实基础；它不是建设社会主义的唯一模式；后期僵化，抑制了劳动者的积极性。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23507,7 +23507,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ACD。",
+  "explanation": "马克思主义诞生后建立的领导国际工人运动的组织有：国际工人协会（第一国际）、社会主义国际（第二国际）、共产国际（第三国际）。巴黎公社是革命政权，不是国际组织。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23530,7 +23530,7 @@ window.QUESTION_BANK = [
    0,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：AC。",
+  "explanation": "马克思主义诞生后建立的领导国际工人运动的组织是共产国际和第一国际（国际工人协会）。共产主义者同盟建立于1847年，早于马克思主义的公开问世；巴黎公社不是国际组织。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23555,7 +23555,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "苏联模式促进了当时生产力的发展，为反法西斯战争提供了坚实基础，但不是社会主义的唯一形式，后期僵化抑制了劳动者的积极性。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23579,7 +23579,7 @@ window.QUESTION_BANK = [
    1,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABD。",
+  "explanation": "新经济政策的主要内容包括：以粮食税代替余粮收集制，发展商品交换、利用商品货币关系，国家掌握经济命脉。C\"禁止外资\"错误，新经济政策恰恰允许外国资本参与。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23604,7 +23604,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "经济文化相对落后的国家建设社会主义具有艰巨性和长期性，原因在于：生产力发展状况的制约，经济基础和上层建筑发展状况的制约，国际环境的严峻挑战，执政党对社会主义建设规律的认识需要一个长期艰苦的过程。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23627,7 +23627,7 @@ window.QUESTION_BANK = [
    0,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：AC。",
+  "explanation": "科学社会主义的核心内容是无产阶级专政和社会主义民主，二者是社会主义在政治上的本质规定。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23652,7 +23652,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "\"两个必然\"指资本主义必然灭亡、社会主义必然胜利；\"两个决不会\"指无论哪一个社会形态，在它所能容纳的全部生产力发挥出来以前是决不会灭亡的，新的更高的生产关系在它的物质存在条件成熟以前是决不会出现的。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23676,7 +23676,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ACD。",
+  "explanation": "社会主义在实践中开拓前进，必须遵循社会主义基本规律、共产党执政规律和人类社会发展规律。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -23700,7 +23700,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ACD。",
+  "explanation": "社会主义实践必须遵循社会主义基本规律、共产党执政的基本规律和经济发展的客观规律。资本主义基本规律不是社会主义实践要遵循的规律。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -24310,7 +24310,7 @@ window.QUESTION_BANK = [
   "answer": [
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：C。",
+  "explanation": "马克思在《哥达纲领批判》中提出，在共产主义社会第一阶段实行\"各尽所能，按劳分配\"。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -24332,7 +24332,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "无产阶级解放斗争的最终目标是实现共产主义。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -24354,7 +24354,7 @@ window.QUESTION_BANK = [
   "answer": [
    1
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：B。",
+  "explanation": "集体是个人全面发展的现实途径，只有在集体中，个人才能获得全面发展其才能的手段。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -24376,7 +24376,7 @@ window.QUESTION_BANK = [
   "answer": [
    0
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：A。",
+  "explanation": "\"每个人的自由发展是一切人的自由发展的条件\"出自《共产党宣言》。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -24591,7 +24591,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：CD。",
+  "explanation": "共产主义社会不存在商品（商品经济已消亡，实行产品经济）和无产阶级专政（国家已经消亡）。职业和劳动产品在共产主义社会仍然存在。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -24615,7 +24615,7 @@ window.QUESTION_BANK = [
    1,
    2
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABC。",
+  "explanation": "马克思主义预见未来社会的方法论原则是：在揭示人类社会发展一般规律的基础上指明社会发展方向，在剖析资本主义旧世界中阐发未来新世界的特点，在社会主义社会发展中不断深化对未来社会的认识。D主张展望未来的诸多细节，违背了马克思主义不作详尽细节描绘的原则。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -24640,7 +24640,7 @@ window.QUESTION_BANK = [
    2,
    3
   ],
-  "explanation": "本题取自「马原（机考题库）」，正确答案：ABCD。",
+  "explanation": "共产主义既指共产主义思想、共产主义理论体系，也指共产主义社会制度和共产主义实践活动。",
   "quote": "",
   "page": 0,
   "difficulty": 2,

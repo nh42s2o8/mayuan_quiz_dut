@@ -260,12 +260,14 @@
     }
     session.idx += 1;
     save();
+    scrollToCard = true;
     render();
   }
   function prevQuestion() {
     if (!session || session.idx === 0) return;
     session.idx -= 1;
     save();
+    scrollToCard = true;
     render();
   }
   function finishSession() {
@@ -331,6 +333,7 @@
   var app = null;
   var pendingVerdictScroll = false;
   var keepScroll = false;
+  var scrollToCard = false;
 
   function render() {
     var prevY = typeof window.scrollY === "number" ? window.scrollY : 0;
@@ -346,7 +349,14 @@
     else if (ui.tab === "done") body.appendChild(viewDone());
     app.appendChild(body);
     app.appendChild(footnote());
-    if (keepScroll) {
+    if (scrollToCard) {
+      scrollToCard = false;
+      var anchorEl = app.querySelector ? app.querySelector("[data-anchor='q']") : null;
+      if (anchorEl && anchorEl.getBoundingClientRect) {
+        var anchorY = anchorEl.getBoundingClientRect().top + (typeof window.scrollY === "number" ? window.scrollY : 0) - 14;
+        window.scrollTo(0, anchorY > 0 ? anchorY : 0);
+      }
+    } else if (keepScroll) {
       keepScroll = false;
       window.scrollTo(0, prevY);
     } else if (!pendingVerdictScroll) {
@@ -549,7 +559,7 @@
       ]));
     });
 
-    var card = h("div", { class: "card" }, [
+    var card = h("div", { class: "card", "data-anchor": "q" }, [
       head, prog,
       h("div", { class: "stem", text: q.stem }),
       opts
@@ -564,7 +574,7 @@
           disabled: pick.length === 0,
           onclick: submitAnswer
         }),
-        h("button", { class: "btn ghost small", text: "跳过", onclick: function () { session.idx++; save(); if (session.idx >= session.ids.length) finishSession(); else render(); } })
+        h("button", { class: "btn ghost small", text: "跳过", onclick: function () { session.idx++; save(); if (session.idx >= session.ids.length) finishSession(); else { scrollToCard = true; render(); } } })
       ]));
     } else {
       var ok = sameSet(pick, q.answer);
@@ -622,16 +632,18 @@
     ui.read.reveal = false;
     store.read.pos[readKey()] = ui.read.idx;
     save();
+    scrollToCard = true;
     render();
   }
   function readNext() { readGoto(ui.read.idx + 1); }
   function readPrev() { readGoto(ui.read.idx - 1); }
-  function readToggleReveal() { ui.read.reveal = !ui.read.reveal; render(); }
-  function readToggleAuto() { store.read.auto = !store.read.auto; ui.read.reveal = false; save(); render(); }
+  function readToggleReveal() { ui.read.reveal = !ui.read.reveal; keepScroll = true; render(); }
+  function readToggleAuto() { store.read.auto = !store.read.auto; ui.read.reveal = false; save(); keepScroll = true; render(); }
   function readToggleMark(q) {
     if (store.read.marked[q.id]) delete store.read.marked[q.id];
     else store.read.marked[q.id] = Date.now();
     save();
+    keepScroll = true;
     render();
   }
   function readSwitch(kind, val) {
@@ -746,7 +758,7 @@
       ]));
     });
 
-    var card = h("div", { class: "card" }, [head, prog, h("div", { class: "stem", text: q.stem }), opts]);
+    var card = h("div", { class: "card", "data-anchor": "q" }, [head, prog, h("div", { class: "stem", text: q.stem }), opts]);
 
     if (!show) {
       card.appendChild(h("div", {

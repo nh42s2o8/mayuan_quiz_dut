@@ -749,7 +749,11 @@
     var card = h("div", { class: "card" }, [head, prog, h("div", { class: "stem", text: q.stem }), opts]);
 
     if (!show) {
-      card.appendChild(h("div", { class: "read-prompt", onclick: readToggleReveal }, [
+      card.appendChild(h("div", {
+        class: "read-prompt", role: "button", tabindex: "0",
+        onclick: readToggleReveal,
+        onkeydown: function (ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); readToggleReveal(); } }
+      }, [
         h("div", { class: "rp-main", text: "显示答案与解析" }),
         h("div", { class: "rp-sub", text: "先在心里回忆一遍，再点这里 · 空格键 / ↑↓ 也可以" })
       ]));
@@ -759,11 +763,15 @@
         h("span", { text: "正确答案：" + ansText })
       ]));
       card.appendChild(explainBlock(q));
+      if (!auto) {
+        card.appendChild(h("div", { class: "read-hide" }, [
+          h("button", { type: "button", class: "linkbtn", text: "收起答案", onclick: readToggleReveal })
+        ]));
+      }
     }
 
     card.appendChild(h("div", { class: "answer-bar" }, [
       h("button", { class: "btn ghost small", text: "← 上一题", disabled: i === 0, onclick: readPrev }),
-      auto ? null : h("button", { class: "btn primary", text: ui.read.reveal ? "隐藏答案" : "显示答案", onclick: readToggleReveal }),
       h("button", { class: "btn", text: i + 1 >= pool.length ? "已是最后一题" : "下一题 →", disabled: i + 1 >= pool.length, onclick: readNext })
     ]));
 

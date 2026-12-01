@@ -611,7 +611,7 @@
         h("span", { text: "「" + q.quote + "」" }),
         h("span", { class: "src", html: "《马克思主义基本原理》（2023年版）<b>第 " + (q.page || "—") + " 页</b> · " + (q.chapterName || "") + " " + (q.section || "") })
       ]) : (q.source === "mp" ? h("div", { class: "quote" }, [
-        h("span", { class: "src", html: "来源：<b>马原（机考题库）</b> · 机考原题，无 2023 版教材原文对应" })
+        h("span", { class: "src", html: "来源：<b>马原（机考题库）</b> · 未找到逐句对应的教材原文，解析为整理者撰写" })
       ]) : null)
     ]);
   }

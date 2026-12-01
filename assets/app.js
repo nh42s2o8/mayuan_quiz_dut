@@ -23,7 +23,7 @@
       seen: {},
       session: null,
       settings: { autoRemove: true, shuffle: true },
-      read: { marked: {}, pos: {} }
+      read: { marked: {}, pos: {}, auto: false }
     };
     try {
       var raw = localStorage.getItem(LS_KEY);
@@ -40,6 +40,7 @@
       base.read = s.read || base.read;
       base.read.marked = (s.read && s.read.marked) || {};
       base.read.pos = (s.read && s.read.pos) || {};
+      base.read.auto = !!base.read.auto;
       return base;
     } catch (e) {
       storageOK = false;
@@ -626,6 +627,7 @@
   function readNext() { readGoto(ui.read.idx + 1); }
   function readPrev() { readGoto(ui.read.idx - 1); }
   function readToggleReveal() { ui.read.reveal = !ui.read.reveal; render(); }
+  function readToggleAuto() { store.read.auto = !store.read.auto; ui.read.reveal = false; save(); render(); }
   function readToggleMark(q) {
     if (store.read.marked[q.id]) delete store.read.marked[q.id];
     else store.read.marked[q.id] = Date.now();
@@ -642,6 +644,7 @@
   function viewRead() {
     var wrap = h("div", {});
     var pool = readPool();
+    var auto = !!store.read.auto;
     var markedCount = Object.keys(store.read.marked).length;
     var chCount = {}, tyCount = {}, chTotal = 0, tyTotal = 0;
     BANK.forEach(function (q) {
@@ -686,6 +689,14 @@
       })),
       h("div", { class: "read-tools" }, [
         h("span", { class: "hint", text: "已标记背会 " + markedCount + " 题" + (pool.length ? "" : "") }),
+        h("label", { class: "switch-row", title: "打开后答案与解析一直可见，不再遮挡" }, [
+          h("span", { text: "直接显示答案" }),
+          h("button", {
+            type: "button", class: "switch" + (auto ? " on" : ""),
+            "aria-pressed": auto ? "true" : "false", "aria-label": "直接显示答案",
+            onclick: function (ev) { ev.preventDefault(); readToggleAuto(); }
+          }, [h("i", {})])
+        ]),
         jumpBox
       ])
     ]);
@@ -724,10 +735,11 @@
 
     var prog = h("div", { class: "progress" }, [h("i", { style: "width:" + pct(i + 1, pool.length) + "%" })]);
 
+    var show = auto || ui.read.reveal;
     var opts = h("div", { class: "options" });
     q.options.forEach(function (txt, k) {
       var isAns = q.answer.indexOf(k) >= 0;
-      var cls = "opt locked" + (ui.read.reveal ? (isAns ? " correct" : " dim") : " hide-answer");
+      var cls = "opt locked" + (show ? (isAns ? " correct" : " dim") : " hide-answer");
       opts.appendChild(h("div", { class: cls }, [
         q.type === "judge" ? h("span", { class: "badge mark", text: k === 0 ? "✓" : "✕" }) : h("span", { class: "badge", text: LETTERS[k] }),
         h("span", { text: txt })
@@ -736,7 +748,7 @@
 
     var card = h("div", { class: "card" }, [head, prog, h("div", { class: "stem", text: q.stem }), opts]);
 
-    if (!ui.read.reveal) {
+    if (!show) {
       card.appendChild(h("div", { class: "read-prompt", onclick: readToggleReveal }, [
         h("div", { class: "rp-main", text: "显示答案与解析" }),
         h("div", { class: "rp-sub", text: "先在心里回忆一遍，再点这里 · 空格键 / ↑↓ 也可以" })
@@ -751,7 +763,7 @@
 
     card.appendChild(h("div", { class: "answer-bar" }, [
       h("button", { class: "btn ghost small", text: "← 上一题", disabled: i === 0, onclick: readPrev }),
-      h("button", { class: "btn primary", text: ui.read.reveal ? "隐藏答案" : "显示答案", onclick: readToggleReveal }),
+      auto ? null : h("button", { class: "btn primary", text: ui.read.reveal ? "隐藏答案" : "显示答案", onclick: readToggleReveal }),
       h("button", { class: "btn", text: i + 1 >= pool.length ? "已是最后一题" : "下一题 →", disabled: i + 1 >= pool.length, onclick: readNext })
     ]));
 

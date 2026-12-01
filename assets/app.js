@@ -435,20 +435,26 @@
     }
 
     // 设置筛选
-    var chapterCounts = {}, chapterDone = {};
+    // 章节与题型互相过滤：选了题型后章节数字跟着变，选了章节后题型数字跟着变
+    var chapterCounts = {}, chapterDone = {}, typeCounts = {};
+    var byTypeTotal = 0, byTypeDone = 0, byChapterTotal = 0;
     BANK.forEach(function (q) {
-      chapterCounts[q.chapter] = (chapterCounts[q.chapter] || 0) + 1;
-      if (store.seen[q.id]) chapterDone[q.chapter] = (chapterDone[q.chapter] || 0) + 1;
+      var typeOK = ui.type === "all" || q.type === ui.type;
+      var chOK = ui.chapter === "all" || String(q.chapter) === String(ui.chapter);
+      if (typeOK) {
+        chapterCounts[q.chapter] = (chapterCounts[q.chapter] || 0) + 1;
+        byTypeTotal += 1;
+        if (store.seen[q.id]) { chapterDone[q.chapter] = (chapterDone[q.chapter] || 0) + 1; byTypeDone += 1; }
+      }
+      if (chOK) { typeCounts[q.type] = (typeCounts[q.type] || 0) + 1; byChapterTotal += 1; }
     });
     var chapters = [["all", "全部"]].concat(Object.keys(CH_NAMES).map(function (i) { return [i, CH_NAMES[i]]; }));
-    var typeCounts = { all: BANK.length };
-    BANK.forEach(function (q) { typeCounts[q.type] = (typeCounts[q.type] || 0) + 1; });
 
     var filterCard = h("div", { class: "card" }, [
       h("div", { class: "section-title", text: "章节" }),
       h("div", { class: "chips" }, chapters.map(function (c) {
-        var n = c[0] === "all" ? BANK.length : (chapterCounts[c[0]] || 0);
-        var done = c[0] === "all" ? Object.keys(store.seen).length : (chapterDone[c[0]] || 0);
+        var n = c[0] === "all" ? byTypeTotal : (chapterCounts[c[0]] || 0);
+        var done = c[0] === "all" ? byTypeDone : (chapterDone[c[0]] || 0);
         return h("button", {
           class: "chip" + (String(ui.chapter) === String(c[0]) ? " active" : ""),
           text: c[1] + " " + (done && c[0] !== "all" ? done + "/" + n : n),
@@ -457,7 +463,7 @@
       })),
       h("div", { class: "section-title", style: "margin-top:22px", text: "题型" }),
       h("div", { class: "chips" }, [["all", "全部"], ["single", "单选"], ["multi", "多选"], ["judge", "判断"]].map(function (t) {
-        var n = t[0] === "all" ? BANK.length : (typeCounts[t[0]] || 0);
+        var n = t[0] === "all" ? byChapterTotal : (typeCounts[t[0]] || 0);
         return h("button", {
           class: "chip" + (ui.type === t[0] ? " active" : ""),
           text: t[1] + " " + n,

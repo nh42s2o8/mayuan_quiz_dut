@@ -1,4 +1,4 @@
-/* 自动生成，请勿手改。共 1116 题 */
+/* 自动生成，请勿手改。共 1478 题 */
 window.QUESTION_BANK = [
  {
   "id": "q1",
@@ -948,6 +948,248 @@ window.QUESTION_BANK = [
  },
  {
   "id": "q44",
+  "type": "single",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "狭义的马克思主义是指：",
+  "options": [
+   "马克思恩格斯创立的基本理论基本观点和学说的体系",
+   "列宁主义",
+   "毛泽东思想",
+   "邓小平理论"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「马克思恩格斯创立的基本理论基本观点和学说的体系」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q45",
+  "type": "single",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "马克思主义产生的客观条件是：",
+  "options": [
+   "无产阶级作为独立的政治力量登上历史舞台",
+   "马克思恩格斯完成了世界观和阶级立场的转变",
+   "马克思恩格斯汲取了人类文明的优秀成果",
+   "资本主义社会的相当发展和基本矛盾的显现"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「资本主义社会的相当发展和基本矛盾的显现」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q46",
+  "type": "single",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "第一次工业革命的内容是：",
+  "options": [
+   "机器大工业取代工场手工业",
+   "提高社会劳动生产率",
+   "促进资本主义社会生产力的发展",
+   "推动资本主义进入新的阶段"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「机器大工业取代工场手工业」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q47",
+  "type": "single",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "在马克思恩格斯创立的理论体系中，被列宁称为“科学思想中的最大成果”的是：",
+  "options": [
+   "马克思主义哲学",
+   "马克思主义政治经济学",
+   "科学社会主义",
+   "剩余价值学说"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「马克思主义哲学」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q48",
+  "type": "single",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "早期无产阶级反对资产阶级的斗争具有自发性，导致这种自发性的根本原因是：",
+  "options": [
+   "人工捣毁机器烧毁厂房",
+   "工人要求改善工作条件提高待遇",
+   "资本家剥削压迫工人日益深重和残酷",
+   "缺乏科学理论和无产阶级政党的领导"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「缺乏科学理论和无产阶级政党的领导」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q49",
+  "type": "single",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "马克思主义哲学吸取的费尔马哈哲学中的“基本内核”是：",
+  "options": [
+   "唯物主义思想",
+   "辩证法思想",
+   "可知论思想",
+   "认识论思想"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「唯物主义思想」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q50",
+  "type": "single",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "马克思从资产阶级古典政治经济学家那里继承的最重要的思想是：",
+  "options": [
+   "劳动价值论",
+   "剩余价值学说",
+   "唯物论",
+   "辩证法"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「劳动价值论」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q51",
+  "type": "single",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "马克思主义最根本的世界观和方法论是：",
+  "options": [
+   "辩证唯物主义与历史唯物主义",
+   "唯物主义和辩证法",
+   "剩余价值学说和劳动价值论",
+   "科学社会主义"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「辩证唯物主义与历史唯物主义」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q52",
+  "type": "single",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "马克思主义最重要的理论品质是：",
+  "options": [
+   "辩证唯物主义与历史唯物主义",
+   "实现共产主义社会",
+   "致力于实现以劳动人民为主体的最广大人民的根本利益",
+   "坚持一切从实际出发，理论联系实际，实事求是，在实践中检验和发展真理"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「坚持一切从实际出发，理论联系实际，实事求是，在实践中检验和发展真理」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q53",
+  "type": "single",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "马克思主义最崇高的社会理想是",
+  "options": [
+   "推翻资本主义社会",
+   "实现共产主义社会",
+   "建立生产资料公有制",
+   "建立无产阶级专政"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「实现共产主义社会」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q54",
+  "type": "single",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "马克思主义最鲜明的政治立场是：",
+  "options": [
+   "实现无产阶级政党执政",
+   "于实现共产主义社会制度",
+   "推翻资本主义社会",
+   "致力于实现最广大人民的根本利益"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「致力于实现最广大人民的根本利益」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q55",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -972,7 +1214,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q45",
+  "id": "q56",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -996,7 +1238,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q46",
+  "id": "q57",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1020,7 +1262,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q47",
+  "id": "q58",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1044,7 +1286,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q48",
+  "id": "q59",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1068,7 +1310,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q49",
+  "id": "q60",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1093,7 +1335,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q50",
+  "id": "q61",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1120,7 +1362,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q51",
+  "id": "q62",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1144,7 +1386,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q52",
+  "id": "q63",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1171,7 +1413,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q53",
+  "id": "q64",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1198,7 +1440,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q54",
+  "id": "q65",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1223,7 +1465,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q55",
+  "id": "q66",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1250,7 +1492,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q56",
+  "id": "q67",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1275,7 +1517,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q57",
+  "id": "q68",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1301,7 +1543,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q58",
+  "id": "q69",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1325,7 +1567,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q59",
+  "id": "q70",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1349,7 +1591,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q60",
+  "id": "q71",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1373,7 +1615,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q61",
+  "id": "q72",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1397,7 +1639,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q62",
+  "id": "q73",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1420,7 +1662,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q63",
+  "id": "q74",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1443,7 +1685,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q64",
+  "id": "q75",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1467,7 +1709,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q65",
+  "id": "q76",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1490,7 +1732,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q66",
+  "id": "q77",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1514,7 +1756,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q67",
+  "id": "q78",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1538,7 +1780,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q68",
+  "id": "q79",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1562,7 +1804,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q69",
+  "id": "q80",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1586,7 +1828,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q70",
+  "id": "q81",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1610,7 +1852,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q71",
+  "id": "q82",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1633,7 +1875,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q72",
+  "id": "q83",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1656,7 +1898,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q73",
+  "id": "q84",
   "type": "multi",
   "chapter": 0,
   "chapterName": "导论",
@@ -1681,7 +1923,200 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q74",
+  "id": "q85",
+  "type": "multi",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "作为中国共产党和社会主义事业指导思想的马克思主义，是从广义上理解的马克思主义。它包括：",
+  "options": [
+   "马克思恩格斯创立的基本理论基本观点和学说的体系",
+   "列宁主义",
+   "毛泽东思想",
+   "邓小平理论"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「马克思恩格斯创立的基本理论基本观点和学说的体系」，B项「列宁主义」，C项「毛泽东思想」，D项「邓小平理论」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q86",
+  "type": "multi",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "马克思主义最直接的理论来源是：",
+  "options": [
+   "德国古典哲学",
+   "英国古典政治经济学",
+   "法国启蒙思想",
+   "英法空想社会主义"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "正确答案是ABD。A项「德国古典哲学」，B项「英国古典政治经济学」，D项「英法空想社会主义」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q87",
+  "type": "multi",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "英国资产阶级古典政治经济学的主要代表人物有：",
+  "options": [
+   "亚当·斯密",
+   "大卫·李嘉图",
+   "马尔萨斯",
+   "西斯蒙第"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "正确答案是AB。A项「亚当·斯密」，B项「大卫·李嘉图」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q88",
+  "type": "multi",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "马克思恩格斯最重要的理论贡献是：",
+  "options": [
+   "唯物辩证法",
+   "科学社会主义",
+   "唯物史观",
+   "剩余价值学说"
+  ],
+  "answer": [
+   2,
+   3
+  ],
+  "explanation": "正确答案是CD。C项「唯物史观」，D项「剩余价值学说」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q89",
+  "type": "multi",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "马克思主义理论体系所涵盖的领域有：",
+  "options": [
+   "政治和经济",
+   "文化和军事",
+   "哲学和历史",
+   "人类社会发展与自然的关系"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「政治和经济」，B项「文化和军事」，C项「哲学和历史」，D项「人类社会发展与自然的关系」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q90",
+  "type": "multi",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "马克思主义理论体系的主要组成部分是：",
+  "options": [
+   "马克思主义哲学",
+   "马克思主义政治经济学",
+   "科学社会主义",
+   "马克思主义人类学"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "正确答案是ABC。A项「马克思主义哲学」，B项「马克思主义政治经济学」，C项「科学社会主义」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q91",
+  "type": "multi",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "标志现代无产阶级作为独立的政治力量登上历史舞台的事件有：",
+  "options": [
+   "法国里昂工人起义",
+   "英国宪章运动",
+   "巴黎公社",
+   "德国西里西亚纺织工人起义"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "正确答案是ABD。A项「法国里昂工人起义」，B项「英国宪章运动」，D项「德国西里西亚纺织工人起义」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q92",
+  "type": "multi",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "马克思主义的产生，是众多因素推动的结果。这些因素主要有：",
+  "options": [
+   "资本主义经济的发展",
+   "马克思恩格斯的革命实践",
+   "无产阶级作为独立的政治力量登上历史舞台",
+   "马克思恩格斯对人类文明成果的继承与创新 ，错的打“×”）"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「资本主义经济的发展」，B项「马克思恩格斯的革命实践」，C项「无产阶级作为独立的政治力量登上历史舞台」，D项「马克思恩格斯对人类文明成果的继承与创新 ，错的打“×”）」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q93",
   "type": "judge",
   "chapter": 0,
   "chapterName": "导论",
@@ -1701,7 +2136,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q75",
+  "id": "q94",
   "type": "judge",
   "chapter": 0,
   "chapterName": "导论",
@@ -1721,7 +2156,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q76",
+  "id": "q95",
   "type": "judge",
   "chapter": 0,
   "chapterName": "导论",
@@ -1741,7 +2176,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q77",
+  "id": "q96",
   "type": "judge",
   "chapter": 0,
   "chapterName": "导论",
@@ -1761,7 +2196,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q78",
+  "id": "q97",
   "type": "judge",
   "chapter": 0,
   "chapterName": "导论",
@@ -1781,7 +2216,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q79",
+  "id": "q98",
   "type": "judge",
   "chapter": 0,
   "chapterName": "导论",
@@ -1801,7 +2236,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q80",
+  "id": "q99",
   "type": "judge",
   "chapter": 0,
   "chapterName": "导论",
@@ -1821,7 +2256,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q81",
+  "id": "q100",
   "type": "judge",
   "chapter": 0,
   "chapterName": "导论",
@@ -1841,7 +2276,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q82",
+  "id": "q101",
   "type": "judge",
   "chapter": 0,
   "chapterName": "导论",
@@ -1861,7 +2296,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q83",
+  "id": "q102",
   "type": "judge",
   "chapter": 0,
   "chapterName": "导论",
@@ -1881,7 +2316,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q84",
+  "id": "q103",
   "type": "judge",
   "chapter": 0,
   "chapterName": "导论",
@@ -1901,7 +2336,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q85",
+  "id": "q104",
   "type": "judge",
   "chapter": 0,
   "chapterName": "导论",
@@ -1921,7 +2356,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q86",
+  "id": "q105",
   "type": "judge",
   "chapter": 0,
   "chapterName": "导论",
@@ -1941,7 +2376,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q87",
+  "id": "q106",
   "type": "judge",
   "chapter": 0,
   "chapterName": "导论",
@@ -1961,7 +2396,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q88",
+  "id": "q107",
   "type": "judge",
   "chapter": 0,
   "chapterName": "导论",
@@ -1981,7 +2416,87 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q89",
+  "id": "q108",
+  "type": "judge",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "马克思主义是科学的世界观和方法论，学好它我们就能永不犯错误。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q109",
+  "type": "judge",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "马克思恩格斯成为马克思主义理论的创立者，与他们个人的主观条件是分不开的。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q110",
+  "type": "judge",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "与时俱进是马克思主义的理论品质，因此马克思恩格斯的思想已经过时了。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q111",
+  "type": "judge",
+  "chapter": 0,
+  "chapterName": "导论",
+  "section": "",
+  "stem": "马克思主义是科学的体系，因此以马克思主义为指导的社会主义国家的发展总是一帆风顺的。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q112",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2003,7 +2518,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q90",
+  "id": "q113",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2025,7 +2540,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q91",
+  "id": "q114",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2047,7 +2562,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q92",
+  "id": "q115",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2069,7 +2584,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q93",
+  "id": "q116",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2091,7 +2606,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q94",
+  "id": "q117",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2113,7 +2628,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q95",
+  "id": "q118",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2135,7 +2650,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q96",
+  "id": "q119",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2157,7 +2672,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q97",
+  "id": "q120",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2179,7 +2694,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q98",
+  "id": "q121",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2201,7 +2716,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q99",
+  "id": "q122",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2223,7 +2738,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q100",
+  "id": "q123",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2245,7 +2760,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q101",
+  "id": "q124",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2267,7 +2782,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q102",
+  "id": "q125",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2289,7 +2804,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q103",
+  "id": "q126",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2311,7 +2826,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q104",
+  "id": "q127",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2333,7 +2848,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q105",
+  "id": "q128",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2355,7 +2870,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q106",
+  "id": "q129",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2377,7 +2892,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q107",
+  "id": "q130",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2399,7 +2914,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q108",
+  "id": "q131",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2421,7 +2936,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q109",
+  "id": "q132",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2443,7 +2958,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q110",
+  "id": "q133",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2465,7 +2980,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q111",
+  "id": "q134",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2487,7 +3002,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q112",
+  "id": "q135",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2509,7 +3024,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q113",
+  "id": "q136",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2531,7 +3046,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q114",
+  "id": "q137",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2553,7 +3068,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q115",
+  "id": "q138",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2575,7 +3090,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q116",
+  "id": "q139",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2597,7 +3112,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q117",
+  "id": "q140",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2619,7 +3134,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q118",
+  "id": "q141",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2641,7 +3156,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q119",
+  "id": "q142",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2663,7 +3178,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q120",
+  "id": "q143",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2685,7 +3200,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q121",
+  "id": "q144",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2707,7 +3222,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q122",
+  "id": "q145",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2729,7 +3244,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q123",
+  "id": "q146",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2751,7 +3266,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q124",
+  "id": "q147",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2773,7 +3288,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q125",
+  "id": "q148",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2795,7 +3310,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q126",
+  "id": "q149",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2817,7 +3332,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q127",
+  "id": "q150",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2839,7 +3354,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q128",
+  "id": "q151",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2861,7 +3376,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q129",
+  "id": "q152",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2883,7 +3398,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q130",
+  "id": "q153",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2905,7 +3420,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q131",
+  "id": "q154",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2927,7 +3442,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q132",
+  "id": "q155",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2949,7 +3464,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q133",
+  "id": "q156",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2971,7 +3486,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q134",
+  "id": "q157",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -2993,7 +3508,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q135",
+  "id": "q158",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3015,7 +3530,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q136",
+  "id": "q159",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3037,7 +3552,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q137",
+  "id": "q160",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3059,7 +3574,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q138",
+  "id": "q161",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3081,7 +3596,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q139",
+  "id": "q162",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3103,7 +3618,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q140",
+  "id": "q163",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3125,7 +3640,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q141",
+  "id": "q164",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3147,7 +3662,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q142",
+  "id": "q165",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3169,7 +3684,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q143",
+  "id": "q166",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3191,7 +3706,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q144",
+  "id": "q167",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3213,7 +3728,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q145",
+  "id": "q168",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3235,7 +3750,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q146",
+  "id": "q169",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3257,7 +3772,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q147",
+  "id": "q170",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3279,7 +3794,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q148",
+  "id": "q171",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3301,7 +3816,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q149",
+  "id": "q172",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3323,7 +3838,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q150",
+  "id": "q173",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3345,7 +3860,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q151",
+  "id": "q174",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3367,7 +3882,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q152",
+  "id": "q175",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3389,7 +3904,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q153",
+  "id": "q176",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3410,7 +3925,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q154",
+  "id": "q177",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3432,7 +3947,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q155",
+  "id": "q178",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3454,7 +3969,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q156",
+  "id": "q179",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3476,7 +3991,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q157",
+  "id": "q180",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3498,7 +4013,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q158",
+  "id": "q181",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3520,7 +4035,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q159",
+  "id": "q182",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3542,7 +4057,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q160",
+  "id": "q183",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3564,7 +4079,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q161",
+  "id": "q184",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3586,7 +4101,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q162",
+  "id": "q185",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3608,7 +4123,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q163",
+  "id": "q186",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3630,7 +4145,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q164",
+  "id": "q187",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3652,7 +4167,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q165",
+  "id": "q188",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3674,7 +4189,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q166",
+  "id": "q189",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3696,7 +4211,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q167",
+  "id": "q190",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3718,7 +4233,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q168",
+  "id": "q191",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3740,7 +4255,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q169",
+  "id": "q192",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3762,7 +4277,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q170",
+  "id": "q193",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3784,7 +4299,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q171",
+  "id": "q194",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3806,7 +4321,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q172",
+  "id": "q195",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3828,7 +4343,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q173",
+  "id": "q196",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3850,7 +4365,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q174",
+  "id": "q197",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3872,7 +4387,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q175",
+  "id": "q198",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3894,7 +4409,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q176",
+  "id": "q199",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3916,7 +4431,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q177",
+  "id": "q200",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3938,7 +4453,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q178",
+  "id": "q201",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3960,7 +4475,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q179",
+  "id": "q202",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -3982,7 +4497,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q180",
+  "id": "q203",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4004,7 +4519,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q181",
+  "id": "q204",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4026,7 +4541,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q182",
+  "id": "q205",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4048,7 +4563,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q183",
+  "id": "q206",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4070,7 +4585,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q184",
+  "id": "q207",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4092,7 +4607,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q185",
+  "id": "q208",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4114,7 +4629,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q186",
+  "id": "q209",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4136,7 +4651,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q187",
+  "id": "q210",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4158,7 +4673,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q188",
+  "id": "q211",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4180,7 +4695,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q189",
+  "id": "q212",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4202,7 +4717,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q190",
+  "id": "q213",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4224,7 +4739,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q191",
+  "id": "q214",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4246,7 +4761,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q192",
+  "id": "q215",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4268,7 +4783,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q193",
+  "id": "q216",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4290,7 +4805,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q194",
+  "id": "q217",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4312,7 +4827,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q195",
+  "id": "q218",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4334,7 +4849,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q196",
+  "id": "q219",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4356,7 +4871,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q197",
+  "id": "q220",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4378,7 +4893,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q198",
+  "id": "q221",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4400,7 +4915,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q199",
+  "id": "q222",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4422,7 +4937,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q200",
+  "id": "q223",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4444,7 +4959,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q201",
+  "id": "q224",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4466,7 +4981,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q202",
+  "id": "q225",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4488,7 +5003,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q203",
+  "id": "q226",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4510,7 +5025,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q204",
+  "id": "q227",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4532,7 +5047,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q205",
+  "id": "q228",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4554,7 +5069,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q206",
+  "id": "q229",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4576,7 +5091,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q207",
+  "id": "q230",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4598,7 +5113,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q208",
+  "id": "q231",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4620,7 +5135,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q209",
+  "id": "q232",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4642,7 +5157,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q210",
+  "id": "q233",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4664,7 +5179,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q211",
+  "id": "q234",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4686,7 +5201,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q212",
+  "id": "q235",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4708,7 +5223,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q213",
+  "id": "q236",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4730,7 +5245,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q214",
+  "id": "q237",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4752,7 +5267,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q215",
+  "id": "q238",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4774,7 +5289,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q216",
+  "id": "q239",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4796,7 +5311,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q217",
+  "id": "q240",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4818,7 +5333,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q218",
+  "id": "q241",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4840,7 +5355,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q219",
+  "id": "q242",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4862,7 +5377,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q220",
+  "id": "q243",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4884,7 +5399,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q221",
+  "id": "q244",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4906,7 +5421,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q222",
+  "id": "q245",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4928,7 +5443,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q223",
+  "id": "q246",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4950,7 +5465,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q224",
+  "id": "q247",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4972,7 +5487,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q225",
+  "id": "q248",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -4994,7 +5509,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q226",
+  "id": "q249",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5016,7 +5531,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q227",
+  "id": "q250",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5038,7 +5553,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q228",
+  "id": "q251",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5060,7 +5575,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q229",
+  "id": "q252",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5082,7 +5597,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q230",
+  "id": "q253",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5104,7 +5619,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q231",
+  "id": "q254",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5126,7 +5641,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q232",
+  "id": "q255",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5148,7 +5663,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q233",
+  "id": "q256",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5170,7 +5685,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q234",
+  "id": "q257",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5192,7 +5707,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q235",
+  "id": "q258",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5214,7 +5729,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q236",
+  "id": "q259",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5236,7 +5751,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q237",
+  "id": "q260",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5258,7 +5773,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q238",
+  "id": "q261",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5280,7 +5795,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q239",
+  "id": "q262",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5302,7 +5817,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q240",
+  "id": "q263",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5324,7 +5839,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q241",
+  "id": "q264",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5346,7 +5861,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q242",
+  "id": "q265",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5368,7 +5883,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q243",
+  "id": "q266",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5390,7 +5905,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q244",
+  "id": "q267",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5412,7 +5927,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q245",
+  "id": "q268",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5434,7 +5949,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q246",
+  "id": "q269",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5457,7 +5972,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q247",
+  "id": "q270",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5480,7 +5995,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q248",
+  "id": "q271",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5503,7 +6018,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q249",
+  "id": "q272",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5525,7 +6040,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q250",
+  "id": "q273",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5547,7 +6062,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q251",
+  "id": "q274",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5569,7 +6084,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q252",
+  "id": "q275",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5591,7 +6106,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q253",
+  "id": "q276",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5613,7 +6128,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q254",
+  "id": "q277",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5635,7 +6150,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q255",
+  "id": "q278",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5657,7 +6172,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q256",
+  "id": "q279",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5679,7 +6194,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q257",
+  "id": "q280",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5701,7 +6216,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q258",
+  "id": "q281",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5723,7 +6238,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q259",
+  "id": "q282",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5745,7 +6260,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q260",
+  "id": "q283",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5767,7 +6282,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q261",
+  "id": "q284",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5789,7 +6304,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q262",
+  "id": "q285",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5811,7 +6326,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q263",
+  "id": "q286",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5833,7 +6348,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q264",
+  "id": "q287",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5855,7 +6370,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q265",
+  "id": "q288",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5877,7 +6392,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q266",
+  "id": "q289",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5899,7 +6414,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q267",
+  "id": "q290",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5921,7 +6436,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q268",
+  "id": "q291",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5943,7 +6458,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q269",
+  "id": "q292",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5965,7 +6480,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q270",
+  "id": "q293",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -5987,7 +6502,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q271",
+  "id": "q294",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6009,7 +6524,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q272",
+  "id": "q295",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6031,7 +6546,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q273",
+  "id": "q296",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6053,7 +6568,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q274",
+  "id": "q297",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6075,7 +6590,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q275",
+  "id": "q298",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6097,7 +6612,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q276",
+  "id": "q299",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6119,7 +6634,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q277",
+  "id": "q300",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6141,7 +6656,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q278",
+  "id": "q301",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6163,7 +6678,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q279",
+  "id": "q302",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6185,7 +6700,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q280",
+  "id": "q303",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6207,7 +6722,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q281",
+  "id": "q304",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6229,7 +6744,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q282",
+  "id": "q305",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6251,7 +6766,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q283",
+  "id": "q306",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6273,7 +6788,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q284",
+  "id": "q307",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6295,7 +6810,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q285",
+  "id": "q308",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6317,7 +6832,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q286",
+  "id": "q309",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6339,7 +6854,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q287",
+  "id": "q310",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6361,7 +6876,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q288",
+  "id": "q311",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6383,7 +6898,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q289",
+  "id": "q312",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6405,7 +6920,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q290",
+  "id": "q313",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6427,7 +6942,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q291",
+  "id": "q314",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6449,7 +6964,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q292",
+  "id": "q315",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6471,7 +6986,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q293",
+  "id": "q316",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6493,7 +7008,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q294",
+  "id": "q317",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6515,7 +7030,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q295",
+  "id": "q318",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6537,7 +7052,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q296",
+  "id": "q319",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6559,7 +7074,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q297",
+  "id": "q320",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6581,7 +7096,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q298",
+  "id": "q321",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6603,7 +7118,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q299",
+  "id": "q322",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6625,7 +7140,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q300",
+  "id": "q323",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6647,7 +7162,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q301",
+  "id": "q324",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6669,7 +7184,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q302",
+  "id": "q325",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6691,7 +7206,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q303",
+  "id": "q326",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6713,7 +7228,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q304",
+  "id": "q327",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6735,7 +7250,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q305",
+  "id": "q328",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6757,7 +7272,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q306",
+  "id": "q329",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6779,7 +7294,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q307",
+  "id": "q330",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6801,7 +7316,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q308",
+  "id": "q331",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6823,7 +7338,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q309",
+  "id": "q332",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6845,7 +7360,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q310",
+  "id": "q333",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6867,7 +7382,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q311",
+  "id": "q334",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6889,7 +7404,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q312",
+  "id": "q335",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6911,7 +7426,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q313",
+  "id": "q336",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6933,7 +7448,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q314",
+  "id": "q337",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6955,7 +7470,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q315",
+  "id": "q338",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6977,7 +7492,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q316",
+  "id": "q339",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -6999,7 +7514,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q317",
+  "id": "q340",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7021,7 +7536,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q318",
+  "id": "q341",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7043,7 +7558,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q319",
+  "id": "q342",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7065,7 +7580,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q320",
+  "id": "q343",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7087,7 +7602,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q321",
+  "id": "q344",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7109,7 +7624,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q322",
+  "id": "q345",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7131,7 +7646,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q323",
+  "id": "q346",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7153,7 +7668,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q324",
+  "id": "q347",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7175,7 +7690,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q325",
+  "id": "q348",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7197,7 +7712,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q326",
+  "id": "q349",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7219,7 +7734,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q327",
+  "id": "q350",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7241,7 +7756,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q328",
+  "id": "q351",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7263,7 +7778,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q329",
+  "id": "q352",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7285,7 +7800,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q330",
+  "id": "q353",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7307,7 +7822,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q331",
+  "id": "q354",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7329,7 +7844,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q332",
+  "id": "q355",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7351,7 +7866,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q333",
+  "id": "q356",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7373,7 +7888,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q334",
+  "id": "q357",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7395,7 +7910,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q335",
+  "id": "q358",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7417,7 +7932,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q336",
+  "id": "q359",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7439,7 +7954,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q337",
+  "id": "q360",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7461,7 +7976,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q338",
+  "id": "q361",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7483,7 +7998,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q339",
+  "id": "q362",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7505,7 +8020,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q340",
+  "id": "q363",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7527,7 +8042,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q341",
+  "id": "q364",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7549,7 +8064,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q342",
+  "id": "q365",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7571,7 +8086,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q343",
+  "id": "q366",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7593,7 +8108,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q344",
+  "id": "q367",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7615,7 +8130,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q345",
+  "id": "q368",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7637,7 +8152,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q346",
+  "id": "q369",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7659,7 +8174,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q347",
+  "id": "q370",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7681,7 +8196,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q348",
+  "id": "q371",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7703,7 +8218,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q349",
+  "id": "q372",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7725,7 +8240,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q350",
+  "id": "q373",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7747,7 +8262,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q351",
+  "id": "q374",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7769,7 +8284,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q352",
+  "id": "q375",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7791,7 +8306,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q353",
+  "id": "q376",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7813,7 +8328,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q354",
+  "id": "q377",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7835,7 +8350,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q355",
+  "id": "q378",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7857,7 +8372,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q356",
+  "id": "q379",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7879,7 +8394,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q357",
+  "id": "q380",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7901,7 +8416,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q358",
+  "id": "q381",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7923,7 +8438,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q359",
+  "id": "q382",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7945,7 +8460,1063 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q360",
+  "id": "q383",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "在哲学史上第一次科学地对哲学基本问题作出完整概括和论证的是：",
+  "options": [
+   "黑格尔",
+   "费尔巴哈",
+   "马克思",
+   "恩格斯"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「恩格斯」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q384",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "划分唯物主义和唯心主义的标准是：",
+  "options": [
+   "是否承认世界的统一性",
+   "物质与意识何者为第一性的问题",
+   "物质与意识是否具有同一性的问题",
+   "世界是联系发展的还是孤立静止的"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「物质与意识何者为第一性的问题」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q385",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "对哲学基本问题第二个方面即思维能否认识或正确认识存在、或者世界是否可知的问题作不同回答，哲学上划分为：",
+  "options": [
+   "唯物主义和唯心主义",
+   "反映论和先验论",
+   "可知论和不可知论",
+   "唯物史观和唯心史观"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「可知论和不可知论」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q386",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "在哲学的发展过程中，存在着许多观点或学派的对立和斗争，其中最基本的斗争是：",
+  "options": [
+   "唯物主义与唯心主义的斗争",
+   "辩证法与形而上学的斗争",
+   "一元论与二元论的斗争",
+   "可知论与不可知论的斗争"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「唯物主义与唯心主义的斗争」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q387",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "列宁对辩证唯物主义物质范畴的定义是通过：",
+  "options": [
+   "物质与意识的关系界定的",
+   "个别与一般的关系界定的",
+   "哲学与具体科学的关系界定的",
+   "认识与实践的关系界定的"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「物质与意识的关系界定的」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q388",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "“物体是不依赖我们思想的东西，与空间的某个部分相合或具有同样的广延。”这种物质观是：",
+  "options": [
+   "形而上学唯物主义物质观",
+   "辩证唯物主义物质观",
+   "唯心主义物质观",
+   "朴素唯物主义物质观"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「形而上学唯物主义物质观」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q389",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "人类意识是自然界长期发展的产物，它大致经历了以下三个决定性环节：",
+  "options": [
+   "感觉、知觉、表象",
+   "概念、判断、推理",
+   "感性认识、理性认识、实践",
+   "刺激感应性、感觉和心理、意识"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「刺激感应性、感觉和心理、意识」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q390",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "鲁迅说过：“天才们无论怎样说大话，还是不能凭空创造，描神画鬼，毫无对证， 本可以专靠神思，所谓‘天马行空’地挥写了。然而他们写出来的却是三只眼、长颈子，也就是在正常的人体身上增加一只眼，拉长了颈子二三尺而已。”这段话说明， 人们头脑中的鬼神观念：",
+  "options": [
+   "是头脑中主观自生的",
+   "来自人的思维活动",
+   "人脑对鬼神的反映",
+   "归根到底来自客观物质世界"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「归根到底来自客观物质世界」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q391",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "马克思主义认为，世界的真正统一性在于它的：",
+  "options": [
+   "实践性",
+   "运动性",
+   "物质性",
+   "客观性"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「物质性」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q392",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "马克思主义哲学认为世界在本质上是：",
+  "options": [
+   "各种物质实体的总和",
+   "多样性的物质统一",
+   "物质和精神的统一",
+   "主体和客体的统一"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「多样性的物质统一」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q393",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "设想不运动的物质，将导致：",
+  "options": [
+   "形而上学",
+   "唯心主义",
+   "相对主义",
+   "庸俗唯物主义"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「形而上学」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q394",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "设想无物质的运动，将导致：",
+  "options": [
+   "形而上学",
+   "唯心主义",
+   "相对主义",
+   "庸俗唯物主义"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「唯心主义」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q395",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "“坐地日行八万里，巡天遥看一千河”，这一诗句包含的哲理是：",
+  "options": [
+   "物质运动的无限性和有限性是统一的",
+   "物质运动的客观性和时空的主观性是统一的",
+   "时空的无限性和有限性是统一的",
+   "运动和静止是统一的"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「运动和静止是统一的」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q396",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "“旧唯物主义是半截子的唯物主义”，这是指：",
+  "options": [
+   "旧唯物主义是形而上学唯物主义",
+   "旧唯物主义是机械唯物主义",
+   "旧唯物主义在社会历史观上是唯心主义",
+   "旧唯物主义割裂了运动与静止的辩证关系"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「旧唯物主义在社会历史观上是唯心主义」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q397",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "既是自然界与人类社会分化统一的历史前提，又是自然界与人类社会统一起来的现实基础，指的是：",
+  "options": [
+   "运动",
+   "实践",
+   "精神生产",
+   "物质生产"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「实践」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q398",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "马克思主义认为，实践是：",
+  "options": [
+   "人们适应外部环境的本能活动",
+   "人们能动地认识世界的精神活动",
+   "人们社会生活中的一切自觉活动",
+   "人类能动地改造世界的客观物质活动"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「人类能动地改造世界的客观物质活动」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q399",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "决定其他一切活动的最基本的实践活动是：",
+  "options": [
+   "生产实践",
+   "处理人与人之间社会关系的实践",
+   "科学实验",
+   "艺术创作活动"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「生产实践」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q400",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "“蜜蜂建筑蜂房的本领使人间的许多建筑师感到惭愧。但是最蹩脚的建筑师从一开始就比最灵巧的蜜蜂高明的地方，是他在用蜂腊建筑蜂房以前，已经在自已的头脑中把它建成了。”这句话突出地说明了实践具有：",
+  "options": [
+   "客观物质性",
+   "自觉能动性",
+   "社会历史性",
+   "直接现实性"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「自觉能动性」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q401",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "马克思主义哲学与唯心主义哲学、旧唯物主义哲学的根本区别在于：",
+  "options": [
+   "坚持人的主体地位",
+   "坚持物质第一性、意识第二性",
+   "坚持用辩证发展的观点去认识世界",
+   "坚持从客观的物质实践活动去理解现实世界"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「坚持从客观的物质实践活动去理解现实世界」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q402",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "认为“任何一个事物都和物质世界的其它事物处于普遍联系之中”，这是：",
+  "options": [
+   "唯物辩证法的观点",
+   "唯心主义诡辩论的错误观点",
+   "形而上学的观点",
+   "机械唯物主义的观点"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「唯物辩证法的观点」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q403",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "唯物辩证法理论体系的实质和核心指的是：",
+  "options": [
+   "对立统一规律",
+   "质量互变规律",
+   "否定之否定规律",
+   "物质与意识关系的原理"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「对立统一规律」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q404",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "区分新旧事物的标志在于看新事物：",
+  "options": [
+   "是不是得到大多数人的承认",
+   "是不是有新形式和新特点",
+   "是不是符合事物发展规律、具有强大的生命力",
+   "是不是在新的历史条件下出现的"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「是不是符合事物发展规律、具有强大的生命力」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q405",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "对“失败是成功之母”的理解，正确的是：",
+  "options": [
+   "失败之后一定会成功",
+   "成功之前必然会经历失败",
+   "要从失败走向成功需要一定的条件",
+   "失败与成功是一致的"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「要从失败走向成功需要一定的条件」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q406",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "人们常说要注意发挥“后发优势”，这里的“后发”与“优势”的关系是：",
+  "options": [
+   "后发是绝对的优势",
+   "后发都能成为优势",
+   "在一定条件下后发才能成为优势",
+   "后发只能是劣势"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「在一定条件下后发才能成为优势」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q407",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "唯物辩证法认为，矛盾双方在一定条件下的转化是：",
+  "options": [
+   "由低级向高级转化",
+   "向任何一个方向转化",
+   "向有利于自己的方向转化",
+   "向着自己的对立面转化"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「向着自己的对立面转化」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q408",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "下列有关矛盾的观点中，错误的观点是：",
+  "options": [
+   "外因通过内因起作用",
+   "生于忧患、死于安乐",
+   "矛盾斗争性的作用是造成矛盾双方力量对比发生变化的唯一原因",
+   "不同学派、不同学术观点之争是推动科学认识发展的重要动力"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「矛盾斗争性的作用是造成矛盾双方力量对比发生变化的唯一原因」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q409",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "事物发展的动力是：",
+  "options": [
+   "矛盾的同一性",
+   "矛盾的斗争性",
+   "矛盾的同一性和斗争性相结合",
+   "矛盾的普遍性和特殊性相结合"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「矛盾的同一性和斗争性相结合」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q410",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "我国现代化建设实行的“独立自主，自力更生”和“对外开放”方针的理论依据是：",
+  "options": [
+   "内因外因辩证关系原理",
+   "主次矛盾相互转化的原理",
+   "质量互变原理",
+   "辩证否定的原理"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「内因外因辩证关系原理」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q411",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "黑格尔曾说：“一个志在有大成就的人，他必须如歌德所说，知道限制自己。反之， 什么事都想做的人，其实什么事都不能做，而终归于失败。”这段话是要告诉我们：",
+  "options": [
+   "要学会分清事物矛盾的性质",
+   "要不畏困难勤奋努力",
+   "要学会解决不同矛盾用不同的方法",
+   "要抓主要矛盾不要平均使用力量"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「要抓主要矛盾不要平均使用力量」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q412",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "主要矛盾和非主要矛盾、矛盾的主要方面和非主要方面辩证关系的原理要求我们在处理矛盾时要：",
+  "options": [
+   "坚持均衡论和重点论的统一",
+   "坚持均衡论和一点论的统一",
+   "坚持重点论和两点论的统一",
+   "坚持发展观点看问题"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「坚持重点论和两点论的统一」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q413",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "条件对事物发展：",
+  "options": [
+   "起决定作用",
+   "不起任何作用",
+   "起促进或延缓作用",
+   "有时起作用有时不起作用"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「起促进或延缓作用」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q414",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "在实际工作中，要注意掌握分寸，防止“过”或“不及”，这在哲学上属于：",
+  "options": [
+   "抓住事物的主要矛盾",
+   "确定事物的质",
+   "认识事物的量",
+   "把握事物的度"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「把握事物的度」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q415",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "“不积跬步，无以至千里；不积小流，无以成江海”所包含的哲理是：",
+  "options": [
+   "量变是质变的必然前提和准备",
+   "事物都是联系的",
+   "事物是质和量的统一",
+   "客观规律性和主观能动性的关系"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「量变是质变的必然前提和准备」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q416",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "“善不积不足以成名，恶不积不足以灭身”，是要说明的是：",
+  "options": [
+   "内因和外因的关系",
+   "量变和质变的关系",
+   "同一性和斗争性的关系",
+   "肯定和否定的关系"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「量变和质变的关系」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q417",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "在总量没有增减的条件下，事物结构变化也会引起质变是：",
+  "options": [
+   "形而上学观点",
+   "诡辩论观点",
+   "唯心主义观点",
+   "唯物辩证法观点"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「唯物辩证法观点」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q418",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "资本主义社会从自由竞争到垄断阶段的变化是：",
+  "options": [
+   "根本性的质变",
+   "单纯的量变",
+   "总的量变过程中的部分质变",
+   "质变过程中的量的扩张"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「总的量变过程中的部分质变」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q419",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "唯物辩证法的否定方面指的是：",
+  "options": [
+   "事物中居主导地位的方面",
+   "事物中促进其灭亡的方面",
+   "事物中代表旧的方面",
+   "事物中决定其性质的方面"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「事物中促进其灭亡的方面」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q420",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "辩证法的否定即“扬弃”，它的含义是指：",
+  "options": [
+   "事物中好的方面和坏的方面的结合",
+   "完全抛弃",
+   "纯粹的否定",
+   "既克服又保留"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「既克服又保留」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q421",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "下列各项表述中，属于因果关系的有：",
+  "options": [
+   "千里之堤，毁于蚁穴",
+   "神龟虽寿，犹有竟时",
+   "得道多助，失道寡助",
+   "孟冬十月，北风徘徊"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「得道多助，失道寡助」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q422",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "黑格尔说：“割下来的手只是名义上的手”，是要说明",
+  "options": [
+   "可能离不开现实",
+   "部分离不开整体",
+   "结果离不开原因",
+   "现实离不开本质"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「部分离不开整体」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q423",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "荀子说：“天行有常，不为尧存，不为桀亡。”说明了：",
+  "options": [
+   "规律是客观的",
+   "规律是可知的",
+   "人的理性为自然立法",
+   "人在规律面前是无所作为的"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「规律是客观的」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q424",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "社会规律与自然规律的区别在于：",
+  "options": [
+   "自然规律的客观的，社会规律是主观的",
+   "自然规律自发地盲目地起作用，社会规律是通过人们有意识地活动来实现的",
+   "自然规律没有阶级性，社会规律有阶级性",
+   "自然规律可以认识，社会规律是难以捉摸的"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「自然规律自发地盲目地起作用，社会规律是通过人们有意识地活动来实现的」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q425",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "“劳动过程结束时得到的结果，在这个过程开始时就已经在劳动者的表象中存在着， 即已经观念地存在着。”这句话更好地说明了：",
+  "options": [
+   "意识具有目的性和计划性",
+   "意识决定物质",
+   "意识活动具有创造性",
+   "意识具有指导实践改造客观世界的作用"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「意识具有目的性和计划性」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q426",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "承认人的观念、情绪等对人体生理活动有重要影响，这是：",
+  "options": [
+   "辩证唯物主义的观点",
+   "唯意志论的观点",
+   "机械论的观点",
+   "唯心主义的观点"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「辩证唯物主义的观点」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q427",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "中国有句俗话说：“公说公有理，婆说婆有理” 。这句话说明：",
+  "options": [
+   "意识具有主观性",
+   "意识是人随意创造的",
+   "意识不受认识对象的制约",
+   "意识的内容和形式都是主观的"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「意识具有主观性」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q428",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "“人有多大胆，地有多大产”观点的错误在于：",
+  "options": [
+   "夸大了意识的能动性",
+   "夸大了运动的绝对性",
+   "夸大了真理的相对性",
+   "夸大了矛盾的特殊性"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「夸大了意识的能动性」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q429",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "物质和意识关系是：",
+  "options": [
+   "物质决定意识，意识不反作用于物质",
+   "物质决定意识，物质对意识有能动作用",
+   "物质决定意识，意识也决定物质",
+   "物质决定意识，意识反作用于物质"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「物质决定意识，意识反作用于物质」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q430",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "正确发挥意识能动作用的最重要的前提是：",
+  "options": [
+   "充分调动个人的积极性",
+   "充分发挥集体智慧的作用",
+   "对保守思想的彻底克服",
+   "正确认识和尊重客观规律"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「正确认识和尊重客观规律」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q431",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7969,7 +9540,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q361",
+  "id": "q432",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -7993,7 +9564,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q362",
+  "id": "q433",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8017,7 +9588,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q363",
+  "id": "q434",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8041,7 +9612,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q364",
+  "id": "q435",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8066,7 +9637,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q365",
+  "id": "q436",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8090,7 +9661,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q366",
+  "id": "q437",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8115,7 +9686,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q367",
+  "id": "q438",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8140,7 +9711,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q368",
+  "id": "q439",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8165,7 +9736,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q369",
+  "id": "q440",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8189,7 +9760,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q370",
+  "id": "q441",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8213,7 +9784,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q371",
+  "id": "q442",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8238,7 +9809,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q372",
+  "id": "q443",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8263,7 +9834,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q373",
+  "id": "q444",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8289,7 +9860,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q374",
+  "id": "q445",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8313,7 +9884,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q375",
+  "id": "q446",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8339,7 +9910,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q376",
+  "id": "q447",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8363,7 +9934,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q377",
+  "id": "q448",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8390,7 +9961,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q378",
+  "id": "q449",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8414,7 +9985,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q379",
+  "id": "q450",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8439,7 +10010,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q380",
+  "id": "q451",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8464,7 +10035,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q381",
+  "id": "q452",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8490,7 +10061,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q382",
+  "id": "q453",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8517,7 +10088,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q383",
+  "id": "q454",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8543,7 +10114,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q384",
+  "id": "q455",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8568,7 +10139,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q385",
+  "id": "q456",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8593,7 +10164,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q386",
+  "id": "q457",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8619,7 +10190,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q387",
+  "id": "q458",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8646,7 +10217,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q388",
+  "id": "q459",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8670,7 +10241,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q389",
+  "id": "q460",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8695,7 +10266,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q390",
+  "id": "q461",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8721,7 +10292,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q391",
+  "id": "q462",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8746,7 +10317,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q392",
+  "id": "q463",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8771,7 +10342,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q393",
+  "id": "q464",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8795,7 +10366,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q394",
+  "id": "q465",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8820,7 +10391,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q395",
+  "id": "q466",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8844,7 +10415,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q396",
+  "id": "q467",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8870,7 +10441,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q397",
+  "id": "q468",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8894,7 +10465,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q398",
+  "id": "q469",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8918,7 +10489,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q399",
+  "id": "q470",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8943,7 +10514,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q400",
+  "id": "q471",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8969,7 +10540,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q401",
+  "id": "q472",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8993,7 +10564,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q402",
+  "id": "q473",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9018,7 +10589,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q403",
+  "id": "q474",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9044,7 +10615,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q404",
+  "id": "q475",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9069,7 +10640,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q405",
+  "id": "q476",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9093,7 +10664,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q406",
+  "id": "q477",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9117,7 +10688,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q407",
+  "id": "q478",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9141,7 +10712,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q408",
+  "id": "q479",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9165,7 +10736,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q409",
+  "id": "q480",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9190,7 +10761,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q410",
+  "id": "q481",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9216,7 +10787,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q411",
+  "id": "q482",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9241,7 +10812,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q412",
+  "id": "q483",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9266,7 +10837,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q413",
+  "id": "q484",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9292,7 +10863,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q414",
+  "id": "q485",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9319,7 +10890,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q415",
+  "id": "q486",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9343,7 +10914,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q416",
+  "id": "q487",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9369,7 +10940,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q417",
+  "id": "q488",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9393,7 +10964,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q418",
+  "id": "q489",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9417,7 +10988,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q419",
+  "id": "q490",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9441,7 +11012,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q420",
+  "id": "q491",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9465,7 +11036,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q421",
+  "id": "q492",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9491,7 +11062,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q422",
+  "id": "q493",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9515,7 +11086,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q423",
+  "id": "q494",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9542,7 +11113,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q424",
+  "id": "q495",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9568,7 +11139,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q425",
+  "id": "q496",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9592,7 +11163,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q426",
+  "id": "q497",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9617,7 +11188,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q427",
+  "id": "q498",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9642,7 +11213,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q428",
+  "id": "q499",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9667,7 +11238,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q429",
+  "id": "q500",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9693,7 +11264,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q430",
+  "id": "q501",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9719,7 +11290,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q431",
+  "id": "q502",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9746,7 +11317,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q432",
+  "id": "q503",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9772,7 +11343,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q433",
+  "id": "q504",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9796,7 +11367,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q434",
+  "id": "q505",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9821,7 +11392,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q435",
+  "id": "q506",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9845,7 +11416,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q436",
+  "id": "q507",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9869,7 +11440,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q437",
+  "id": "q508",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9892,7 +11463,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q438",
+  "id": "q509",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9916,7 +11487,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q439",
+  "id": "q510",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9940,7 +11511,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q440",
+  "id": "q511",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9964,7 +11535,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q441",
+  "id": "q512",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9988,7 +11559,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q442",
+  "id": "q513",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10012,7 +11583,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q443",
+  "id": "q514",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10039,7 +11610,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q444",
+  "id": "q515",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10064,7 +11635,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q445",
+  "id": "q516",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10088,7 +11659,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q446",
+  "id": "q517",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10114,7 +11685,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q447",
+  "id": "q518",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10139,7 +11710,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q448",
+  "id": "q519",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10165,7 +11736,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q449",
+  "id": "q520",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10192,7 +11763,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q450",
+  "id": "q521",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10219,7 +11790,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q451",
+  "id": "q522",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10246,7 +11817,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q452",
+  "id": "q523",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10272,7 +11843,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q453",
+  "id": "q524",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10298,7 +11869,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q454",
+  "id": "q525",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10323,7 +11894,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q455",
+  "id": "q526",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10346,7 +11917,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q456",
+  "id": "q527",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10371,7 +11942,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q457",
+  "id": "q528",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10395,7 +11966,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q458",
+  "id": "q529",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10419,7 +11990,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q459",
+  "id": "q530",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10442,7 +12013,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q460",
+  "id": "q531",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10467,7 +12038,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q461",
+  "id": "q532",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10491,7 +12062,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q462",
+  "id": "q533",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10515,7 +12086,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q463",
+  "id": "q534",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10539,7 +12110,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q464",
+  "id": "q535",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10564,7 +12135,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q465",
+  "id": "q536",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10589,7 +12160,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q466",
+  "id": "q537",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10613,7 +12184,480 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q467",
+  "id": "q538",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "二元论的错误在于：",
+  "options": [
+   "把物质和精神绝对地对立起来",
+   "把物质与运动对立起来",
+   "把运动与静止对立起来",
+   "否认世界的统一性"
+  ],
+  "answer": [
+   0,
+   3
+  ],
+  "explanation": "正确答案是AD。A项「把物质和精神绝对地对立起来」，D项「否认世界的统一性」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q539",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "马克思说： “社会生活在本质上是实践的。”社会生活的实践性主要表现在：",
+  "options": [
+   "实践是社会历史的主体",
+   "实践是社会关系形成的基础",
+   "实践形成了社会生活的基本领域",
+   "实践构成了社会发展的动力"
+  ],
+  "answer": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是BCD。B项「实践是社会关系形成的基础」，C项「实践形成了社会生活的基本领域」，D项「实践构成了社会发展的动力」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q540",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "哲学基本问题的两个方面指的是：",
+  "options": [
+   "世界是否联系和发展的问题",
+   "思维与存在何者为第一性的问题",
+   "思维与存在是否具有同一性的问题",
+   "是否承认思维与存在的问题"
+  ],
+  "answer": [
+   1,
+   2
+  ],
+  "explanation": "正确答案是BC。B项「思维与存在何者为第一性的问题」，C项「思维与存在是否具有同一性的问题」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q541",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "矛盾同一性在事物发展中的作用表现在：",
+  "options": [
+   "矛盾双方在相互依存中得到发展",
+   "调和矛盾双方的对立",
+   "规定着事物转化的可能和发展的趋势",
+   "使矛盾双方相互吸取有利于自身的因素而得到发展"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ACD。A项「矛盾双方在相互依存中得到发展」，C项「规定着事物转化的可能和发展的趋势」，D项「使矛盾双方相互吸取有利于自身的因素而得到发展」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q542",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "矛盾斗争性的作用表现在：",
+  "options": [
+   "促进矛盾双方力量的变化为矛盾转化创造条件",
+   "促成旧的矛盾统一体的破裂和新的矛盾统一体的产生",
+   "使对立的双方相互联结形成矛盾统一体",
+   "使矛盾双方相互吸取有利于自身的因素而得到发展"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "正确答案是AB。A项「促进矛盾双方力量的变化为矛盾转化创造条件」，B项「促成旧的矛盾统一体的破裂和新的矛盾统一体的产生」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q543",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "下列观点中，哪些是唯物主义都具有的观点：",
+  "options": [
+   "物质决定意识",
+   "世界是可知的",
+   "意识对物质具有反作用",
+   "意识是主体对客体的反映"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "正确答案是ABD。A项「物质决定意识」，B项「世界是可知的」，D项「意识是主体对客体的反映」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q544",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "社会历史发展的客观规律性在于：",
+  "options": [
+   "社会发展规律不以人们的意志为转移反而决定人们的意志和愿望",
+   "任何个人的意志在社会历史发展中的作用都等于零",
+   "社会发展规律存在于人们的自觉活动之外",
+   "个人的意志只能加速或延缓社会历史发展的进程而不能改变社会发展的总趋势"
+  ],
+  "answer": [
+   0,
+   3
+  ],
+  "explanation": "正确答案是AD。A项「社会发展规律不以人们的意志为转移反而决定人们的意志和愿望」，D项「个人的意志只能加速或延缓社会历史发展的进程而不能改变社会发展的总趋势」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q545",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "尽管历史上罗马教庭把哥白尼的“日心说”当作“异端邪说”加以打击，毁掉哥白尼的书，烧死布鲁诺，监禁伽里略，但这既不能改变地球绕太阳运转的规律，也不能阻止人们接受“日心说”。这些事实说明了",
+  "options": [
+   "客观规律不以人的意志为转移",
+   "人们可以随心所欲地支配规律",
+   "真理中包含着不依赖于人的客观内容",
+   "真理终究会战胜谬误"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ACD。A项「客观规律不以人的意志为转移」，C项「真理中包含着不依赖于人的客观内容」，D项「真理终究会战胜谬误」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q546",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "矛盾力量发展的不平衡性表现在：",
+  "options": [
+   "在复杂的矛盾体系中有对抗性矛盾和非对抗性矛盾",
+   "在复杂的矛盾体系中有主要矛盾和非主要矛盾",
+   "在一个具体矛盾中有矛盾的主要方面和非主要方面",
+   "在复杂的矛盾体系中有基本矛盾和非基本矛盾"
+  ],
+  "answer": [
+   1,
+   2
+  ],
+  "explanation": "正确答案是BC。B项「在复杂的矛盾体系中有主要矛盾和非主要矛盾」，C项「在一个具体矛盾中有矛盾的主要方面和非主要方面」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q547",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "社会规律是人们自己的“社会行动的规律”，这是因为：",
+  "options": [
+   "人是社会历史的主体",
+   "人们自己创造自己的历史",
+   "历史发展方向是由人的思想和行动决定的",
+   "社会规律存在和实现于实践活动之中"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "正确答案是ABD。A项「人是社会历史的主体」，B项「人们自己创造自己的历史」，D项「社会规律存在和实现于实践活动之中」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q548",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "马克思主义哲学的产生是人类认识史上的伟大变革，因为它：",
+  "options": [
+   "实现了唯物主义和辩证法的统一",
+   "实现了自然观和历史观的统一",
+   "使哲学发展到了顶峰",
+   "正确地解决了哲学与各门具体科学的关系"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "正确答案是ABD。A项「实现了唯物主义和辩证法的统一」，B项「实现了自然观和历史观的统一」，D项「正确地解决了哲学与各门具体科学的关系」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q549",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "下列各项属于新事物优越于旧事物的原因的有：",
+  "options": [
+   "新事物是在新的历史条件下产生的",
+   "新事物具有旧事物所没有的新形式",
+   "新事物具有新的结构和功能适应已经变化的环境和条件",
+   "新事物保留了旧事物中积极的因素并增添了旧事物不能容纳的新内容"
+  ],
+  "answer": [
+   2,
+   3
+  ],
+  "explanation": "正确答案是CD。C项「新事物具有新的结构和功能适应已经变化的环境和条件」，D项「新事物保留了旧事物中积极的因素并增添了旧事物不能容纳的新内容」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q550",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "辩证法和形而上学的对立表现在：",
+  "options": [
+   "是否承认矛盾以及矛盾是事物发展的动力",
+   "是否承认世界是可以认识的",
+   "是否承认世界上的事物是普遍联系的",
+   "是否承认世界上的事物是运动发展的"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ACD。A项「是否承认矛盾以及矛盾是事物发展的动力」，C项「是否承认世界上的事物是普遍联系的」，D项「是否承认世界上的事物是运动发展的」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q551",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "“量体裁衣”、“对症下药”所包含的哲理是：",
+  "options": [
+   "任何事物都存在着矛盾",
+   "切忌“一刀切”",
+   "不同质的矛盾用不同的方法来处理",
+   "矛盾无处不在，无时不有"
+  ],
+  "answer": [
+   1,
+   2
+  ],
+  "explanation": "正确答案是BC。B项「切忌“一刀切”」，C项「不同质的矛盾用不同的方法来处理」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q552",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "辩证否定观认为：",
+  "options": [
+   "辩证否定是事物的自我否定",
+   "辩证否定是事物发展的环节",
+   "辩证否定是事物联系的环节",
+   "辩证否定的实质是“扬弃”"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「辩证否定是事物的自我否定」，B项「辩证否定是事物发展的环节」，C项「辩证否定是事物联系的环节」，D项「辩证否定的实质是“扬弃”」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q553",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "下列见解中，能引导人们正确地发挥主观能动作用的有：",
+  "options": [
+   "根据实际情况，积极创造有利条件",
+   "有条件要上，没有条件也要上",
+   "从现实条件出发，尊重客观规律",
+   "量体裁衣，对症下药"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explanation": "正确答案是AC。A项「根据实际情况，积极创造有利条件」，C项「从现实条件出发，尊重客观规律」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q554",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "判断一个事物是否是新事物的错误观点是：",
+  "options": [
+   "根据它时间上出现的先后",
+   "根据它的力量是否强大",
+   "是否符合事物发展的必然趋势",
+   "是否具有强大的生命力和广阔的发展前途"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "正确答案是AB。A项「根据它时间上出现的先后」，B项「根据它的力量是否强大」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q555",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "下列各项正确反映量变与质变的辩证关系的有：",
+  "options": [
+   "量变是质变的前提和必要准备",
+   "质变是量变的必然结果",
+   "质变体现和巩固量变的成果并为新的量变开拓道路",
+   "量变和质变相互转化过程体现了事物发展的连续性和非连续性的统一"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「量变是质变的前提和必要准备」，B项「质变是量变的必然结果」，C项「质变体现和巩固量变的成果并为新的量变开拓道路」，D项「量变和质变相互转化过程体现了事物发展的连续性和非连续性的统一」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q556",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "下列表述，能体现重视矛盾特殊性的有：",
+  "options": [
+   "量体裁衣，对症下药",
+   "欲擒故纵，声东击西",
+   "因时制宜，因地制宜",
+   "乐极生悲，物极必反"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explanation": "正确答案是AC。A项「量体裁衣，对症下药」，C项「因时制宜，因地制宜」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q557",
+  "type": "multi",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "唯物辩证法的实质和核心是对立统一规律，这是因为：",
+  "options": [
+   "对立统一规律揭示了事物联系的内容和发展的动力",
+   "对立统一规律是贯穿辩证法其他规律和范畴的中心线索",
+   "建立在对立统一规律基础之上的矛盾分析法是认识事物的根本方法",
+   "是否承认对立统一规律是辩证法和形而上学对立和斗争的焦点 ，错的打“×”）"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「对立统一规律揭示了事物联系的内容和发展的动力」，B项「对立统一规律是贯穿辩证法其他规律和范畴的中心线索」，C项「建立在对立统一规律基础之上的矛盾分析法是认识事物的根本方法」，D项「是否承认对立统一规律是辩证法和形而上学对立和斗争的焦点 ，错的打“×”）」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q558",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10633,7 +12677,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q468",
+  "id": "q559",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10653,7 +12697,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q469",
+  "id": "q560",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10673,7 +12717,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q470",
+  "id": "q561",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10693,7 +12737,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q471",
+  "id": "q562",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10713,7 +12757,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q472",
+  "id": "q563",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10733,7 +12777,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q473",
+  "id": "q564",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10753,7 +12797,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q474",
+  "id": "q565",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10773,7 +12817,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q475",
+  "id": "q566",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10793,7 +12837,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q476",
+  "id": "q567",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10813,7 +12857,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q477",
+  "id": "q568",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10833,7 +12877,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q478",
+  "id": "q569",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10853,7 +12897,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q479",
+  "id": "q570",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10873,7 +12917,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q480",
+  "id": "q571",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10893,7 +12937,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q481",
+  "id": "q572",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10913,7 +12957,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q482",
+  "id": "q573",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10933,7 +12977,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q483",
+  "id": "q574",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10953,7 +12997,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q484",
+  "id": "q575",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10973,7 +13017,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q485",
+  "id": "q576",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10993,7 +13037,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q486",
+  "id": "q577",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11013,7 +13057,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q487",
+  "id": "q578",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11033,7 +13077,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q488",
+  "id": "q579",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11053,7 +13097,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q489",
+  "id": "q580",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11073,7 +13117,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q490",
+  "id": "q581",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11093,7 +13137,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q491",
+  "id": "q582",
   "type": "judge",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11113,7 +13157,247 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q492",
+  "id": "q583",
+  "type": "judge",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "世界观就是哲学。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q584",
+  "type": "judge",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "唯物主义认识论都是可知论，唯心主义认识论都是不可知论。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q585",
+  "type": "judge",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "运动是绝对的，静止是相对的。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q586",
+  "type": "judge",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "错误的思想也是对客观事物的反映。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q587",
+  "type": "judge",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "一切以时间、地点和条件为转移。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q588",
+  "type": "judge",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "人的意识不仅反映客观世界，并且创造客观世界。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q589",
+  "type": "judge",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "任何现实存在的事物都是共性和个性的有机统一。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q590",
+  "type": "judge",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "具体问题具体分析是马克思主义活的灵魂。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q591",
+  "type": "judge",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "假象不表现事物的本质。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q592",
+  "type": "judge",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "社会规律形成于人的自觉活动中，因而社会规律不具有客观性。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q593",
+  "type": "judge",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "实践是人的存在方式。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q594",
+  "type": "judge",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
+  "stem": "思想有多远，我们就能走多远。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q595",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11135,7 +13419,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q493",
+  "id": "q596",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11157,7 +13441,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q494",
+  "id": "q597",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11179,7 +13463,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q495",
+  "id": "q598",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11201,7 +13485,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q496",
+  "id": "q599",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11223,7 +13507,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q497",
+  "id": "q600",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11245,7 +13529,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q498",
+  "id": "q601",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11267,7 +13551,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q499",
+  "id": "q602",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11289,7 +13573,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q500",
+  "id": "q603",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11311,7 +13595,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q501",
+  "id": "q604",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11333,7 +13617,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q502",
+  "id": "q605",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11355,7 +13639,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q503",
+  "id": "q606",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11377,7 +13661,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q504",
+  "id": "q607",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11399,7 +13683,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q505",
+  "id": "q608",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11421,7 +13705,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q506",
+  "id": "q609",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11443,7 +13727,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q507",
+  "id": "q610",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11465,7 +13749,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q508",
+  "id": "q611",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11487,7 +13771,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q509",
+  "id": "q612",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11509,7 +13793,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q510",
+  "id": "q613",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11531,7 +13815,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q511",
+  "id": "q614",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11553,7 +13837,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q512",
+  "id": "q615",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11575,7 +13859,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q513",
+  "id": "q616",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11597,7 +13881,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q514",
+  "id": "q617",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11619,7 +13903,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q515",
+  "id": "q618",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11641,7 +13925,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q516",
+  "id": "q619",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11663,7 +13947,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q517",
+  "id": "q620",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11685,7 +13969,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q518",
+  "id": "q621",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11707,7 +13991,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q519",
+  "id": "q622",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11729,7 +14013,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q520",
+  "id": "q623",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11751,7 +14035,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q521",
+  "id": "q624",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11773,7 +14057,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q522",
+  "id": "q625",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11795,7 +14079,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q523",
+  "id": "q626",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11817,7 +14101,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q524",
+  "id": "q627",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11839,7 +14123,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q525",
+  "id": "q628",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11861,7 +14145,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q526",
+  "id": "q629",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11883,7 +14167,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q527",
+  "id": "q630",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11905,7 +14189,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q528",
+  "id": "q631",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11927,7 +14211,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q529",
+  "id": "q632",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11949,7 +14233,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q530",
+  "id": "q633",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11971,7 +14255,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q531",
+  "id": "q634",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -11993,7 +14277,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q532",
+  "id": "q635",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12015,7 +14299,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q533",
+  "id": "q636",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12037,7 +14321,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q534",
+  "id": "q637",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12059,7 +14343,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q535",
+  "id": "q638",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12081,7 +14365,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q536",
+  "id": "q639",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12103,7 +14387,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q537",
+  "id": "q640",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12125,7 +14409,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q538",
+  "id": "q641",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12147,7 +14431,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q539",
+  "id": "q642",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12169,7 +14453,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q540",
+  "id": "q643",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12191,7 +14475,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q541",
+  "id": "q644",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12213,7 +14497,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q542",
+  "id": "q645",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12235,7 +14519,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q543",
+  "id": "q646",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12257,7 +14541,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q544",
+  "id": "q647",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12279,7 +14563,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q545",
+  "id": "q648",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12301,7 +14585,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q546",
+  "id": "q649",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12323,7 +14607,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q547",
+  "id": "q650",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12345,7 +14629,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q548",
+  "id": "q651",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12367,7 +14651,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q549",
+  "id": "q652",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12389,7 +14673,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q550",
+  "id": "q653",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12411,7 +14695,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q551",
+  "id": "q654",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12433,7 +14717,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q552",
+  "id": "q655",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12455,7 +14739,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q553",
+  "id": "q656",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12477,7 +14761,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q554",
+  "id": "q657",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12499,7 +14783,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q555",
+  "id": "q658",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12521,7 +14805,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q556",
+  "id": "q659",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12543,7 +14827,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q557",
+  "id": "q660",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12565,7 +14849,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q558",
+  "id": "q661",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12587,7 +14871,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q559",
+  "id": "q662",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12609,7 +14893,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q560",
+  "id": "q663",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12631,7 +14915,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q561",
+  "id": "q664",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12653,7 +14937,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q562",
+  "id": "q665",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12675,7 +14959,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q563",
+  "id": "q666",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12697,7 +14981,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q564",
+  "id": "q667",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12719,7 +15003,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q565",
+  "id": "q668",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12741,7 +15025,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q566",
+  "id": "q669",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12763,7 +15047,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q567",
+  "id": "q670",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12785,7 +15069,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q568",
+  "id": "q671",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12807,7 +15091,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q569",
+  "id": "q672",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12829,7 +15113,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q570",
+  "id": "q673",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12851,7 +15135,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q571",
+  "id": "q674",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12873,7 +15157,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q572",
+  "id": "q675",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12895,7 +15179,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q573",
+  "id": "q676",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12917,7 +15201,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q574",
+  "id": "q677",
   "type": "single",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12939,7 +15223,1041 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q575",
+  "id": "q678",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "认识论是研究：",
+  "options": [
+   "世界是什么的学说",
+   "世界是怎样的学说",
+   "人的心理活动的理论",
+   "人的认识的哲学理论"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「人的认识的哲学理论」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q679",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "马克思主义认识论首要的和基本的观点是：",
+  "options": [
+   "唯物论的观点",
+   "实践的观点",
+   "辩证法的观点",
+   "认识是一个过程的观点"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「实践的观点」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q680",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "第一次把科学的实践观引入认识论的是：",
+  "options": [
+   "费尔巴哈哲学",
+   "黑格尔哲学",
+   "马克思主义哲学",
+   "康德哲学"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「马克思主义哲学」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q681",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "马克思主义认识论是：",
+  "options": [
+   "能动的反映论",
+   "直观的反映论",
+   "经验论",
+   "先验论"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「能动的反映论」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q682",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "下列选项中正确表达了认识客体涵义的是：",
+  "options": [
+   "客体是实践和认识活动所指向的对象",
+   "客体是主体创造出来的对象",
+   "客体是外部自然界",
+   "客体是客观存在的事物"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「客体是实践和认识活动所指向的对象」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q683",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "“社会上一旦有技术上的需要，则这种需要会比十所大学更能把科学推向前进。 ”这句话最好地说明：",
+  "options": [
+   "实践产生了认识的需要",
+   "实践为认识提供了可能",
+   "实践使认识得以产生和发展",
+   "实践是检验认识的真理性的唯一标准"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「实践产生了认识的需要」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q684",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "人类认识发展的根本动力在于：",
+  "options": [
+   "人类需要和欲望的不断增长",
+   "人类社会实践的不断发展",
+   "人类认识器官的逐渐发达",
+   "人类道德水平的不断提高"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「人类社会实践的不断发展」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q685",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "实践是认识的唯一来源表明：",
+  "options": [
+   "只有直接经验来自实践",
+   "只要参加实践活动就能获得正确认识",
+   "一切认识都要直接参加实践活动才能获得",
+   "一切认识归根到底都是从实践中获得的"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「一切认识归根到底都是从实践中获得的」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q686",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "“从物到感觉和思想”与“从思想和感觉到物”的对立，属于：",
+  "options": [
+   "辩证法和形而上学的对立",
+   "唯物论和唯心论两条认识路线的对立",
+   "主观唯心主义和客观唯心主义的对立",
+   "辩证唯物论与旧唯物论两条认识路线的对立"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「唯物论和唯心论两条认识路线的对立」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q687",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "唯物主义认识论和唯心主义认识论的根本区别在于：",
+  "options": [
+   "是否承认人有认识能力",
+   "是否承认认识是主体对客体的反映",
+   "是否承认世界是可以被认识的",
+   "是否承认认识世界是为了改造世界"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「是否承认认识是主体对客体的反映」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q688",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "下列命题中属于唯物主义反映论观点的是：",
+  "options": [
+   "自然科学是人的主观智慧所构造出来的知识体系",
+   "认识是不朽的灵魂对“理念世界的回忆”",
+   "一切知识都是来自对客观世界的感觉",
+   "圣人是生而知之的"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「一切知识都是来自对客观世界的感觉」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q689",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "认识是主体对客体的反映，这是：",
+  "options": [
+   "只有辩证唯物主义才承认的观点",
+   "唯心主义的错误观点",
+   "一切唯物主义都承认的观点",
+   "形而上学的观点"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「一切唯物主义都承认的观点」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q690",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "认识的本质是：",
+  "options": [
+   "主体对各种认识要素的建构",
+   "主体对客体的能动反映",
+   "主体对客体本质的内省",
+   "主体对客体信息的选择"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「主体对客体的能动反映」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q691",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "反映的能动性的基本标志是：",
+  "options": [
+   "目的性",
+   "计划性",
+   "创造性",
+   "摹写性"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「创造性」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q692",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "坚持理性认识依赖于感性认识，就是坚持了认识论的：",
+  "options": [
+   "可知论",
+   "唯物论",
+   "辩证法",
+   "唯心论"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「唯物论」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q693",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "坚持感性认识有待于上升到理性认识，这体现了：",
+  "options": [
+   "认识论中的唯物论",
+   "认识论中的辩证法",
+   "认识论中的唯理论",
+   "认识论中的经验论"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「认识论中的辩证法」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q694",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "对同一句格言，年轻人所理解的意义，总没有饱经风霜的老年人所理解得广泛和深刻。这一哲学观点在认识论上说明了：",
+  "options": [
+   "理性认识包含感性认识",
+   "理性认识对实践有指导作用",
+   "老年人的认识在一切方面都超过青年人的认识",
+   "感性认识积累到一定程度就一定能上升为理性认识"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「理性认识包含感性认识」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q695",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "过分强调理性认识的可靠性和作用，否认感性认识的重要性的观点，在哲学上属于：",
+  "options": [
+   "可知论",
+   "不可知论",
+   "唯理论",
+   "经验论"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「唯理论」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q696",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "过分强调感性认识的可靠性和作用，否认理性认识的重要性的观点，在哲学上属于：",
+  "options": [
+   "唯理论",
+   "经验论",
+   "唯物主义",
+   "唯心主义"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「经验论」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q697",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "有些人在工作中单纯凭自己的经验办事，轻视理论的指导作用。他们在认识论上犯了：",
+  "options": [
+   "类似唯心主义的先验论",
+   "类似唯理论的错误",
+   "类似客观主义的错误",
+   "类似经验论的错误"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「类似经验论的错误」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q698",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "霍尔巴赫认为人们对自然界的认识都起源于感觉，各种理智机能都是感觉机能派生出来的。他说： “只有物质才能对我们的感官起作用，没有感官就不可能有任何东西被我们所认识”。“经验要求人们活动，理性要求人们思考”。“认真思考过的经验则把我们引向理性，而理性是不能欺骗我们的。……理性使我们认识事物的真正本性，推知我们期待它们发生的结果。”撇开他的机械主义的缺陷，就感性认识与理性认识的关系而言，其观点是：",
+  "options": [
+   "唯物主义经验论",
+   "辩证唯物主义反映论",
+   "唯物主义唯理论",
+   "唯心主义经验论"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「辩证唯物主义反映论」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q699",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "人们常常不是先掌握了全部的事实材料再进行逻辑推理，得出正确结论，而是凭借少量的事实的启发，通过创造性联想，运用大胆的想象和“幻想”，实现对这些复杂事物的本质、结构或规律的认识。这种观点是：",
+  "options": [
+   "形而上学唯物主义的观点",
+   "辩证唯物主义的观点",
+   "唯心主义的观点",
+   "唯心主义唯理论的观点"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「辩证唯物主义的观点」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q700",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "“在实践基础上的理论创新是社会变革的先导” ，这一命题：",
+  "options": [
+   "强调了认识对实践的决定作用",
+   "夸大了认识对实践的反作用",
+   "强调了认识对实践的能动作用",
+   "低估了实践对认识的决定作用"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「强调了认识对实践的能动作用」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q701",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "“认识开始于感觉” ，这是：",
+  "options": [
+   "唯物主义的观点",
+   "唯心主义的观点",
+   "唯物主义和唯心主义都承认的观点",
+   "辩证唯物主义的观点"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「唯物主义和唯心主义都承认的观点」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q702",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "判断对某一事物的认识是否完成的标志是：",
+  "options": [
+   "占有的感性材料是否十分丰富而又真实",
+   "感性认识是否已经上升到理性认识",
+   "对该事物的认识是否经过多次反复",
+   "对该事物的理论认识是否运用于实践，并取得预期效果"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「对该事物的理论认识是否运用于实践，并取得预期效果」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q703",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "概念、判断、推理是：",
+  "options": [
+   "理性认识的三种形式",
+   "感性认识的三种形式",
+   "社会心理的三种形式",
+   "意识形态的三种形式"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「理性认识的三种形式」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q704",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "真理是：（ ）",
+  "options": [
+   "被大多数人普遍认同的意见",
+   "客观事物及其规律",
+   "人们有用的观点或理论",
+   "人们对客观事物及其规律的正确认识"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「人们对客观事物及其规律的正确认识」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q705",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "关于真理，正确的说法是：",
+  "options": [
+   "真理即客观事物本身",
+   "有用就是真理",
+   "真理是人们对客观事物及其规律的正确认识",
+   "绝对真理和相对真理是两种不同的真理"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「真理是人们对客观事物及其规律的正确认识」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q706",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "真理的绝对性是指：",
+  "options": [
+   "真理不能继续发展",
+   "真理的无条件性、无限性",
+   "真理的运用不受条件限制",
+   "真理不需要检验"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「真理的无条件性、无限性」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q707",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "辩证唯物主义认识论认为真理的本性是：",
+  "options": [
+   "主观的形式客观的内容",
+   "客观的形式主观的内容",
+   "主观同客观相符合",
+   "绝对性和相对性的统一"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「主观同客观相符合」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q708",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "“真理是思想形式，是人类经验的组织形式”，这是：",
+  "options": [
+   "主观唯心主义真理论",
+   "辩证唯物主义真理论",
+   "客观真理论",
+   "形而上学真理论"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「主观唯心主义真理论」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q709",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "牛顿力学是科学史上的重要成果，直到今天仍然在指导人们的实践。但随着科学技术的发展，出现了许多牛顿力学不能解释的新的科学事实，于是诞生了如相对论和量子力学等这样的新的科学理论。这些科学发展事实说明了：",
+  "options": [
+   "科学真理具有相对性",
+   "科学真理是绝对的",
+   "人的认识能力是有限的",
+   "科学真理是人类永远无法认识的"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「科学真理具有相对性」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q710",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "“当一个杰出的老科学家说什么是可能的时候，他差不多总是对的；但当他说什么是不可能的时候，他差不多总是错的。”这一名言的哲学意蕴是：",
+  "options": [
+   "在科学研究中，经验是不可靠的",
+   "事物的可能性是因人而异的",
+   "世界上一切事物只有可能性，没有不可能性",
+   "每代人所获得的真理性认识，既有绝对性，又有相对性"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「每代人所获得的真理性认识，既有绝对性，又有相对性」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q711",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "真理与谬误之间的相互关系是：",
+  "options": [
+   "在任何情况下都是绝对对立的",
+   "没有相互转化的可能性",
+   "在一定条件下可以互相转化",
+   "两者之间没有原则区别"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「在一定条件下可以互相转化」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q712",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "检验真理的标准只能是：",
+  "options": [
+   "逻辑证明",
+   "客观事物",
+   "科学理论",
+   "社会实践"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「社会实践」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q713",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "实践之所以是检验真理的唯一标准是由：",
+  "options": [
+   "真理的相对性和绝对性决定的",
+   "真理的本性和实践的特点决定的",
+   "实践的具体性和历史性决定的",
+   "实践的有条件性和相对性决定的"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「真理的本性和实践的特点决定的」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q714",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "逻辑证明是：",
+  "options": [
+   "实践标准的一个重要补充",
+   "实践标准以外的又一个检验标准",
+   "先于实践标准的检验真理的标准",
+   "优于实践标准的检验真理的标准"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「实践标准的一个重要补充」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q715",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "绝对真理和相对真理是：",
+  "options": [
+   "两种性质不同的真理",
+   "两种各自独立的真理",
+   "真理的两个不同阶段",
+   "客观真理的两种不同属性"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「客观真理的两种不同属性」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q716",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "任何真理都有自己适用的条件和范围，这表明真理具有：",
+  "options": [
+   "相对性",
+   "阶级性",
+   "主观性",
+   "绝对性"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「相对性」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q717",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "在下列成对的理论中，属于唯物主义与唯心主义对立的是：",
+  "options": [
+   "能动反映论与机械反映论的对立",
+   "反映论与先验论的对立",
+   "可知论与不可知论的对立",
+   "唯理论与经验论的对立"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「反映论与先验论的对立」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q718",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "“从群众中来，到群众中去”的工作方式和领导方法同辩证唯物主义认识论中的哪一个原理一致：",
+  "options": [
+   "从认识到实践，从实践到认识",
+   "从实践到认识，从认识到实践",
+   "从理性认识回到实践",
+   "从实践回到理性认识"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「从实践到认识，从认识到实践」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q719",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "在真理观上坚持辩证法，就必须承认：",
+  "options": [
+   "真理既是绝对的，又是相对的",
+   "真理既是感性的，又是理性的",
+   "真理的内容是客观的，形式是主观的",
+   "真理既是正确的，又包含错误因素"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「真理既是绝对的，又是相对的」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q720",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "检验真理的实践标准之所以具有不确定性是因为：",
+  "options": [
+   "任何实践都是有人的主观因素参与其中的活动",
+   "作为检验真理标准的社会实践总要受历史条件的限制",
+   "任何实践都是客观物质活动",
+   "有些认识任何实践都无法检验的"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「作为检验真理标准的社会实践总要受历史条件的限制」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q721",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "马克思说： “人的思维是否具有客观的真理性，这不是一个理论问题，而是一个实践的问题。人应该在实践中证明自己思维的真理性，即自己思维的现实性和力量，自己思维的此岸性。”这句话表明：",
+  "options": [
+   "实践才是检验真理的唯一标准",
+   "实践是认识发展的动力",
+   "实践是认识的唯一来源",
+   "实践产生了认识的需要"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「实践才是检验真理的唯一标准」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q722",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "关于价值，正确的说法有：",
+  "options": [
+   "价值是主体的需要和利益",
+   "价值是客体的某种属性或性能",
+   "价值是客体满足主体需要的意义关系",
+   "价值是指是否值钱"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「价值是客体满足主体需要的意义关系」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q723",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "药物对于健康人并没有直接的价值，而对于病人则具有直接的价值，这突出地说明了价值具有的：",
+  "options": [
+   "客观性",
+   "主体性",
+   "社会历史性",
+   "多维性"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「主体性」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q724",
+  "type": "single",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "马克思说过：“搬运夫和哲学家之间的原始差别要比家犬和猎犬之间的差别小得多。 他们之间的鸿沟是分工造成的。”这说明：",
+  "options": [
+   "人的认识能力和差别主要来源于后天的实践",
+   "人的差别主要取决于后天的主观努力程度",
+   "人的地位是由其出身决定的",
+   "人与人之间不存在先天差异"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「人的认识能力和差别主要来源于后天的实践」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q725",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12963,7 +16281,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q576",
+  "id": "q726",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -12987,7 +16305,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q577",
+  "id": "q727",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13011,7 +16329,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q578",
+  "id": "q728",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13034,7 +16352,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q579",
+  "id": "q729",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13058,7 +16376,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q580",
+  "id": "q730",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13082,7 +16400,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q581",
+  "id": "q731",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13108,7 +16426,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q582",
+  "id": "q732",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13133,7 +16451,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q583",
+  "id": "q733",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13157,7 +16475,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q584",
+  "id": "q734",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13183,7 +16501,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q585",
+  "id": "q735",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13207,7 +16525,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q586",
+  "id": "q736",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13233,7 +16551,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q587",
+  "id": "q737",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13257,7 +16575,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q588",
+  "id": "q738",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13284,7 +16602,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q589",
+  "id": "q739",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13310,7 +16628,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q590",
+  "id": "q740",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13337,7 +16655,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q591",
+  "id": "q741",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13362,7 +16680,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q592",
+  "id": "q742",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13386,7 +16704,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q593",
+  "id": "q743",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13413,7 +16731,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q594",
+  "id": "q744",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13438,7 +16756,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q595",
+  "id": "q745",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13462,7 +16780,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q596",
+  "id": "q746",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13486,7 +16804,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q597",
+  "id": "q747",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13510,7 +16828,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q598",
+  "id": "q748",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13533,7 +16851,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q599",
+  "id": "q749",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13557,7 +16875,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q600",
+  "id": "q750",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13581,7 +16899,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q601",
+  "id": "q751",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13606,7 +16924,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q602",
+  "id": "q752",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13632,7 +16950,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q603",
+  "id": "q753",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13658,7 +16976,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q604",
+  "id": "q754",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13684,7 +17002,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q605",
+  "id": "q755",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13709,7 +17027,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q606",
+  "id": "q756",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13734,7 +17052,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q607",
+  "id": "q757",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13759,7 +17077,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q608",
+  "id": "q758",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13784,7 +17102,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q609",
+  "id": "q759",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13808,7 +17126,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q610",
+  "id": "q760",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13832,7 +17150,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q611",
+  "id": "q761",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13855,7 +17173,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q612",
+  "id": "q762",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13878,7 +17196,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q613",
+  "id": "q763",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13901,7 +17219,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q614",
+  "id": "q764",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13925,7 +17243,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q615",
+  "id": "q765",
   "type": "multi",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13948,7 +17266,557 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q616",
+  "id": "q766",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "实践的中介系统包括：",
+  "options": [
+   "作为人的肢体延长、体能放大的工具系统",
+   "作为人的感官和大脑延伸、智力放大的工具系统",
+   "进入主体认识和实践范围的各种物质系统",
+   "各种形式的工具、手段以及运用、操作这些工具的程序和方法"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "正确答案是ABD。A项「作为人的肢体延长、体能放大的工具系统」，B项「作为人的感官和大脑延伸、智力放大的工具系统」，D项「各种形式的工具、手段以及运用、操作这些工具的程序和方法」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q767",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "认识的主体与客体之间的关系包括：",
+  "options": [
+   "实践关系",
+   "认识关系",
+   "价值关系",
+   "主从关系"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "正确答案是ABC。A项「实践关系」，B项「认识关系」，C项「价值关系」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q768",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "主体与客体相互作用的过程包括以下环节：",
+  "options": [
+   "确定实践目的和实践方案",
+   "通过一定的实践手段把实践方案变成实际的实践活动",
+   "通过反馈和调节，使实践目的、手段和结果按一定方向运行",
+   "通过改造主观世界而支配客观世界的运行"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "正确答案是ABC。A项「确定实践目的和实践方案」，B项「通过一定的实践手段把实践方案变成实际的实践活动」，C项「通过反馈和调节，使实践目的、手段和结果按一定方向运行」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q769",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "实践在认识中的决定作用表现在：",
+  "options": [
+   "实践产生了认识的需要",
+   "实践为认识提供了可能",
+   "实践使认识得以产生和发展",
+   "实践是检验认识的真理性的唯一标准"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「实践产生了认识的需要」，B项「实践为认识提供了可能」，C项「实践使认识得以产生和发展」，D项「实践是检验认识的真理性的唯一标准」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q770",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "下列观点中包含实践对认识的决定作用原理的是：",
+  "options": [
+   "没有调查就没有发言权",
+   "百闻不如一见，百见不如一干",
+   "不登高山，不知天之高也；不临深溪，不知地之厚也",
+   "机遇偏爱有准备的头脑"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "正确答案是ABC。A项「没有调查就没有发言权」，B项「百闻不如一见，百见不如一干」，C项「不登高山，不知天之高也；不临深溪，不知地之厚也」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q771",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "实践是认识发展的动力，主要表现在：",
+  "options": [
+   "实践不断给人们提出新的认识课题",
+   "实践不断为人们提供新的经验材料",
+   "实践不断为人们提供新的认识工具",
+   "实践不断提高人们的认识能力"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「实践不断给人们提出新的认识课题」，B项「实践不断为人们提供新的经验材料」，C项「实践不断为人们提供新的认识工具」，D项「实践不断提高人们的认识能力」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q772",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "辩证唯物主义认识论与旧唯物主义认识论的区别表现在：",
+  "options": [
+   "是否承认认识是主观对客观世界的反映",
+   "是否承认认识是一个辩证发展过程",
+   "是否承认世界是可知的",
+   "是否承认实践对认识的决定作用"
+  ],
+  "answer": [
+   1,
+   3
+  ],
+  "explanation": "正确答案是BD。B项「是否承认认识是一个辩证发展过程」，D项「是否承认实践对认识的决定作用」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q773",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "辩证唯物主义认识论认为，能动的反映具有如下特点：",
+  "options": [
+   "摹写性",
+   "创造性",
+   "直观性",
+   "被动性"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "正确答案是AB。A项「摹写性」，B项「创造性」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q774",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "反映的能动性具体表现在：",
+  "options": [
+   "不仅能够反映事物的现象，而且能够进一步揭示事物的本质和规律",
+   "不仅能够反映事物的现在，而且能够追溯过去和预测未来",
+   "不仅能够反映现实中的事物，而且能够塑造出现实中不存在的事物",
+   "不仅能够反映世界，而且能够创造世界"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「不仅能够反映事物的现象，而且能够进一步揭示事物的本质和规律」，B项「不仅能够反映事物的现在，而且能够追溯过去和预测未来」，C项「不仅能够反映现实中的事物，而且能够塑造出现实中不存在的事物」，D项「不仅能够反映世界，而且能够创造世界」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q775",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "下列选项中属于感性认识和理性认识区别的有：",
+  "options": [
+   "感性认识反映事物的现象和外部联系，理性认识反映事物的本质和内部联系",
+   "感性认识反映事物的各个方面，理性认识反映事物的整体",
+   "感性认识包含着错误认识成份，理性认识是正确的认识",
+   "感性认识具有直接性和形象性，理性认识具有间接性和抽象性"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "正确答案是ABD。A项「感性认识反映事物的现象和外部联系，理性认识反映事物的本质和内部联系」，B项「感性认识反映事物的各个方面，理性认识反映事物的整体」，D项「感性认识具有直接性和形象性，理性认识具有间接性和抽象性」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q776",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "下列选项中，正确表述感性认识和理性认识关系的有：",
+  "options": [
+   "理性认识依赖于感性认识，必须以感性认识为基础",
+   "感性认识有待于发展和深化为理性认识",
+   "理性认识比感性认识真实可靠",
+   "感性认识和理性认识相互渗透"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "正确答案是ABD。A项「理性认识依赖于感性认识，必须以感性认识为基础」，B项「感性认识有待于发展和深化为理性认识」，D项「感性认识和理性认识相互渗透」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q777",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "“单凭观察所得的经验，是决不能充分证明必然性的。这是如此正确，以至于不能从太阳总是在早晨升起来判断它明天会再升起。”这段话的含义是：",
+  "options": [
+   "感性认识有待于上升为理性认识",
+   "感性认识具有局限性",
+   "事物的必然性与感性经验毫无关系",
+   "归纳方法具有不完满性"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "正确答案是ABD。A项「感性认识有待于上升为理性认识」，B项「感性认识具有局限性」，D项「归纳方法具有不完满性」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q778",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "为什么理性认识需要回到实践中去，这是因为：",
+  "options": [
+   "实践需要理论指导",
+   "理论可以改变事物发展的总趋势",
+   "理论只有回到实践中才能变成巨大的物质力量",
+   "理性认识只有在实践中才能得到检验和发展"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ACD。A项「实践需要理论指导」，C项「理论只有回到实践中才能变成巨大的物质力量」，D项「理性认识只有在实践中才能得到检验和发展」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q779",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "人们对一个复杂事物的认识，往往不是一次完成的，而是需要经过实践、认识、 再实践、再认识的多次反复才能完成。这是因为：",
+  "options": [
+   "人们的认识受客观事物发展过程的限制",
+   "人们的认识受主体的知识水平和认识能力的限制",
+   "人们的认识受到科学技术水平和认识工具的限制",
+   "人们一次性的认识往往是错误的认识"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "正确答案是ABC。A项「人们的认识受客观事物发展过程的限制」，B项「人们的认识受主体的知识水平和认识能力的限制」，C项「人们的认识受到科学技术水平和认识工具的限制」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q780",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "科学家对 1994 年夏发生的彗星撞击木星的天文现象进行了准确的预报和大量的观察研究，这一事实表明：",
+  "options": [
+   "世界是可以认识的",
+   "人类已能预测一切自然现象",
+   "人类对宇宙的认识正在不断深化",
+   "人类对宇宙的认识是无止境的"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ACD。A项「世界是可以认识的」，C项「人类对宇宙的认识正在不断深化」，D项「人类对宇宙的认识是无止境的」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q781",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "解放后，我们按照李四光的学说勘探石油，在所谓“贫油”的中国发现了丰富的石油储藏。而在人口问题上，马寅初的理论而长期未予重视，致使人口增长过快，给社会主义建设事业带来很大困难，这说明：",
+  "options": [
+   "实践是检验真理的唯一标准",
+   "意识对物质具有能动作用",
+   "科学理论是检验真理的标准",
+   "用科学理论指导实践，才能使人们的行动少走弯路"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "正确答案是ABD。A项「实践是检验真理的唯一标准」，B项「意识对物质具有能动作用」，D项「用科学理论指导实践，才能使人们的行动少走弯路」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q782",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "十六世纪，伽利略通过试验，证明亚里士多德关于两个不同重量的物体同时下落时，重物先落地，物体下落的速度与物体重量成正比的学说是错误的，说明：",
+  "options": [
+   "实践是认识的来源",
+   "实践是认识发展的动力",
+   "实践是检验真理的唯一标准",
+   "相对真理中包含着错误"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "正确答案是ABC。A项「实践是认识的来源」，B项「实践是认识发展的动力」，C项「实践是检验真理的唯一标准」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q783",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "“批判的武器当然不能代替武器的批判，物质的力量只能用物质的力量来摧毁，理论一经群众掌握，也会变成物质力量。”这一论断的哲学思想是：",
+  "options": [
+   "理论的作用可以通过实践表现出来",
+   "理论不能代替实践",
+   "理论本身就是物质的力量",
+   "理论对实践具有指导作用"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "正确答案是ABD。A项「理论的作用可以通过实践表现出来」，B项「理论不能代替实践」，D项「理论对实践具有指导作用」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q784",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "下列属于中国传统哲学中唯心主义知行观的有：",
+  "options": [
+   "生而知之（孔子）",
+   "不虑而知（孟子）",
+   "不行而知（老子)",
+   "不登高山，不知天之高也，不临深溪，不知地之厚也（苟子）"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "正确答案是ABC。A项「生而知之（孔子）」，B项「不虑而知（孟子）」，C项「不行而知（老子)」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q785",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "在实际工作中应坚持“不唯书，不唯上，只唯实”，这一思想方法表明：",
+  "options": [
+   "一切要从实际出发",
+   "一切结论应产生于调查研究之后",
+   "上级指示和决议可以执行，也可以不执行",
+   "书本知识对实际工作是不重要的"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "正确答案是AB。A项「一切要从实际出发」，B项「一切结论应产生于调查研究之后」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q786",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "真理具有客观性，真理的客观性是指：",
+  "options": [
+   "真理是不依赖于意识的客观存在",
+   "真理的内容是客观的",
+   "真理是不依赖于意识的客观规律",
+   "真理的检验标准是客观的社会实践"
+  ],
+  "answer": [
+   1,
+   3
+  ],
+  "explanation": "正确答案是BD。B项「真理的内容是客观的」，D项「真理的检验标准是客观的社会实践」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q787",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "真理具有相对性，真理的相对性是指：",
+  "options": [
+   "真理中都包含着错误成分，需要修正",
+   "真理是对事物某些方面的正确反映，需要扩展",
+   "真理是抽象的，需要与实践相结合",
+   "真理是对事物一定程度近似正确的反映，需要深化"
+  ],
+  "answer": [
+   1,
+   3
+  ],
+  "explanation": "正确答案是BD。B项「真理是对事物某些方面的正确反映，需要扩展」，D项「真理是对事物一定程度近似正确的反映，需要深化」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q788",
+  "type": "multi",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "价值具有客观性，表现在：",
+  "options": [
+   "人的需要是客观的",
+   "用来满足人的需要的对象具有客观性",
+   "价值是客体本身所具有的",
+   "满足人的需要的过程和结果是客观的 ，错的打“×”）"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "正确答案是ABD。A项「人的需要是客观的」，B项「用来满足人的需要的对象具有客观性」，D项「满足人的需要的过程和结果是客观的 ，错的打“×”）」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q789",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13968,7 +17836,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q617",
+  "id": "q790",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -13988,7 +17856,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q618",
+  "id": "q791",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14008,7 +17876,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q619",
+  "id": "q792",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14028,7 +17896,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q620",
+  "id": "q793",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14048,7 +17916,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q621",
+  "id": "q794",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14068,7 +17936,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q622",
+  "id": "q795",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14088,7 +17956,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q623",
+  "id": "q796",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14108,7 +17976,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q624",
+  "id": "q797",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14128,7 +17996,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q625",
+  "id": "q798",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14148,7 +18016,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q626",
+  "id": "q799",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14168,7 +18036,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q627",
+  "id": "q800",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14188,7 +18056,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q628",
+  "id": "q801",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14208,7 +18076,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q629",
+  "id": "q802",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14228,7 +18096,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q630",
+  "id": "q803",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14248,7 +18116,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q631",
+  "id": "q804",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14268,7 +18136,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q632",
+  "id": "q805",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14288,7 +18156,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q633",
+  "id": "q806",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14308,7 +18176,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q634",
+  "id": "q807",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14328,7 +18196,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q635",
+  "id": "q808",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14348,7 +18216,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q636",
+  "id": "q809",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14368,7 +18236,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q637",
+  "id": "q810",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14388,7 +18256,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q638",
+  "id": "q811",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14408,7 +18276,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q639",
+  "id": "q812",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14428,7 +18296,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q640",
+  "id": "q813",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14448,7 +18316,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q641",
+  "id": "q814",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14468,7 +18336,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q642",
+  "id": "q815",
   "type": "judge",
   "chapter": 2,
   "chapterName": "第二章 实践与认识及其发展规律",
@@ -14488,7 +18356,247 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q643",
+  "id": "q816",
+  "type": "judge",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "实践的观点是马克思主义认识论首要的和基本的观点。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q817",
+  "type": "judge",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "所有唯物主义在认识论中都坚持反映论原则。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q818",
+  "type": "judge",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "实践高于理论是因为实践具有直接现实性。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q819",
+  "type": "judge",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "实践出真知，一个人要获得任何科学知识，都必须经过亲身实践。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q820",
+  "type": "judge",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "坚持“从思想和感觉到物”是旧唯物主义的认识路线。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q821",
+  "type": "judge",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "实践标准的不确定性是由于不同的人、不同的阶级各有不同的实践标准。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q822",
+  "type": "judge",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "检验真理的实践标准是确定性和非确定性的统一。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q823",
+  "type": "judge",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "哲学上的价值概念是关于客观世界对于满足人的需要的意义关系范畴。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q824",
+  "type": "judge",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "真理是标志主观与客观相符合的哲学范畴。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q825",
+  "type": "judge",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "唯心主义认识论都是不可知论。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q826",
+  "type": "judge",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "感性材料积累到一定程度就会自发地上升到理性认识的高度。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q827",
+  "type": "judge",
+  "chapter": 2,
+  "chapterName": "第二章 实践与认识及其发展规律",
+  "section": "",
+  "stem": "绝对真理和相对真理是两个不同的真理。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q828",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14510,7 +18618,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q644",
+  "id": "q829",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14532,7 +18640,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q645",
+  "id": "q830",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14554,7 +18662,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q646",
+  "id": "q831",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14576,7 +18684,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q647",
+  "id": "q832",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14598,7 +18706,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q648",
+  "id": "q833",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14620,7 +18728,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q649",
+  "id": "q834",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14642,7 +18750,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q650",
+  "id": "q835",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14664,7 +18772,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q651",
+  "id": "q836",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14686,7 +18794,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q652",
+  "id": "q837",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14708,7 +18816,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q653",
+  "id": "q838",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14730,7 +18838,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q654",
+  "id": "q839",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14752,7 +18860,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q655",
+  "id": "q840",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14774,7 +18882,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q656",
+  "id": "q841",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14796,7 +18904,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q657",
+  "id": "q842",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14818,7 +18926,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q658",
+  "id": "q843",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14840,7 +18948,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q659",
+  "id": "q844",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14862,7 +18970,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q660",
+  "id": "q845",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14884,7 +18992,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q661",
+  "id": "q846",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14906,7 +19014,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q662",
+  "id": "q847",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14928,7 +19036,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q663",
+  "id": "q848",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14950,7 +19058,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q664",
+  "id": "q849",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14972,7 +19080,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q665",
+  "id": "q850",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -14994,7 +19102,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q666",
+  "id": "q851",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15016,7 +19124,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q667",
+  "id": "q852",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15038,7 +19146,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q668",
+  "id": "q853",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15060,7 +19168,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q669",
+  "id": "q854",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15082,7 +19190,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q670",
+  "id": "q855",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15104,7 +19212,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q671",
+  "id": "q856",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15126,7 +19234,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q672",
+  "id": "q857",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15148,7 +19256,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q673",
+  "id": "q858",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15170,7 +19278,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q674",
+  "id": "q859",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15192,7 +19300,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q675",
+  "id": "q860",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15214,7 +19322,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q676",
+  "id": "q861",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15236,7 +19344,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q677",
+  "id": "q862",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15258,7 +19366,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q678",
+  "id": "q863",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15280,7 +19388,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q679",
+  "id": "q864",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15302,7 +19410,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q680",
+  "id": "q865",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15324,7 +19432,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q681",
+  "id": "q866",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15346,7 +19454,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q682",
+  "id": "q867",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15368,7 +19476,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q683",
+  "id": "q868",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15390,7 +19498,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q684",
+  "id": "q869",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15412,7 +19520,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q685",
+  "id": "q870",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15434,7 +19542,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q686",
+  "id": "q871",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15456,7 +19564,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q687",
+  "id": "q872",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15478,7 +19586,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q688",
+  "id": "q873",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15500,7 +19608,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q689",
+  "id": "q874",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15522,7 +19630,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q690",
+  "id": "q875",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15544,7 +19652,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q691",
+  "id": "q876",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15566,7 +19674,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q692",
+  "id": "q877",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15588,7 +19696,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q693",
+  "id": "q878",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15610,7 +19718,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q694",
+  "id": "q879",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15632,7 +19740,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q695",
+  "id": "q880",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15654,7 +19762,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q696",
+  "id": "q881",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15676,7 +19784,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q697",
+  "id": "q882",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15698,7 +19806,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q698",
+  "id": "q883",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15720,7 +19828,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q699",
+  "id": "q884",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15742,7 +19850,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q700",
+  "id": "q885",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15764,7 +19872,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q701",
+  "id": "q886",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15786,7 +19894,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q702",
+  "id": "q887",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15808,7 +19916,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q703",
+  "id": "q888",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15830,7 +19938,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q704",
+  "id": "q889",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15852,7 +19960,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q705",
+  "id": "q890",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15874,7 +19982,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q706",
+  "id": "q891",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15896,7 +20004,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q707",
+  "id": "q892",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15918,7 +20026,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q708",
+  "id": "q893",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15940,7 +20048,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q709",
+  "id": "q894",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15962,7 +20070,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q710",
+  "id": "q895",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -15984,7 +20092,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q711",
+  "id": "q896",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16006,7 +20114,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q712",
+  "id": "q897",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16028,7 +20136,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q713",
+  "id": "q898",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16050,7 +20158,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q714",
+  "id": "q899",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16072,7 +20180,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q715",
+  "id": "q900",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16094,7 +20202,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q716",
+  "id": "q901",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16116,7 +20224,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q717",
+  "id": "q902",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16138,7 +20246,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q718",
+  "id": "q903",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16160,7 +20268,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q719",
+  "id": "q904",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16182,7 +20290,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q720",
+  "id": "q905",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16204,7 +20312,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q721",
+  "id": "q906",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16226,7 +20334,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q722",
+  "id": "q907",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16248,7 +20356,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q723",
+  "id": "q908",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16270,7 +20378,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q724",
+  "id": "q909",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16292,7 +20400,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q725",
+  "id": "q910",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16314,7 +20422,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q726",
+  "id": "q911",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16336,7 +20444,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q727",
+  "id": "q912",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16358,7 +20466,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q728",
+  "id": "q913",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16380,7 +20488,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q729",
+  "id": "q914",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16402,7 +20510,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q730",
+  "id": "q915",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16424,7 +20532,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q731",
+  "id": "q916",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16446,7 +20554,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q732",
+  "id": "q917",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16468,7 +20576,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q733",
+  "id": "q918",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16490,7 +20598,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q734",
+  "id": "q919",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16512,7 +20620,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q735",
+  "id": "q920",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16534,7 +20642,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q736",
+  "id": "q921",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16556,7 +20664,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q737",
+  "id": "q922",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16578,7 +20686,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q738",
+  "id": "q923",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16600,7 +20708,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q739",
+  "id": "q924",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16622,7 +20730,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q740",
+  "id": "q925",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16644,7 +20752,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q741",
+  "id": "q926",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16666,7 +20774,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q742",
+  "id": "q927",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16688,7 +20796,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q743",
+  "id": "q928",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16710,7 +20818,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q744",
+  "id": "q929",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16732,7 +20840,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q745",
+  "id": "q930",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16754,7 +20862,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q746",
+  "id": "q931",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16776,7 +20884,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q747",
+  "id": "q932",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16798,7 +20906,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q748",
+  "id": "q933",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16820,7 +20928,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q749",
+  "id": "q934",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16842,7 +20950,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q750",
+  "id": "q935",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16864,7 +20972,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q751",
+  "id": "q936",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16886,7 +20994,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q752",
+  "id": "q937",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16908,7 +21016,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q753",
+  "id": "q938",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16930,7 +21038,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q754",
+  "id": "q939",
   "type": "single",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16952,7 +21060,1041 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q755",
+  "id": "q940",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "社会历史观的基本问题：",
+  "options": [
+   "生产力和生产关系的问题",
+   "社会规律和主观意识的关系问题",
+   "社会存在和社会意识的关系问题",
+   "自然和社会的关系问题"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「社会存在和社会意识的关系问题」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q941",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "在人类社会发展中起决定作用的因素是：",
+  "options": [
+   "生产方式",
+   "地理条件",
+   "先进的社会意识",
+   "人口因素"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「生产方式」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q942",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "生产方式指人类借以向自然界谋取物质生活资料的方式，包括：",
+  "options": [
+   "劳动者和劳动工具两个方面",
+   "劳动资料和劳动对象两个方面",
+   "生产关系和生产资料两个方面",
+   "生产力和生产关系两个方面"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「生产力和生产关系两个方面」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q943",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "人口因素在社会发展中的作用是：",
+  "options": [
+   "决定社会制度的性质",
+   "决定社会制度的更替",
+   "制约和影响社会发展",
+   "决定国家的贫富强弱"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「制约和影响社会发展」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q944",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "人类社会存在和发展的物质基础是：",
+  "options": [
+   "社会生产",
+   "自然环境的物质基础",
+   "从事物质生产活动的人",
+   "物质资料的生产方式"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「物质资料的生产方式」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q945",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "一切社会意识所共有的本质特征在于：",
+  "options": [
+   "它们具有阶级性",
+   "它们是对社会存在的反映",
+   "它们是上层建筑的组成部分",
+   "一视同仁地为一切经济基础服务"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「它们是对社会存在的反映」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q946",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "社会意识相对独立性的最突出表现在：",
+  "options": [
+   "与社会存在发展的不平衡性",
+   "具有历史的继承性",
+   "对社会存在具有能动的反作用",
+   "社会意识各形式之间相互影响"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「对社会存在具有能动的反作用」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q947",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "列宁说：“意识到自己的奴隶地位而与之作斗争，是革命家。没有意识到自己的奴隶地位而过着默默无言、浑浑噩噩、忍气吞声的奴隶生活的奴隶，是十足的奴隶。 对奴隶生活的各种好处津津乐道并对和善的好主人感激不尽以至垂涎欲滴的奴隶是奴才，无耻之徒。”这三种奴隶的思想意识之所有有如此巨大的差异，是由于：",
+  "options": [
+   "社会意识并不都是社会存在的反映",
+   "社会意识与社会存在的发展具有不平衡性",
+   "社会意识各种形式之间相互影响及各自具有历史继承性",
+   "社会意识对社会存在具有能动的反作用"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「社会意识与社会存在的发展具有不平衡性」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q948",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "先进的社会意识推动社会进步的根本原因是：",
+  "options": [
+   "先进的社会意识不受社会物质生活条件限制",
+   "先进的社会意识在阶级社会里是超阶级的",
+   "先进的社会意识有相对独立性",
+   "先进的社会意识正确反映了社会发展的客观要求"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「先进的社会意识正确反映了社会发展的客观要求」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q949",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "生产力范畴反映的是：",
+  "options": [
+   "人与社会之间的关系",
+   "人与自然之间的关系",
+   "人与人之间的社会关系",
+   "人与劳动产品之间的关系"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「人与自然之间的关系」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q950",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "衡量生产力水平的客观尺度是：",
+  "options": [
+   "劳动工具的状况",
+   "劳动者的素质",
+   "劳动对象的广度和深度",
+   "劳动产品的数量和质量"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「劳动工具的状况」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q951",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "劳动资料作为物的要素，是“死的劳动”。“自然界没有制造出任何机器，没有制造出机车、铁路、电报、走锭精纺机等等。它们是人类劳动的产物，是变成了人类意志驾驭自然的器官或人类在自然界活动的器官的自然物质。它们是人类的手创造出来的人类头脑的器官；是物化的知识力量。”这些话是要说明：",
+  "options": [
+   "科学技术是生产力的第一要素",
+   "劳动资料是不重要的",
+   "劳动者是生产力的第一要素",
+   "人工自然（如机车、铁路等）是人的意志的产物"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「劳动者是生产力的第一要素」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q952",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "先进生产力的集中体现和主要标志是：",
+  "options": [
+   "劳动者",
+   "劳动对象",
+   "科学技术",
+   "管理方式"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「科学技术」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q953",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "生产关系是人们在生产过程中结成的：",
+  "options": [
+   "人与自然的关系",
+   "人与人的物质利益关系",
+   "管理与被管理的关系",
+   "分工协作关系"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「人与人的物质利益关系」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q954",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "划分生产关系类型的基本标志是：",
+  "options": [
+   "产品的分配形式",
+   "生产资料的所有制形式",
+   "人们在生产中的地位",
+   "生产关系与生产力的矛盾性质"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「生产资料的所有制形式」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q955",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "生产力发展的社会条件中，最基本最重要的是：",
+  "options": [
+   "政治法律制度",
+   "生产关系",
+   "历史文化传统",
+   "伦理道德规范"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「生产关系」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q956",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "人类社会发展的一般规律是：",
+  "options": [
+   "生产方式内部的矛盾规律",
+   "社会存在和社会意识的矛盾规律",
+   "物质生产和精神生产的矛盾规律",
+   "生产力和生产关系、经济基础和上层建筑之间的矛盾运动规律"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「生产力和生产关系、经济基础和上层建筑之间的矛盾运动规律」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q957",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "我国社会主义初级阶段实行以公有制为主体、多种所有制经济共同发展的基本经济制度，促进了生产力的发展，说明实行这种制度遵循了：",
+  "options": [
+   "社会存在决定社会意识的原理",
+   "经济基础决定上层建筑的原理",
+   "生产关系一定要适合生产力状况的规律",
+   "上层建筑一定要适合经济制度状况的规律"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「生产关系一定要适合生产力状况的规律」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q958",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "一定社会形态的经济基础是：",
+  "options": [
+   "生产力",
+   "该社会的各种生产关系",
+   "政治制度和法律制度",
+   "由社会一定发展阶段的生产力所决定的生产关系的总和"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「由社会一定发展阶段的生产力所决定的生产关系的总和」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q959",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "上层建筑的核心是：",
+  "options": [
+   "社会意识形态",
+   "政治法律思想",
+   "国家政权",
+   "政体"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「国家政权」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q960",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "下列各组社会意识形式中，完全不属于意识形态的有：",
+  "options": [
+   "道德、逻辑学、政治思想",
+   "法律思想、文学、逻辑学",
+   "哲学、艺术、宗教",
+   "自然科学、逻辑学、语言学"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「自然科学、逻辑学、语言学」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q961",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "上层建筑对社会发展是否起促进作用，取决于：",
+  "options": [
+   "国家政权的阶级属性",
+   "社会意识形态的性质",
+   "它是否能有效地为自己的经济基础服务",
+   "它所维护的经济基础是否适合生产力发展的客观要求"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「它所维护的经济基础是否适合生产力发展的客观要求」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q962",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "资本主义政体的现状说明：",
+  "options": [
+   "政体和国体是没有联系的",
+   "有何种国体就有何种政体",
+   "有何种政体就有何种国体",
+   "政体和国体既有联系又有区别"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「政体和国体既有联系又有区别」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q963",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "社会形态是：",
+  "options": [
+   "生产力和生产关系的统一",
+   "社会存在和社会意识的统一",
+   "物质世界和精神世界的统一",
+   "同生产力发展一定阶段相适应的经济基础和上层建筑的统一体"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「同生产力发展一定阶段相适应的经济基础和上层建筑的统一体」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q964",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "在历史发展进程中，欧洲许多国家按顺序经历了原始社会、奴隶社会、封建社会和资本主义社会的发展历程。中国大部分地区由封建社会未经资本主义社会直接过渡到社会主义社会，而西藏、云南等部分小数民族地区却直接由奴隶社会直接进入社会主义社会。这些情况说明了：",
+  "options": [
+   "社会历史发展道路的统一性",
+   "社会历史发展道路的多样性",
+   "社会历史发展道路的曲折性",
+   "社会历史发展道路的决定性"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「社会历史发展道路的多样性」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q965",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "阶级在实质上是一个：",
+  "options": [
+   "思想范畴",
+   "经济范畴",
+   "政治范畴",
+   "文化范畴"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「经济范畴」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q966",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "划分阶级的主要标志是各种社会集团：",
+  "options": [
+   "在国家政权中的不同地位",
+   "在劳动组织中的不同作用",
+   "取得劳动产品的不同方式",
+   "对生产资料的不同关系"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「对生产资料的不同关系」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q967",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "推动阶级社会发展的直接动力是：",
+  "options": [
+   "社会基本矛盾",
+   "阶级斗争",
+   "社会改革",
+   "科学技术"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「阶级斗争」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q968",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "阶级斗争对阶级社会发展的推动作用突出表现在：",
+  "options": [
+   "生产力的发展",
+   "生产关系的变革",
+   "社会形态的更替",
+   "科技的进步"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「社会形态的更替」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q969",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "社会革命根源于：",
+  "options": [
+   "人口太多",
+   "少数英雄人物组织暴动",
+   "先进思想和革命理论的传播",
+   "社会基本矛盾的尖锐化"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「社会基本矛盾的尖锐化」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q970",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "社会主义改革的根本目的在于：",
+  "options": [
+   "改变社会主义制度",
+   "完善社会主义制度",
+   "解放和发展生产力",
+   "实现社会公平"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「解放和发展生产力」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q971",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "“蒸汽、电力和自动纺织机甚至是比巴尔贝斯、拉斯拜尔和布朗基诸位公民更危险万分的革命家。”这一论断的含义是：",
+  "options": [
+   "科学技术是历史上起推动作用的革命力量",
+   "科学技术是历史变革中的唯一决定性力量",
+   "滥用科技革命的成果会对人类造成“危险”",
+   "科学技术是一切社会变革中的自主性力量"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「科学技术是历史上起推动作用的革命力量」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q972",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "人民群众既是历史的“剧中人”，又是历史的“剧作者”，这是：",
+  "options": [
+   "唯心主义的观点",
+   "折中主义的观点",
+   "历史唯物主义的观点",
+   "历史循环论的观点"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「历史唯物主义的观点」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q973",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "梁启超说：“大人物心理之动进稍易其轨而全部历史可以改观”。胡适说：英雄人物“一言可以兴邦，一言可以丧邦”。这些观点是：",
+  "options": [
+   "群众史观",
+   "英雄史观",
+   "杰出人物有重大历史作用的观点",
+   "机械论观点"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「英雄史观」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q974",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "人类区别于动物的根本标志是：",
+  "options": [
+   "制造和使用工具",
+   "具有宗教信仰",
+   "具有语言文字",
+   "具有思想意识"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「制造和使用工具」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q975",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "“历史不过是追求着自己目的的人的活动而已”，这句话表明：",
+  "options": [
+   "人是研究社会历史的出发点",
+   "人们自己创造自己的历史",
+   "历史发展的方向是人自己决定的",
+   "人的自我保存和发展是历史的原动力"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「人们自己创造自己的历史」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q976",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "人民群众是历史的创造者，其根本原因在于人民群众：",
+  "options": [
+   "占人口大多数",
+   "是社会生产力的体现者",
+   "具有先进思想",
+   "掌握历史发展规律"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「是社会生产力的体现者」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q977",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "制约人民群众创造历史的决定性条件是：",
+  "options": [
+   "经济条件",
+   "法律制度",
+   "传统观念",
+   "文化水平"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「经济条件」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q978",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "唯物史观和唯心史观在历史创造者问题上的根本分歧在于是否承认：",
+  "options": [
+   "普通个人在历史发展中的作用",
+   "人民群众是推动历史发展的决定力量",
+   "思想动机在历史发展中的作用",
+   "杰出人物在历史发展中的作用"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「人民群众是推动历史发展的决定力量」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q979",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "社会精神财富的源泉是：",
+  "options": [
+   "客观的物质世界",
+   "脑力劳动者的集体智慧",
+   "思想家们的创造性思维",
+   "人民群众的社会实践"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「人民群众的社会实践」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q980",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "历史发展是“合力”作用的结果，这就是说：",
+  "options": [
+   "历史发展无规律可循",
+   "历史发展是无法认识的",
+   "历史发展的因素是复杂的",
+   "社会中的每个人的意志和作用都是“合力”的一部分"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「社会中的每个人的意志和作用都是“合力”的一部分」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q981",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "人的本质决定于它的：",
+  "options": [
+   "生物性",
+   "社会性",
+   "阶级性",
+   "历史性"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「社会性」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q982",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "马克思在《关于费尔巴哈的提纲》中指出，人的本质在其现实性上是：",
+  "options": [
+   "自然属性和社会属性的内在统一",
+   "所有人共同属性的概括",
+   "一切社会关系的总和",
+   "理性的外化"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「一切社会关系的总和」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q983",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "历史人物在历史上的作用表现为：",
+  "options": [
+   "加速或延缓历史发展进程",
+   "改变历史发展的规律",
+   "决定历史时代的根本特点",
+   "决定历史发展的方向"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「加速或延缓历史发展进程」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q984",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "在个人及其意志对社会发展的作用问题上，历史唯物主义认为：",
+  "options": [
+   "任何人对社会发展的总结果都起着作用，因而都包含在这个总结果中",
+   "任何人的意志都必然是合乎社会发展规律的意志",
+   "任何人都不能对社会发展的进程产生影响",
+   "任何人的意志都只能受社会发展规律的支配而不能有自由"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「任何人对社会发展的总结果都起着作用，因而都包含在这个总结果中」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q985",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "马克思曾写到：“某一个地方创造出来的生产力，特别是发明，在往后的发展中是否会失传，取决于交往扩展的情况。当交往只限于毗邻地区的时候，每一种发明在每一个地区都必须重新开始。”这句话是要着重说明：",
+  "options": [
+   "社会交往促进社会关系的变革",
+   "社会交往促进人自身的发展",
+   "社会交往是科技文化传承和发展的重要途径",
+   "社会交往的基础是社会生产活动"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「社会交往是科技文化传承和发展的重要途径」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q986",
+  "type": "single",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "20 世纪 50 年代，北大荒人烟稀少、一片荒凉。由于人口剧增，生产力水平低下， 吃饭问题成为中国面临的首要问题，于是人们不得不靠扩大耕地面积增加粮食产量， 经过半个世纪的开垦，北大荒成了全国闻名的“北大仓”。然而由于过度开垦已经造成了许多生态问题。现在，黑龙江垦区全面停止开荒，退耕还“荒”。这说明：",
+  "options": [
+   "人与自然的和谐最终以恢复原始生态为归宿",
+   "人们改造自然的一切行为都会遭到“自然界的报复”",
+   "人在自然界面前总是处于被支配的地位",
+   "人们应合理地调节人与自然之间的物质变换 （在下列每小题的四个选项中，至少有两项是符合题意的，错选、多"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「人们应合理地调节人与自然之间的物质变换 （在下列每小题的四个选项中，至少有两项是符合题意的，错选、多」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q987",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -16976,7 +22118,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q756",
+  "id": "q988",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17000,7 +22142,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q757",
+  "id": "q989",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17024,7 +22166,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q758",
+  "id": "q990",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17049,7 +22191,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q759",
+  "id": "q991",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17074,7 +22216,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q760",
+  "id": "q992",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17098,7 +22240,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q761",
+  "id": "q993",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17124,7 +22266,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q762",
+  "id": "q994",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17150,7 +22292,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q763",
+  "id": "q995",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17175,7 +22317,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q764",
+  "id": "q996",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17201,7 +22343,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q765",
+  "id": "q997",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17225,7 +22367,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q766",
+  "id": "q998",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17252,7 +22394,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q767",
+  "id": "q999",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17276,7 +22418,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q768",
+  "id": "q1000",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17300,7 +22442,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q769",
+  "id": "q1001",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17324,7 +22466,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q770",
+  "id": "q1002",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17348,7 +22490,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q771",
+  "id": "q1003",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17373,7 +22515,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q772",
+  "id": "q1004",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17398,7 +22540,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q773",
+  "id": "q1005",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17424,7 +22566,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q774",
+  "id": "q1006",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17451,7 +22593,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q775",
+  "id": "q1007",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17476,7 +22618,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q776",
+  "id": "q1008",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17500,7 +22642,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q777",
+  "id": "q1009",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17526,7 +22668,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q778",
+  "id": "q1010",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17550,7 +22692,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q779",
+  "id": "q1011",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17574,7 +22716,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q780",
+  "id": "q1012",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17598,7 +22740,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q781",
+  "id": "q1013",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17622,7 +22764,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q782",
+  "id": "q1014",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17646,7 +22788,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q783",
+  "id": "q1015",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17670,7 +22812,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q784",
+  "id": "q1016",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17694,7 +22836,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q785",
+  "id": "q1017",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17718,7 +22860,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q786",
+  "id": "q1018",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17744,7 +22886,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q787",
+  "id": "q1019",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17769,7 +22911,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q788",
+  "id": "q1020",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17794,7 +22936,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q789",
+  "id": "q1021",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17819,7 +22961,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q790",
+  "id": "q1022",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17843,7 +22985,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q791",
+  "id": "q1023",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17867,7 +23009,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q792",
+  "id": "q1024",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17891,7 +23033,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q793",
+  "id": "q1025",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17915,7 +23057,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q794",
+  "id": "q1026",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17938,7 +23080,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q795",
+  "id": "q1027",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17963,7 +23105,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q796",
+  "id": "q1028",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -17988,7 +23130,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q797",
+  "id": "q1029",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18012,7 +23154,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q798",
+  "id": "q1030",
   "type": "multi",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18037,7 +23179,537 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q799",
+  "id": "q1031",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "唯心史观的局限性表现在：",
+  "options": [
+   "至多是考察了人们历史活动的思想动机，没有看到精神因素背后起决定作用的物质因素及其规律的作用",
+   "至多是考察了杰出人物、领袖人物或其他重要历史人物在历史变迁中的作用， 而没能客观地说明人民群众创造历史的活动及其意义",
+   "看到了科学技术对人类社会发展的积极作用，没有看其消极的影响",
+   "看到了创造物质财富的重要意义，而没有看到创造精神财富的积极意义"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "正确答案是AB。A项「至多是考察了人们历史活动的思想动机，没有看到精神因素背后起决定作用的物质因素及其规律的作用」，B项「至多是考察了杰出人物、领袖人物或其他重要历史人物在历史变迁中的作用， 而没能客观地说明人民群众创造历史的活动及其意义」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1032",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "社会存在包括：",
+  "options": [
+   "生产关系",
+   "地理环境",
+   "物质生活资料的生产及生产方式",
+   "人口因素"
+  ],
+  "answer": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是BCD。B项「地理环境」，C项「物质生活资料的生产及生产方式」，D项「人口因素」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1033",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "生产方式是社会历史发展的决定力量，这是因为：",
+  "options": [
+   "物质生产活动及生产方式是人类社会赖以存在和发展的前提，是人类其他一切活动的首要前提",
+   "物质生产活动及生产方式决定的社会的结构、性质和面貌，制约着人们的全部社会生活",
+   "物质生产活动及生产方式的变化发展决定整个社会历史的变化发展，决定社会形态从低级向高级的更替和发展",
+   "社会存在的发展不会受到社会意识的作用"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "正确答案是ABC。A项「物质生产活动及生产方式是人类社会赖以存在和发展的前提，是人类其他一切活动的首要前提」，B项「物质生产活动及生产方式决定的社会的结构、性质和面貌，制约着人们的全部社会生活」，C项「物质生产活动及生产方式的变化发展决定整个社会历史的变化发展，决定社会形态从低级向高级的更替和发展」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1034",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "地理环境和人口因素在社会历史发展中的作用：",
+  "options": [
+   "是社会历史发展的决定力量",
+   "对社会发展起加速或延缓的作用",
+   "都不能脱离社会生产而发生作用",
+   "都不能决定社会的性质和社会形态的更替"
+  ],
+  "answer": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是BCD。B项「对社会发展起加速或延缓的作用」，C项「都不能脱离社会生产而发生作用」，D项「都不能决定社会的性质和社会形态的更替」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1035",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "正确地理解地理环境同人类社会关系原理的意义，要求我们：",
+  "options": [
+   "合理地开发自然资源，减少资源浪费",
+   "不要破坏生态平衡，要保护人和自然的协调关系",
+   "尽快地开发自然资源，以促进生产发展",
+   "要保护自然生态环境，减少环境污染"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "正确答案是ABD。A项「合理地开发自然资源，减少资源浪费」，B项「不要破坏生态平衡，要保护人和自然的协调关系」，D项「要保护自然生态环境，减少环境污染」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1036",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "社会意识的相对独立性表现为：",
+  "options": [
+   "与社会存在发展的不同步性",
+   "对社会存在具有能动的反作用",
+   "社会意识各形式具有历史的继承性",
+   "社会意识各形式之间相互作用和影响"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「与社会存在发展的不同步性」，B项「对社会存在具有能动的反作用」，C项「社会意识各形式具有历史的继承性」，D项「社会意识各形式之间相互作用和影响」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1037",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "18 世纪，经济上落后的法国在哲学上和政治思想领域方面取得的成就，超过了当时经济上先进的英国，这表明：",
+  "options": [
+   "社会意识的发展不依赖社会经济",
+   "社会存在并不决定社会意识",
+   "社会意识具有相对独立性",
+   "社会意识和经济的发展并不是完全对应的"
+  ],
+  "answer": [
+   2,
+   3
+  ],
+  "explanation": "正确答案是CD。C项「社会意识具有相对独立性」，D项「社会意识和经济的发展并不是完全对应的」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1038",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "马克思说：“无论哪一种社会形态，在它所能容纳的全部生产力发挥出来以前，是决不会灭亡的；而新的更高的生产关系，在它存在的物质条件在旧社会的胞胎里成熟以前，是决不会出现的。”这段话说明：",
+  "options": [
+   "生产力的发展是促使社会形态更替的最终原因",
+   "一种新的生产关系的产生需要客观的物质条件的成熟",
+   "无论哪一种社会形态，当它还能够促进生产力发展时，是不会灭亡的",
+   "社会形态总是具体的、历史的"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「生产力的发展是促使社会形态更替的最终原因」，B项「一种新的生产关系的产生需要客观的物质条件的成熟」，C项「无论哪一种社会形态，当它还能够促进生产力发展时，是不会灭亡的」，D项「社会形态总是具体的、历史的」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1039",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "在下列社会现象中，属于上层建筑的有：",
+  "options": [
+   "生产资料所有制形式",
+   "政治法律制度",
+   "国家政权",
+   "社会意识形态"
+  ],
+  "answer": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是BCD。B项「政治法律制度」，C项「国家政权」，D项「社会意识形态」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1040",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "下列事物或现象中属于意识形态的有：",
+  "options": [
+   "费尔巴哈的哲学著作《基督教的本质》",
+   "达尔文的生物进化论",
+   "邓小平法律思想",
+   "达芬奇艺术思想"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ACD。A项「费尔巴哈的哲学著作《基督教的本质》」，C项「邓小平法律思想」，D项「达芬奇艺术思想」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1041",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "关于国家，正确的说法有：",
+  "options": [
+   "国家是阶级矛盾不可调和的产物",
+   "国家的实质是一个阶级统治另一个阶级的工具",
+   "国家是一种具有政治统治和社会管理职能的有组织的力量",
+   "国家会随着与社会的完全统一而消亡"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「国家是阶级矛盾不可调和的产物」，B项「国家的实质是一个阶级统治另一个阶级的工具」，C项「国家是一种具有政治统治和社会管理职能的有组织的力量」，D项「国家会随着与社会的完全统一而消亡」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1042",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "关于政治统治与社会职能的关系，正确的说法是：",
+  "options": [
+   "政治统治与社会管理职能是完全独立的",
+   "政治统治是以执行社会职能为基础",
+   "当国家管理社会生活时并没有失去其阶级统治的性质",
+   "国家成为政治统治工具时实际已经在起着管理社会生活的作用"
+  ],
+  "answer": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是BCD。B项「政治统治是以执行社会职能为基础」，C项「当国家管理社会生活时并没有失去其阶级统治的性质」，D项「国家成为政治统治工具时实际已经在起着管理社会生活的作用」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1043",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "上层建筑对经济基础的能动作用表现在：",
+  "options": [
+   "它为自己的经济基础服务",
+   "它要排除自己经济基础的对立物",
+   "它要促进自己经济基础的形成、巩固和发展",
+   "它决定自己所服务的经济基础的性质"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "正确答案是ABC。A项「它为自己的经济基础服务」，B项「它要排除自己经济基础的对立物」，C项「它要促进自己经济基础的形成、巩固和发展」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1044",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "从社会发展的主体选择性的角度看，中国人民走上社会主义道路，其原因在于：",
+  "options": [
+   "社会主义符合中国人民根本利益的要求",
+   "在历史进程中没有多种道路可供人们选择",
+   "中国人民在国际交往中受到俄国十月社会主义革命的历史启示",
+   "中国共产党对历史必然性及本国国情的正确把握"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ACD。A项「社会主义符合中国人民根本利益的要求」，C项「中国人民在国际交往中受到俄国十月社会主义革命的历史启示」，D项「中国共产党对历史必然性及本国国情的正确把握」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1045",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "马克思指出：“一个社会即使探索到了本身运动的自然规律，……它还是既不能跳过也不能用法令取消自然的发展阶段。但是它能缩短和减轻分娩的痛苦。”这表明：",
+  "options": [
+   "人类社会的发展是合规律性与合目的性的统一",
+   "社会发展过程与自然界演变过程一样都是自发的",
+   "人的自觉选择在社会发展中具有重要作用",
+   "人类总体历史进程是不可超越的"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ACD。A项「人类社会的发展是合规律性与合目的性的统一」，C项「人的自觉选择在社会发展中具有重要作用」，D项「人类总体历史进程是不可超越的」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1046",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "构成社会发展动力系统因素的有：",
+  "options": [
+   "阶级斗争",
+   "科学技术",
+   "社会革命和社会改革",
+   "社会基本矛盾"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「阶级斗争」，B项「科学技术」，C项「社会革命和社会改革」，D项「社会基本矛盾」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1047",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "马克思主义认为，阶级斗争是：",
+  "options": [
+   "阶级对立社会发展的根本动力",
+   "阶级对立社会发展的直接动力",
+   "阶级社会新旧社会制度更替的杠杆",
+   "被统治阶级迫使统治阶级作出某些让步的手段"
+  ],
+  "answer": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是BCD。B项「阶级对立社会发展的直接动力」，C项「阶级社会新旧社会制度更替的杠杆」，D项「被统治阶级迫使统治阶级作出某些让步的手段」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1048",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "恩格斯提出的无产阶级斗争的基本形式有：",
+  "options": [
+   "理论斗争",
+   "自觉斗争",
+   "经济斗争",
+   "政治斗争"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ACD。A项「理论斗争」，C项「经济斗争」，D项「政治斗争」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1049",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "关于社会改革，正确的说法有：",
+  "options": [
+   "改革是同一社会形态发展过程中的量变过程",
+   "改革是统治阶级为了巩固和完善自己建立的社会制度而采取的革新举措",
+   "改革只在社会主义社会里存在",
+   "改革是解决社会基本矛盾的重要手段"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "正确答案是ABD。A项「改革是同一社会形态发展过程中的量变过程」，B项「改革是统治阶级为了巩固和完善自己建立的社会制度而采取的革新举措」，D项「改革是解决社会基本矛盾的重要手段」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1050",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "关于社会革命与社会改革的区别，下列说法正确的是：",
+  "options": [
+   "前者是社会发展中质的飞跃，后者是社会发展中的量变或部分质变",
+   "前者的根源是阶段斗争，后者的根源是社会基本矛盾",
+   "前者是革命阶级发动的，后者是统治阶级组织和领导的",
+   "前者破坏生产力的发展，后者促进生产力的发展"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explanation": "正确答案是AC。A项「前者是社会发展中质的飞跃，后者是社会发展中的量变或部分质变」，C项「前者是革命阶级发动的，后者是统治阶级组织和领导的」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1051",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "下列有关历史创造者的观点中，属于唯物史观的有：",
+  "options": [
+   "尊重社会发展规律与尊重人民群众历史主体地位是一致的",
+   "历史活动是群众的事业",
+   "人们自己创造自己的历史",
+   "人们总是在既定条件下创造历史"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「尊重社会发展规律与尊重人民群众历史主体地位是一致的」，B项「历史活动是群众的事业」，C项「人们自己创造自己的历史」，D项「人们总是在既定条件下创造历史」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1052",
+  "type": "multi",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "人民群众是历史的创造者，具体表现在：",
+  "options": [
+   "人民群众是物质财富的创造者",
+   "人民群众是精神财富的创造者",
+   "人民群众的各种活动都能推动社会进步",
+   "人民群众是实现社会变革的决定力量 ，错的打“×”）"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "正确答案是ABD。A项「人民群众是物质财富的创造者」，B项「人民群众是精神财富的创造者」，D项「人民群众是实现社会变革的决定力量 ，错的打“×”）」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1053",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18057,7 +23729,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q800",
+  "id": "q1054",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18077,7 +23749,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q801",
+  "id": "q1055",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18097,7 +23769,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q802",
+  "id": "q1056",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18117,7 +23789,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q803",
+  "id": "q1057",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18137,7 +23809,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q804",
+  "id": "q1058",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18157,7 +23829,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q805",
+  "id": "q1059",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18177,7 +23849,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q806",
+  "id": "q1060",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18197,7 +23869,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q807",
+  "id": "q1061",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18217,7 +23889,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q808",
+  "id": "q1062",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18237,7 +23909,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q809",
+  "id": "q1063",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18257,7 +23929,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q810",
+  "id": "q1064",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18277,7 +23949,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q811",
+  "id": "q1065",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18297,7 +23969,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q812",
+  "id": "q1066",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18317,7 +23989,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q813",
+  "id": "q1067",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18337,7 +24009,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q814",
+  "id": "q1068",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18357,7 +24029,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q815",
+  "id": "q1069",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18377,7 +24049,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q816",
+  "id": "q1070",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18397,7 +24069,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q817",
+  "id": "q1071",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18417,7 +24089,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q818",
+  "id": "q1072",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18437,7 +24109,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q819",
+  "id": "q1073",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18457,7 +24129,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q820",
+  "id": "q1074",
   "type": "judge",
   "chapter": 3,
   "chapterName": "第三章 人类社会及其发展规律",
@@ -18477,7 +24149,247 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q821",
+  "id": "q1075",
+  "type": "judge",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "在阶级社会中，意识形态具有鲜明的阶级属性。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1076",
+  "type": "judge",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "人才资源是第一资源。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1077",
+  "type": "judge",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "社会意识是对社会存在的反映。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1078",
+  "type": "judge",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "社会意识都属于思想上层建筑。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1079",
+  "type": "judge",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "生产力是衡量社会进步的根本尺度。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1080",
+  "type": "judge",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "科学技术是先进生产力的集中体现和主要标志。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1081",
+  "type": "judge",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "阶级斗争是阶级对立社会发展的根本动力。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1082",
+  "type": "judge",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "国家的实质是一个阶级统治另一个阶级的工具。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1083",
+  "type": "judge",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "生产关系中起决定作用的是生产资料的所有制形式。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1084",
+  "type": "judge",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "生产力是社会发展的最终决定力量。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1085",
+  "type": "judge",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "社会形态更替的过程是一个合目的性与合规律性相统一的过程。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1086",
+  "type": "judge",
+  "chapter": 3,
+  "chapterName": "第三章 人类社会及其发展规律",
+  "section": "",
+  "stem": "人类历史是杰出人物创造的。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1087",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18499,7 +24411,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q822",
+  "id": "q1088",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18521,7 +24433,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q823",
+  "id": "q1089",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18543,7 +24455,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q824",
+  "id": "q1090",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18565,7 +24477,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q825",
+  "id": "q1091",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18587,7 +24499,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q826",
+  "id": "q1092",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18609,7 +24521,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q827",
+  "id": "q1093",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18631,7 +24543,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q828",
+  "id": "q1094",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18653,7 +24565,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q829",
+  "id": "q1095",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18675,7 +24587,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q830",
+  "id": "q1096",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18697,7 +24609,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q831",
+  "id": "q1097",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18719,7 +24631,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q832",
+  "id": "q1098",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18741,7 +24653,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q833",
+  "id": "q1099",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18763,7 +24675,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q834",
+  "id": "q1100",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18785,7 +24697,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q835",
+  "id": "q1101",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18807,7 +24719,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q836",
+  "id": "q1102",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18829,7 +24741,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q837",
+  "id": "q1103",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18851,7 +24763,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q838",
+  "id": "q1104",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18873,7 +24785,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q839",
+  "id": "q1105",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18895,7 +24807,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q840",
+  "id": "q1106",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18917,7 +24829,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q841",
+  "id": "q1107",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18939,7 +24851,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q842",
+  "id": "q1108",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18961,7 +24873,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q843",
+  "id": "q1109",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -18983,7 +24895,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q844",
+  "id": "q1110",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19005,7 +24917,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q845",
+  "id": "q1111",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19027,7 +24939,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q846",
+  "id": "q1112",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19049,7 +24961,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q847",
+  "id": "q1113",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19071,7 +24983,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q848",
+  "id": "q1114",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19093,7 +25005,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q849",
+  "id": "q1115",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19115,7 +25027,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q850",
+  "id": "q1116",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19137,7 +25049,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q851",
+  "id": "q1117",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19159,7 +25071,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q852",
+  "id": "q1118",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19181,7 +25093,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q853",
+  "id": "q1119",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19203,7 +25115,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q854",
+  "id": "q1120",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19225,7 +25137,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q855",
+  "id": "q1121",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19247,7 +25159,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q856",
+  "id": "q1122",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19269,7 +25181,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q857",
+  "id": "q1123",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19291,7 +25203,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q858",
+  "id": "q1124",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19313,7 +25225,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q859",
+  "id": "q1125",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19335,7 +25247,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q860",
+  "id": "q1126",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19357,7 +25269,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q861",
+  "id": "q1127",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19379,7 +25291,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q862",
+  "id": "q1128",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19401,7 +25313,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q863",
+  "id": "q1129",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19423,7 +25335,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q864",
+  "id": "q1130",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19445,7 +25357,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q865",
+  "id": "q1131",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19467,7 +25379,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q866",
+  "id": "q1132",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19489,7 +25401,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q867",
+  "id": "q1133",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19511,7 +25423,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q868",
+  "id": "q1134",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19533,7 +25445,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q869",
+  "id": "q1135",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19555,7 +25467,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q870",
+  "id": "q1136",
   "type": "single",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19577,7 +25489,1195 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q871",
+  "id": "q1137",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "人类社会发展至今有两种基本经济形态：",
+  "options": [
+   "自然经济和商品经济",
+   "市场经济和商品经济",
+   "计划经济和市场经济",
+   "自然经济和产品经济"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「自然经济和商品经济」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1138",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品是：（ ）",
+  "options": [
+   "一切物品",
+   "一切有用的物品",
+   "用于满足人们需要的劳动产品",
+   "用来交换的有用的劳动产品"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「用来交换的有用的劳动产品」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1139",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品的二因素是：",
+  "options": [
+   "使用价值和交换价值",
+   "使用价值和价值",
+   "价值和交换价值",
+   "价值和价格"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「使用价值和价值」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1140",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "一定社会财富的物质内容由：",
+  "options": [
+   "使用价值构成",
+   "交换价值构成",
+   "价值构成",
+   "货币构成"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「使用价值构成」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1141",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "不同的商品之所以能按一定的量的比例相交换，其原因在于它们：",
+  "options": [
+   "有不同的使用价值",
+   "可以满足人们不同的需要",
+   "都是具体劳动的产物",
+   "都凝结了一般人类劳动"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「都凝结了一般人类劳动」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1142",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品价值在本质上体现了：",
+  "options": [
+   "一般人类劳动",
+   "抽象劳动",
+   "具体劳动",
+   "生产者之间的一定的社会关系"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「生产者之间的一定的社会关系」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1143",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "形成商品使用价值的是生产商品的：",
+  "options": [
+   "劳动",
+   "时间",
+   "具体劳动",
+   "抽象劳动"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「具体劳动」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1144",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "形成商品价值实体的是生产商品的：",
+  "options": [
+   "劳动",
+   "时间",
+   "具体劳动",
+   "抽象劳动"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「抽象劳动」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1145",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "形成商品价值的抽象劳动是：",
+  "options": [
+   "脑力劳动",
+   "各种形式不同的劳动",
+   "体力劳动",
+   "无差别的一般人类劳动"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「无差别的一般人类劳动」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1146",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品使用价值和价值的关系是：",
+  "options": [
+   "没有使用价值的东西就不会有价值",
+   "没有价值的东西就不会有使用价值",
+   "没有使用价值的东西也有价值",
+   "有使用价值的东西就一定有价值"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「没有使用价值的东西就不会有价值」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1147",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "马克思说：“一切商品对它们的所有者是非使用价值，对它们的非所有者是使用价值。”这句话表明：",
+  "options": [
+   "有使用价值的不一定有价值",
+   "商品不可能有使用价值又有价值",
+   "商品所有者同时获得使用价值和价值",
+   "商品是使用价值和价值的对立统一"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「商品是使用价值和价值的对立统一」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1148",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品的二因素是由：",
+  "options": [
+   "劳动生产率决定的",
+   "劳动时间的二重性决定的",
+   "生产商品的劳动二重性决定的",
+   "劳动的复杂程度决定的"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「生产商品的劳动二重性决定的」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1149",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "生产商品的劳动二重性是：",
+  "options": [
+   "简单劳动和复杂劳动",
+   "具体劳动和抽象劳动",
+   "必要劳动和剩余劳动",
+   "私人劳动和社会劳动"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「具体劳动和抽象劳动」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1150",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "具体劳动和抽象劳动是：",
+  "options": [
+   "两种劳动",
+   "两次劳动",
+   "两个过程的劳动",
+   "同一劳动过程的两个方面"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「同一劳动过程的两个方面」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1151",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "生产商品的劳动分具体劳动和抽象劳动，其中具体劳动的作用是：",
+  "options": [
+   "创造新价值",
+   "创造剩余价值",
+   "创造必然价值",
+   "创造使用价值"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「创造使用价值」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1152",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品价值量取决于：",
+  "options": [
+   "货币量",
+   "使用价值的量",
+   "商品的有用程度",
+   "生产商品的劳动量"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「生产商品的劳动量」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1153",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品价值量是由：",
+  "options": [
+   "商品的供求状况决定的",
+   "生产商品的劳动时间决定的",
+   "生产商品的个别劳动时间决定的",
+   "生产商品的社会必要劳动时间决定的"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「生产商品的社会必要劳动时间决定的」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1154",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "衡量商品价值量的劳动时间是：",
+  "options": [
+   "必要劳动时间",
+   "剩余劳动时间",
+   "个别劳动时间",
+   "社会必要劳动时间"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「社会必要劳动时间」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1155",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "社会必要劳动时间是在现有的社会正常生产条件下，在社会平均劳动熟练程度和劳动强度下制造某种使用价值所需要的劳动时间，它是以：",
+  "options": [
+   "具体劳动为尺度的",
+   "简单劳动为尺度的",
+   "复杂劳动为尺度的",
+   "个别劳动为尺度的"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「简单劳动为尺度的」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1156",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品的价值量由生产商品的社会必要劳动时间决定，它是在：",
+  "options": [
+   "同类商品的生产者之间的竞争中实现的",
+   "不同商品的生产者之间的竞争中实现的",
+   "商品的生产者和消费者之间的竞争中实现的",
+   "商品的生产者和销售者之间的竞争中实现的"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「同类商品的生产者之间的竞争中实现的」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1157",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品生产者要获得更多收益必须使生产商品的：",
+  "options": [
+   "个别劳动时间等于倍加的社会必要劳动时间",
+   "个别劳动时间等于社会必要劳动时间",
+   "个别劳动时间大于社会必要劳动时间",
+   "个别劳动时间小于社会必要劳动时间"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「个别劳动时间小于社会必要劳动时间」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1158",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品经济是以交换为目的而进行生产的经济形式，它的基本规律是：",
+  "options": [
+   "价值规律",
+   "剩余价值规律",
+   "竞争规律",
+   "生产力决定生产关系的规律"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「价值规律」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1159",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "简单商品经济的基本矛盾是：",
+  "options": [
+   "使用价值和价值的矛盾",
+   "具体劳动和抽象劳动的矛盾",
+   "私人劳动和社会劳动的矛盾",
+   "个别劳动时间和社会必要劳动时间的矛盾"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「私人劳动和社会劳动的矛盾」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1160",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "劳动力成为商品是：",
+  "options": [
+   "一切社会共同存在的现象",
+   "私有制社会共同存在的现象",
+   "商品经济社会共同存在的现象",
+   "资本主义社会特有的现象"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「资本主义社会特有的现象」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1161",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "劳动力商品使用价值的特殊性表现在，它在使用过程中：",
+  "options": [
+   "随着使用价值的消失，价值也消失",
+   "能转移自身价值",
+   "能保持自身价值",
+   "能创造出比自身价值更大的价值"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「能创造出比自身价值更大的价值」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1162",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "资本主义生产过程是：",
+  "options": [
+   "劳动过程和使用价值生产过程的统一",
+   "劳动过程和价值形成过程的统一",
+   "劳动过程和价值增殖过程的统一",
+   "价值形成和价值增殖过程的统一"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「劳动过程和价值增殖过程的统一」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1163",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "能准确反映资本家对工人剥削程度的因素是：",
+  "options": [
+   "工人工资的高低",
+   "工人劳动时间的长短",
+   "工人劳动强度的大小",
+   "剩余价值率的高低"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「剩余价值率的高低」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1164",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "剩余价值率反映的是：",
+  "options": [
+   "不变资本的价值增殖程度",
+   "资本家对工人的剥削程度",
+   "固定资本的价值增殖程度",
+   "预付资本的价值增殖程度"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「资本家对工人的剥削程度」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1165",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "剩余价值的源泉是：",
+  "options": [
+   "雇佣工人的剩余劳动",
+   "雇佣工人的必要劳动",
+   "雇佣工人的具体劳动",
+   "雇佣工人的抽象劳动"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「雇佣工人的剩余劳动」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1166",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "资本主义生产方式的绝对规律是：",
+  "options": [
+   "剩余价值规律",
+   "价值规律",
+   "平均利润规律",
+   "竞争规律"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「剩余价值规律」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1167",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "“纺纱机是纺棉花的机器。只有在一定的关系下，它才成为资本。”可见，资本从本质上讲是：",
+  "options": [
+   "厂房",
+   "机器",
+   "原材料",
+   "体现在物上的资本主义生产关系"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「体现在物上的资本主义生产关系」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1168",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "马克思区分不变资本和可变资本的依据是：",
+  "options": [
+   "资本在价值形成过程中的不同作用",
+   "资本在剩余价值生产中的不同作用",
+   "资本价值转移的不同方式",
+   "资本价值周转的不同方式"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「资本在剩余价值生产中的不同作用」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1169",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "马克思把在剩余价值生产中以生产资料形式存在的资本称为：",
+  "options": [
+   "预付资本",
+   "不变资本",
+   "可变资本",
+   "固定资本"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「不变资本」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1170",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "用来购买劳动力的资本称为：",
+  "options": [
+   "不变资本",
+   "可变资本",
+   "固定资本",
+   "货币资本"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「可变资本」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1171",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "生产成本掩盖了资本主义的剥削，是因为抹杀了：",
+  "options": [
+   "不变资本和可变资本的区别",
+   "固定资本和流动资本的区别",
+   "劳动资料和劳动对象的区别",
+   "劳动和劳动力的区别"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「不变资本和可变资本的区别」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1172",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "以劳动力形式存在的那部分资本被称为可变资本是因为：",
+  "options": [
+   "它的价值会转移到产品中去",
+   "它的价值不仅会发生转移，而且会自行增殖",
+   "劳动力仅能创造出相当于自身价值的价值",
+   "劳动力不仅能创造出自身价值，还创造出剩余价值"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「劳动力不仅能创造出自身价值，还创造出剩余价值」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1173",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "生产剩余价值的两种基本方法是：",
+  "options": [
+   "绝对剩余价值生产和相对剩余价值生产",
+   "绝对剩余价值生产和超额剩余价值生产",
+   "一般剩余价值生产和特殊剩余价值生产",
+   "相对剩余价值生产和超额剩余价值生产"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「绝对剩余价值生产和相对剩余价值生产」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1174",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "超额剩余价值是企业：",
+  "options": [
+   "商品的个别价值低于社会价值的差额",
+   "商品的价值与生产成本的差额",
+   "工人必要劳动创造的全部价值",
+   "工人剩余劳动创造的全部价值"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「商品的个别价值低于社会价值的差额」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1175",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "超额剩余价值的源泉是：",
+  "options": [
+   "本企业工人的剩余劳动",
+   "本企业工人的必要劳动",
+   "别的企业工人的剩余劳动",
+   "先进的机器设备"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「本企业工人的剩余劳动」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1176",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "相对剩余价值的获得是：",
+  "options": [
+   "个别企业提高劳动生产率的结果",
+   "一个生产部门提高劳动生产率的结果",
+   "企业劳动生产率高于部门平均劳动生产率的结果",
+   "整个社会劳动生产率提高的结果"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「整个社会劳动生产率提高的结果」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1177",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "绝对剩余价值生产和相对剩余价值生产的主要区别是：",
+  "options": [
+   "前者是靠延长工作日取得的，后者是靠提高社会劳动生产率取得的",
+   "前者是靠提高社会劳动生产率取得的，后者是靠延长工作日取得的",
+   "前者是靠缩短工人必要劳动时间取得的，后者是靠延长工人必要劳动时间取得的",
+   "前者是以技术进步为条件的，后者是以技术不变为条件的"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「前者是靠延长工作日取得的，后者是靠提高社会劳动生产率取得的」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1178",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "假设原来工作日为 8 小时，其中必要劳动时间为 4 小时，剩余劳动时间为 4 小时， 若使劳动时间延长至 10 小时，则剩余价值率就会：",
+  "options": [
+   "从 100%增加到 150％",
+   "不变",
+   "从 100%增加到 120％",
+   "从 100%增加到 200％"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「从 100%增加到 150％」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1179",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "某企业工作日为 8 小时，原来的必要劳动时间为 4 小时。现在工作日长度不变， 而将必要劳动时间从 4 小时缩短到 3 小时，那么企业的剩余价值率就会：",
+  "options": [
+   "从 100%增加到 150%",
+   "从 100%增加到 167%",
+   "从 100%增加到 175%",
+   "从 100%增加到 200%"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「从 100%增加到 167%」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1180",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "资本积累就是：",
+  "options": [
+   "投资规模的扩大",
+   "生产规模的扩大",
+   "生产能力的提高",
+   "把剩余价值转化为资本"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「把剩余价值转化为资本」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1181",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "资本积累的源泉是：",
+  "options": [
+   "剩余价值",
+   "剩余劳动",
+   "社会财富",
+   "不变资本"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「剩余价值」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1182",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "资本主义再生产的特征是：",
+  "options": [
+   "简单再生产",
+   "扩大再生产",
+   "简单再生产和扩大再生产同步进行",
+   "简单再生产和扩大再生产交替进行"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正确答案是B。本题考查基本概念，正确选项为「扩大再生产」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1183",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "对资本主义扩大再生产的分析，可以看出资本积累的实质是：",
+  "options": [
+   "资本家靠自己的劳动所得发家致富",
+   "资本家靠节衣缩食发家致富",
+   "资本家靠辛勤劳动发家致富",
+   "资本家靠把无偿占有的剩余价值转化为资本再榨取更多的剩余价值而发家致富"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「资本家靠把无偿占有的剩余价值转化为资本再榨取更多的剩余价值而发家致富」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1184",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "资本的技术构成是指由生产技术水平决定的：",
+  "options": [
+   "固定资本和流动资本的比例",
+   "固定资本和劳动力的比例",
+   "不变资本和可变资本的比例",
+   "生产资料和劳动力的比例"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「生产资料和劳动力的比例」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1185",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "资本价值构成是指：",
+  "options": [
+   "不变资本与可变资本的比例",
+   "固定资本和流动资本的比例",
+   "购买原料的价值与购买劳动力价值的比例",
+   "劳动力转移的生产资料价值和新创造的价值的比例"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正确答案是A。本题考查基本概念，正确选项为「不变资本与可变资本的比例」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1186",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "资本主义基本矛盾是：",
+  "options": [
+   "生产与需要的矛盾",
+   "无产阶级和资产阶级的矛盾",
+   "生产力和生产关系之间的矛盾",
+   "生产社会化和生产资料资本主义私人占有的矛盾"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「生产社会化和生产资料资本主义私人占有的矛盾」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1187",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "资本主义社会的基本矛盾是由：",
+  "options": [
+   "价值和使用价值的矛盾发展而来",
+   "价值和交换价值的矛盾发展而来",
+   "具体劳动和抽象劳动的矛盾发展而来",
+   "私人劳动和社会劳动的矛盾发展而来"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「私人劳动和社会劳动的矛盾发展而来」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1188",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "资本主义经济危机的实质是：",
+  "options": [
+   "生产过剩的经济危机",
+   "生产不足的经济危机",
+   "生产相对过剩的经济危机",
+   "生产严重短缺的经济危机"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「生产相对过剩的经济危机」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1189",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "资本主义经济危机是生产相对过剩的危机，这个“相对”的对象是：",
+  "options": [
+   "劳动者的实际需要",
+   "资本家发财的需要",
+   "资本家生产的需要",
+   "劳动者有支付能力的需要"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "正确答案是D。本题考查基本概念，正确选项为「劳动者有支付能力的需要」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1190",
+  "type": "single",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "资本主义经济危机的根源在于：",
+  "options": [
+   "货币的流通手段职能",
+   "货币的支付手段职能",
+   "资本主义基本矛盾",
+   "人口过剩与资本过剩的矛盾"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正确答案是C。本题考查基本概念，正确选项为「资本主义基本矛盾」。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1191",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19601,7 +26701,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q872",
+  "id": "q1192",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19624,7 +26724,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q873",
+  "id": "q1193",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19648,7 +26748,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q874",
+  "id": "q1194",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19671,7 +26771,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q875",
+  "id": "q1195",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19695,7 +26795,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q876",
+  "id": "q1196",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19719,7 +26819,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q877",
+  "id": "q1197",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19743,7 +26843,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q878",
+  "id": "q1198",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19767,7 +26867,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q879",
+  "id": "q1199",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19790,7 +26890,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q880",
+  "id": "q1200",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19814,7 +26914,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q881",
+  "id": "q1201",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19837,7 +26937,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q882",
+  "id": "q1202",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19861,7 +26961,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q883",
+  "id": "q1203",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19887,7 +26987,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q884",
+  "id": "q1204",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19912,7 +27012,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q885",
+  "id": "q1205",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19936,7 +27036,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q886",
+  "id": "q1206",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19961,7 +27061,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q887",
+  "id": "q1207",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -19985,7 +27085,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q888",
+  "id": "q1208",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20009,7 +27109,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q889",
+  "id": "q1209",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20032,7 +27132,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q890",
+  "id": "q1210",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20056,7 +27156,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q891",
+  "id": "q1211",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20080,7 +27180,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q892",
+  "id": "q1212",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20104,7 +27204,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q893",
+  "id": "q1213",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20129,7 +27229,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q894",
+  "id": "q1214",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20153,7 +27253,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q895",
+  "id": "q1215",
   "type": "multi",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20177,7 +27277,707 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q896",
+  "id": "q1216",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品经济得以产生的历史条件有：",
+  "options": [
+   "自然分工",
+   "社会分工",
+   "交换产生",
+   "生产资料和劳动产品属于不同的所有者"
+  ],
+  "answer": [
+   1,
+   3
+  ],
+  "explanation": "正确答案是BD。B项「社会分工」，D项「生产资料和劳动产品属于不同的所有者」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1217",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "自然经济的基本特征是：",
+  "options": [
+   "以社会分工为基础",
+   "以商品生产为目的",
+   "自给自足的经济",
+   "以简单再生产为特征的经济"
+  ],
+  "answer": [
+   2,
+   3
+  ],
+  "explanation": "正确答案是CD。C项「自给自足的经济」，D项「以简单再生产为特征的经济」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1218",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品经济作为劳动联系的一种经济形式，其特点在于：",
+  "options": [
+   "生产的直接目的是自给自足",
+   "生产的目的是为了进行交换",
+   "劳动联系是通过商品交换而实现的",
+   "以社会分工和生产专业化为基础"
+  ],
+  "answer": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是BCD。B项「生产的目的是为了进行交换」，C项「劳动联系是通过商品交换而实现的」，D项「以社会分工和生产专业化为基础」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1219",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品所具有的特征是：",
+  "options": [
+   "能满足人们某种需要的物品",
+   "人们劳动的产品",
+   "为满足他人或社会需要而生产的产品",
+   "通过有代价的交换方式来满足人们需要的产品"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「能满足人们某种需要的物品」，B项「人们劳动的产品」，C项「为满足他人或社会需要而生产的产品」，D项「通过有代价的交换方式来满足人们需要的产品」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1220",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品的使用价值是：",
+  "options": [
+   "能满足人的某种需要的属性",
+   "构成社会财富的物质内容",
+   "交换价值的物质承担者",
+   "价值的表现形式"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "正确答案是ABC。A项「能满足人的某种需要的属性」，B项「构成社会财富的物质内容」，C项「交换价值的物质承担者」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1221",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品的价值是：",
+  "options": [
+   "凝结在商品中的无差别的一般人类劳动",
+   "商品的社会属性，反映商品生产者之间的社会关系",
+   "交换价值的基础",
+   "商品的本质属性"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「凝结在商品中的无差别的一般人类劳动」，B项「商品的社会属性，反映商品生产者之间的社会关系」，C项「交换价值的基础」，D项「商品的本质属性」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1222",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "一切商品都包含着使用价值和价值二因素，商品是使用价值和价值的统一。这表明：",
+  "options": [
+   "缺少使用价值和价值任何一方面，都不能成为商品",
+   "没有使用价值就没有价值",
+   "有使用价值，但不是劳动产品，也不是商品",
+   "有使用价值，也是劳动产品，但只是供生产者自己消费，也不是商品"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「缺少使用价值和价值任何一方面，都不能成为商品」，B项「没有使用价值就没有价值」，C项「有使用价值，但不是劳动产品，也不是商品」，D项「有使用价值，也是劳动产品，但只是供生产者自己消费，也不是商品」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1223",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品的价值和使用价值的关系：",
+  "options": [
+   "任何商品必须同时具有使用价值和价值两个因素",
+   "要获得商品的价值，就必须放弃商品的使用价值，反之亦然",
+   "两者是对立统一的",
+   "使用价值是价值的物质承担者，价值寓于使用价值之中"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「任何商品必须同时具有使用价值和价值两个因素」，B项「要获得商品的价值，就必须放弃商品的使用价值，反之亦然」，C项「两者是对立统一的」，D项「使用价值是价值的物质承担者，价值寓于使用价值之中」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1224",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "使用价值、交换价值、价值三者之间的关系是：",
+  "options": [
+   "使用价值是交换价值和价值的物质承担者",
+   "交换价值和价值寓于使用价值之中",
+   "价值是交换价值的基础和内容",
+   "交换价值是价值的表现形式"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「使用价值是交换价值和价值的物质承担者」，B项「交换价值和价值寓于使用价值之中」，C项「价值是交换价值的基础和内容」，D项「交换价值是价值的表现形式」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1225",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "价值和交换价值的本质联系是：",
+  "options": [
+   "价值是交换价值的物质承担者",
+   "价值是交换价值的基础",
+   "价值是交换价值的表现形式",
+   "交换价值是价值的表现形式"
+  ],
+  "answer": [
+   1,
+   3
+  ],
+  "explanation": "正确答案是BD。B项「价值是交换价值的基础」，D项「交换价值是价值的表现形式」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1226",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "具体劳动和抽象劳动的区别是：",
+  "options": [
+   "不同的具体劳动有质的不同，抽象劳动没有质的差别",
+   "具体劳动是体力劳动，抽象劳动是脑力劳动",
+   "具体劳动反映人与自然的关系，抽象劳动反映商品生产者的社会关系",
+   "具体劳动不是使用价值的唯一源泉，抽象劳动是价值的唯一源泉"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ACD。A项「不同的具体劳动有质的不同，抽象劳动没有质的差别」，C项「具体劳动反映人与自然的关系，抽象劳动反映商品生产者的社会关系」，D项「具体劳动不是使用价值的唯一源泉，抽象劳动是价值的唯一源泉」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1227",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品的价值量：",
+  "options": [
+   "由体现在商品中的劳动量来计量",
+   "在同类商品生产者的竞争中实现的",
+   "取决于生产商品时所耗费的社会必要劳动时间",
+   "随着劳动生产率的变化而变化"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「由体现在商品中的劳动量来计量」，B项「在同类商品生产者的竞争中实现的」，C项「取决于生产商品时所耗费的社会必要劳动时间」，D项「随着劳动生产率的变化而变化」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1228",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "单位商品的价值量和生产这种商品的：",
+  "options": [
+   "劳动生产率成正比",
+   "社会必要劳动时间成正比",
+   "劳动生产率成反比",
+   "社会必要劳动时间成反比"
+  ],
+  "answer": [
+   1,
+   2
+  ],
+  "explanation": "正确答案是BC。B项「社会必要劳动时间成正比」，C项「劳动生产率成反比」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1229",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "价值规律的内容和要求是：",
+  "options": [
+   "商品的价值量由生产商品的社会必要劳动时间决定",
+   "商品交换以商品的价值量为基础",
+   "商品交换必须实行等价交换",
+   "商品价格围绕商品价值自发波动"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「商品的价值量由生产商品的社会必要劳动时间决定」，B项「商品交换以商品的价值量为基础」，C项「商品交换必须实行等价交换」，D项「商品价格围绕商品价值自发波动」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1230",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "价值规律在私有制商品经济中的作用主要表现为：",
+  "options": [
+   "自发地调节社会资源的配置",
+   "自觉地促进社会生产关系变革",
+   "自发地刺激社会生产力的发展",
+   "自发地调节社会收入的分配"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ACD。A项「自发地调节社会资源的配置」，C项「自发地刺激社会生产力的发展」，D项「自发地调节社会收入的分配」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1231",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "简单商品经济的基本矛盾是私人劳动和社会劳动的矛盾。这是因为：",
+  "options": [
+   "它是商品经济其它一切矛盾的基础",
+   "它决定着商品生产者的命运",
+   "它是决定和影响价格的重要因素",
+   "它决定着商品经济的本质及其发展过程"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "正确答案是ABD。A项「它是商品经济其它一切矛盾的基础」，B项「它决定着商品生产者的命运」，D项「它决定着商品经济的本质及其发展过程」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1232",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "劳动力成为商品的两个基本条件：",
+  "options": [
+   "劳动者是自由人，能把自己的劳动力当作商品支配",
+   "劳动者没有别的商品可出卖，没有实现自己的劳动力所必需的物质条件",
+   "工人与资本家的关系是自由平等的关系",
+   "资本家占有生产资料"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "正确答案是AB。A项「劳动者是自由人，能把自己的劳动力当作商品支配」，B项「劳动者没有别的商品可出卖，没有实现自己的劳动力所必需的物质条件」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1233",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "劳动力的价值包括：",
+  "options": [
+   "维护自身生存必需的生活资料的价值",
+   "劳动者家属必需的生活资料的价值",
+   "劳动者接受教育和训练所支出的费用",
+   "劳动者实际需要的生活资料的价值"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "正确答案是ABC。A项「维护自身生存必需的生活资料的价值」，B项「劳动者家属必需的生活资料的价值」，C项「劳动者接受教育和训练所支出的费用」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1234",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "资本主义生产过程：",
+  "options": [
+   "生产出新的使用价值",
+   "转移生产资料价值",
+   "再生产出劳动力价值并创造剩余价值",
+   "再生产出耗费的原材料价值"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "正确答案是ABC。A项「生产出新的使用价值」，B项「转移生产资料价值」，C项「再生产出劳动力价值并创造剩余价值」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1235",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "剩余价值：（ ）",
+  "options": [
+   "是工人在剩余劳动时间内创造的价值",
+   "是资本家全部预付资本所带来的收益",
+   "是资本主义生产的根本目的",
+   "体现了资本家对工人的剥削关系"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ACD。A项「是工人在剩余劳动时间内创造的价值」，C项「是资本主义生产的根本目的」，D项「体现了资本家对工人的剥削关系」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1236",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "下列对资本的理解正确的应当是：",
+  "options": [
+   "资本是带来剩余价值的价值",
+   "资本就是生产资料",
+   "资本不是静止物，而是一种运动",
+   "资本是一个历史范畴"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ACD。A项「资本是带来剩余价值的价值」，C项「资本不是静止物，而是一种运动」，D项「资本是一个历史范畴」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1237",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "可变资本是资本主义生产过程中：",
+  "options": [
+   "价值转移到新产品中去的资本",
+   "以劳动力形式存在的资本",
+   "价值发生增殖的资本",
+   "价值量不变的资本"
+  ],
+  "answer": [
+   1,
+   2
+  ],
+  "explanation": "正确答案是BC。B项「以劳动力形式存在的资本」，C项「价值发生增殖的资本」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1238",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "不变资本是资本主义生产过程中：",
+  "options": [
+   "其价值转移到新产品中去的资本",
+   "以生产资料形式存在的资本",
+   "价值发生增殖的资本",
+   "价值量不变的资本"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "正确答案是ABD。A项「其价值转移到新产品中去的资本」，B项「以生产资料形式存在的资本」，D项「价值量不变的资本」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1239",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "反映资本家对工人的剥削程度的比率公式是：",
+  "options": [
+   "剩余劳动与必要劳动的比率",
+   "剩余劳动时间与必要劳动时间的比率",
+   "剩余价值与可变资本的比率",
+   "剩余价值与全部预付资本的比率"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "正确答案是ABC。A项「剩余劳动与必要劳动的比率」，B项「剩余劳动时间与必要劳动时间的比率」，C项「剩余价值与可变资本的比率」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1240",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "相对剩余价值生产是通过下列办法实现的：",
+  "options": [
+   "缩短必要劳动时间，降低劳动力商品价值",
+   "降低生活资料价值",
+   "提高全社会劳动生产率",
+   "延长工人劳动时间"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "正确答案是ABC。A项「缩短必要劳动时间，降低劳动力商品价值」，B项「降低生活资料价值」，C项「提高全社会劳动生产率」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1241",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "相对剩余价值同超额剩余价值的关系是：",
+  "options": [
+   "超额剩余价值生产是变相的相对剩余价值生产",
+   "超额剩余价值、相对剩余价值的产生都要求劳动生产率的提高",
+   "超额剩余价值通常是暂时的，而相对剩余价值是比较持久的",
+   "超额剩余价值为少数资本家所获得，相对剩余价值为整个资本家阶级普遍获得"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「超额剩余价值生产是变相的相对剩余价值生产」，B项「超额剩余价值、相对剩余价值的产生都要求劳动生产率的提高」，C项「超额剩余价值通常是暂时的，而相对剩余价值是比较持久的」，D项「超额剩余价值为少数资本家所获得，相对剩余价值为整个资本家阶级普遍获得」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1242",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "在资本主义制度下，社会劳动生产率的提高会导致：",
+  "options": [
+   "商品价值下降",
+   "劳动力价值下降",
+   "必要劳动时间缩短",
+   "相对剩余价值增加"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「商品价值下降」，B项「劳动力价值下降」，C项「必要劳动时间缩短」，D项「相对剩余价值增加」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1243",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "二战后，发达资本主义国家工人工作日有所缩短，这表明：",
+  "options": [
+   "对工人剥削程度有所减轻",
+   "劳动生产率明显提高",
+   "必要劳动时间大为缩短",
+   "相对剩余价值成为主要剥削形式"
+  ],
+  "answer": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是BCD。B项「劳动生产率明显提高」，C项「必要劳动时间大为缩短」，D项「相对剩余价值成为主要剥削形式」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1244",
+  "type": "multi",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "资本积累规模的大小取决于：",
+  "options": [
+   "对工人的剥削程度",
+   "资本家垫付资本的大小",
+   "所用资本和所费资本之间的差额",
+   "劳动生产率的高低 ，错的打“×”）"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "正确答案是ABCD。A项「对工人的剥削程度」，B项「资本家垫付资本的大小」，C项「所用资本和所费资本之间的差额」，D项「劳动生产率的高低 ，错的打“×”）」，均符合题意。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1245",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20197,7 +27997,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q897",
+  "id": "q1246",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20217,7 +28017,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q898",
+  "id": "q1247",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20237,7 +28037,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q899",
+  "id": "q1248",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20257,7 +28057,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q900",
+  "id": "q1249",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20277,7 +28077,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q901",
+  "id": "q1250",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20297,7 +28097,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q902",
+  "id": "q1251",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20317,7 +28117,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q903",
+  "id": "q1252",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20337,7 +28137,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q904",
+  "id": "q1253",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20357,7 +28157,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q905",
+  "id": "q1254",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20377,7 +28177,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q906",
+  "id": "q1255",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20397,7 +28197,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q907",
+  "id": "q1256",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20417,7 +28217,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q908",
+  "id": "q1257",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20437,7 +28237,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q909",
+  "id": "q1258",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20457,7 +28257,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q910",
+  "id": "q1259",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20477,7 +28277,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q911",
+  "id": "q1260",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20497,7 +28297,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q912",
+  "id": "q1261",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20517,7 +28317,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q913",
+  "id": "q1262",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20537,7 +28337,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q914",
+  "id": "q1263",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20557,7 +28357,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q915",
+  "id": "q1264",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20577,7 +28377,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q916",
+  "id": "q1265",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20597,7 +28397,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q917",
+  "id": "q1266",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20617,7 +28417,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q918",
+  "id": "q1267",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20637,7 +28437,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q919",
+  "id": "q1268",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20657,7 +28457,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q920",
+  "id": "q1269",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20677,7 +28477,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q921",
+  "id": "q1270",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20697,7 +28497,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q922",
+  "id": "q1271",
   "type": "judge",
   "chapter": 4,
   "chapterName": "第四章 资本主义的本质及规律",
@@ -20717,7 +28517,267 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q923",
+  "id": "q1272",
+  "type": "judge",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "任何物质产品的生产都是商品生产。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1273",
+  "type": "judge",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "资本主义生产过程是劳动过程和价值形成过程的统一。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1274",
+  "type": "judge",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "相对剩余价值是超额剩余价值产生的前提。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1275",
+  "type": "judge",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "资本的原始积累和资本积累一样都是把剩余价值资本化。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1276",
+  "type": "judge",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品经济存在的两个基本条件是劳动者和生产资料。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1277",
+  "type": "judge",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品是用来交换的劳动产品，但劳动产品不一定是商品。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1278",
+  "type": "judge",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "超额剩余价值的产生是全社会提高劳动生产率的结果。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1279",
+  "type": "judge",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "生产资料资本主义私人占有和生产社会化之间的矛盾是资本主义的基本矛盾。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1280",
+  "type": "judge",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "使用价值是交换价值的物质承担者。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1281",
+  "type": "judge",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "资本不是一种物，而是一种以物为媒介的人和人之间的社会关系。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1282",
+  "type": "judge",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "具体劳动和抽象劳动是同一劳动过程的两个方面。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1283",
+  "type": "judge",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "商品的价值量与劳动生产率成反比，因此，个别企业提高劳动生产率，就会降低他所生产的商品的价值量，这对他是不利的。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "×。题干表述错误，与马克思主义基本原理不符。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1284",
+  "type": "judge",
+  "chapter": 4,
+  "chapterName": "第四章 资本主义的本质及规律",
+  "section": "",
+  "stem": "价值不是劳动产品所固有的自然属性，而是商品特有的社会属性。",
+  "options": [
+   "正确",
+   "错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "pdf"
+ },
+ {
+  "id": "q1285",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -20739,7 +28799,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q924",
+  "id": "q1286",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -20761,7 +28821,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q925",
+  "id": "q1287",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -20783,7 +28843,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q926",
+  "id": "q1288",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -20805,7 +28865,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q927",
+  "id": "q1289",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -20827,7 +28887,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q928",
+  "id": "q1290",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -20849,7 +28909,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q929",
+  "id": "q1291",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -20871,7 +28931,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q930",
+  "id": "q1292",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -20893,7 +28953,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q931",
+  "id": "q1293",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -20915,7 +28975,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q932",
+  "id": "q1294",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -20937,7 +28997,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q933",
+  "id": "q1295",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -20959,7 +29019,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q934",
+  "id": "q1296",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -20981,7 +29041,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q935",
+  "id": "q1297",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21003,7 +29063,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q936",
+  "id": "q1298",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21025,7 +29085,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q937",
+  "id": "q1299",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21047,7 +29107,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q938",
+  "id": "q1300",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21069,7 +29129,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q939",
+  "id": "q1301",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21091,7 +29151,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q940",
+  "id": "q1302",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21113,7 +29173,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q941",
+  "id": "q1303",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21135,7 +29195,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q942",
+  "id": "q1304",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21157,7 +29217,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q943",
+  "id": "q1305",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21179,7 +29239,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q944",
+  "id": "q1306",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21201,7 +29261,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q945",
+  "id": "q1307",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21223,7 +29283,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q946",
+  "id": "q1308",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21245,7 +29305,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q947",
+  "id": "q1309",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21267,7 +29327,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q948",
+  "id": "q1310",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21289,7 +29349,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q949",
+  "id": "q1311",
   "type": "single",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21311,7 +29371,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q950",
+  "id": "q1312",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21335,7 +29395,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q951",
+  "id": "q1313",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21359,7 +29419,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q952",
+  "id": "q1314",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21383,7 +29443,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q953",
+  "id": "q1315",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21407,7 +29467,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q954",
+  "id": "q1316",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21431,7 +29491,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q955",
+  "id": "q1317",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21455,7 +29515,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q956",
+  "id": "q1318",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21479,7 +29539,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q957",
+  "id": "q1319",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21504,7 +29564,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q958",
+  "id": "q1320",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21528,7 +29588,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q959",
+  "id": "q1321",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21552,7 +29612,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q960",
+  "id": "q1322",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21577,7 +29637,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q961",
+  "id": "q1323",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21602,7 +29662,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q962",
+  "id": "q1324",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21627,7 +29687,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q963",
+  "id": "q1325",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21652,7 +29712,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q964",
+  "id": "q1326",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21677,7 +29737,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q965",
+  "id": "q1327",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21702,7 +29762,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q966",
+  "id": "q1328",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21727,7 +29787,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q967",
+  "id": "q1329",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21751,7 +29811,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q968",
+  "id": "q1330",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21775,7 +29835,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q969",
+  "id": "q1331",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21800,7 +29860,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q970",
+  "id": "q1332",
   "type": "multi",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21824,7 +29884,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q971",
+  "id": "q1333",
   "type": "judge",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21844,7 +29904,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q972",
+  "id": "q1334",
   "type": "judge",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21864,7 +29924,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q973",
+  "id": "q1335",
   "type": "judge",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21884,7 +29944,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q974",
+  "id": "q1336",
   "type": "judge",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21904,7 +29964,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q975",
+  "id": "q1337",
   "type": "judge",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21924,7 +29984,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q976",
+  "id": "q1338",
   "type": "judge",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21944,7 +30004,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q977",
+  "id": "q1339",
   "type": "judge",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21964,7 +30024,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q978",
+  "id": "q1340",
   "type": "judge",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -21984,7 +30044,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q979",
+  "id": "q1341",
   "type": "judge",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -22004,7 +30064,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q980",
+  "id": "q1342",
   "type": "judge",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -22024,7 +30084,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q981",
+  "id": "q1343",
   "type": "judge",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -22044,7 +30104,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q982",
+  "id": "q1344",
   "type": "judge",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -22064,7 +30124,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q983",
+  "id": "q1345",
   "type": "judge",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -22084,7 +30144,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q984",
+  "id": "q1346",
   "type": "judge",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -22104,7 +30164,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q985",
+  "id": "q1347",
   "type": "judge",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -22124,7 +30184,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q986",
+  "id": "q1348",
   "type": "judge",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -22144,7 +30204,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q987",
+  "id": "q1349",
   "type": "judge",
   "chapter": 5,
   "chapterName": "第五章 资本主义的发展及其趋势",
@@ -22164,7 +30224,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q988",
+  "id": "q1350",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22186,7 +30246,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q989",
+  "id": "q1351",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22208,7 +30268,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q990",
+  "id": "q1352",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22230,7 +30290,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q991",
+  "id": "q1353",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22252,7 +30312,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q992",
+  "id": "q1354",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22274,7 +30334,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q993",
+  "id": "q1355",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22296,7 +30356,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q994",
+  "id": "q1356",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22318,7 +30378,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q995",
+  "id": "q1357",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22340,7 +30400,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q996",
+  "id": "q1358",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22362,7 +30422,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q997",
+  "id": "q1359",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22384,7 +30444,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q998",
+  "id": "q1360",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22406,7 +30466,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q999",
+  "id": "q1361",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22428,7 +30488,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1000",
+  "id": "q1362",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22450,7 +30510,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1001",
+  "id": "q1363",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22472,7 +30532,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1002",
+  "id": "q1364",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22494,7 +30554,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1003",
+  "id": "q1365",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22516,7 +30576,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1004",
+  "id": "q1366",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22538,7 +30598,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1005",
+  "id": "q1367",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22560,7 +30620,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1006",
+  "id": "q1368",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22582,7 +30642,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1007",
+  "id": "q1369",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22604,7 +30664,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1008",
+  "id": "q1370",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22626,7 +30686,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1009",
+  "id": "q1371",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22648,7 +30708,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1010",
+  "id": "q1372",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22670,7 +30730,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1011",
+  "id": "q1373",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22692,7 +30752,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1012",
+  "id": "q1374",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22714,7 +30774,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1013",
+  "id": "q1375",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22736,7 +30796,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1014",
+  "id": "q1376",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22758,7 +30818,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1015",
+  "id": "q1377",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22780,7 +30840,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1016",
+  "id": "q1378",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22802,7 +30862,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1017",
+  "id": "q1379",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22824,7 +30884,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1018",
+  "id": "q1380",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22846,7 +30906,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1019",
+  "id": "q1381",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22868,7 +30928,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1020",
+  "id": "q1382",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22890,7 +30950,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1021",
+  "id": "q1383",
   "type": "single",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22912,7 +30972,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1022",
+  "id": "q1384",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22936,7 +30996,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1023",
+  "id": "q1385",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22960,7 +31020,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1024",
+  "id": "q1386",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -22984,7 +31044,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1025",
+  "id": "q1387",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23009,7 +31069,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1026",
+  "id": "q1388",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23033,7 +31093,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1027",
+  "id": "q1389",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23057,7 +31117,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1028",
+  "id": "q1390",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23081,7 +31141,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1029",
+  "id": "q1391",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23106,7 +31166,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1030",
+  "id": "q1392",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23130,7 +31190,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1031",
+  "id": "q1393",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23154,7 +31214,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1032",
+  "id": "q1394",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23178,7 +31238,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1033",
+  "id": "q1395",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23202,7 +31262,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1034",
+  "id": "q1396",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23227,7 +31287,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1035",
+  "id": "q1397",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23251,7 +31311,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1036",
+  "id": "q1398",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23275,7 +31335,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1037",
+  "id": "q1399",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23299,7 +31359,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1038",
+  "id": "q1400",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23323,7 +31383,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1039",
+  "id": "q1401",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23347,7 +31407,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1040",
+  "id": "q1402",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23370,7 +31430,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1041",
+  "id": "q1403",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23395,7 +31455,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1042",
+  "id": "q1404",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23419,7 +31479,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1043",
+  "id": "q1405",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23442,7 +31502,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1044",
+  "id": "q1406",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23465,7 +31525,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1045",
+  "id": "q1407",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23490,7 +31550,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1046",
+  "id": "q1408",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23514,7 +31574,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1047",
+  "id": "q1409",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23537,7 +31597,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1048",
+  "id": "q1410",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23562,7 +31622,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1049",
+  "id": "q1411",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23586,7 +31646,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1050",
+  "id": "q1412",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23611,7 +31671,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1051",
+  "id": "q1413",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23634,7 +31694,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1052",
+  "id": "q1414",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23659,7 +31719,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1053",
+  "id": "q1415",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23683,7 +31743,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1054",
+  "id": "q1416",
   "type": "multi",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23707,7 +31767,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1055",
+  "id": "q1417",
   "type": "judge",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23727,7 +31787,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1056",
+  "id": "q1418",
   "type": "judge",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23747,7 +31807,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1057",
+  "id": "q1419",
   "type": "judge",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23767,7 +31827,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1058",
+  "id": "q1420",
   "type": "judge",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23787,7 +31847,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1059",
+  "id": "q1421",
   "type": "judge",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23807,7 +31867,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1060",
+  "id": "q1422",
   "type": "judge",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23827,7 +31887,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1061",
+  "id": "q1423",
   "type": "judge",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23847,7 +31907,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1062",
+  "id": "q1424",
   "type": "judge",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23867,7 +31927,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1063",
+  "id": "q1425",
   "type": "judge",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23887,7 +31947,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1064",
+  "id": "q1426",
   "type": "judge",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23907,7 +31967,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1065",
+  "id": "q1427",
   "type": "judge",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23927,7 +31987,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1066",
+  "id": "q1428",
   "type": "judge",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23947,7 +32007,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1067",
+  "id": "q1429",
   "type": "judge",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23967,7 +32027,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1068",
+  "id": "q1430",
   "type": "judge",
   "chapter": 6,
   "chapterName": "第六章 社会主义的发展及其规律",
@@ -23987,7 +32047,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1069",
+  "id": "q1431",
   "type": "single",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24009,7 +32069,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1070",
+  "id": "q1432",
   "type": "single",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24031,7 +32091,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1071",
+  "id": "q1433",
   "type": "single",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24053,7 +32113,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1072",
+  "id": "q1434",
   "type": "single",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24075,7 +32135,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1073",
+  "id": "q1435",
   "type": "single",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24097,7 +32157,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1074",
+  "id": "q1436",
   "type": "single",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24119,7 +32179,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1075",
+  "id": "q1437",
   "type": "single",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24141,7 +32201,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1076",
+  "id": "q1438",
   "type": "single",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24163,7 +32223,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1077",
+  "id": "q1439",
   "type": "single",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24185,7 +32245,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1078",
+  "id": "q1440",
   "type": "single",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24207,7 +32267,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1079",
+  "id": "q1441",
   "type": "single",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24229,7 +32289,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1080",
+  "id": "q1442",
   "type": "single",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24251,7 +32311,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1081",
+  "id": "q1443",
   "type": "single",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24273,7 +32333,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1082",
+  "id": "q1444",
   "type": "single",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24295,7 +32355,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1083",
+  "id": "q1445",
   "type": "single",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24317,7 +32377,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1084",
+  "id": "q1446",
   "type": "single",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24339,7 +32399,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1085",
+  "id": "q1447",
   "type": "single",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24361,7 +32421,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1086",
+  "id": "q1448",
   "type": "single",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24383,7 +32443,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1087",
+  "id": "q1449",
   "type": "multi",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24407,7 +32467,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1088",
+  "id": "q1450",
   "type": "multi",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24431,7 +32491,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1089",
+  "id": "q1451",
   "type": "multi",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24455,7 +32515,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1090",
+  "id": "q1452",
   "type": "multi",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24479,7 +32539,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1091",
+  "id": "q1453",
   "type": "multi",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24503,7 +32563,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1092",
+  "id": "q1454",
   "type": "multi",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24527,7 +32587,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1093",
+  "id": "q1455",
   "type": "multi",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24551,7 +32611,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1094",
+  "id": "q1456",
   "type": "multi",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24575,7 +32635,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1095",
+  "id": "q1457",
   "type": "multi",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24598,7 +32658,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1096",
+  "id": "q1458",
   "type": "multi",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24622,7 +32682,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1097",
+  "id": "q1459",
   "type": "multi",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24647,7 +32707,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1098",
+  "id": "q1460",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24667,7 +32727,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1099",
+  "id": "q1461",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24687,7 +32747,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1100",
+  "id": "q1462",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24707,7 +32767,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1101",
+  "id": "q1463",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24727,7 +32787,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1102",
+  "id": "q1464",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24747,7 +32807,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1103",
+  "id": "q1465",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24767,7 +32827,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1104",
+  "id": "q1466",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24787,7 +32847,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1105",
+  "id": "q1467",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24807,7 +32867,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1106",
+  "id": "q1468",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24827,7 +32887,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1107",
+  "id": "q1469",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24847,7 +32907,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1108",
+  "id": "q1470",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24867,7 +32927,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1109",
+  "id": "q1471",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24887,7 +32947,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q1110",
+  "id": "q1472",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24907,7 +32967,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1111",
+  "id": "q1473",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24927,7 +32987,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1112",
+  "id": "q1474",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24947,7 +33007,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1113",
+  "id": "q1475",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24967,7 +33027,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1114",
+  "id": "q1476",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -24987,7 +33047,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1115",
+  "id": "q1477",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",
@@ -25007,7 +33067,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q1116",
+  "id": "q1478",
   "type": "judge",
   "chapter": 7,
   "chapterName": "第七章 共产主义崇高理想及其最终实现",

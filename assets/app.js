@@ -952,6 +952,24 @@
     return wrap;
   }
 
+  /* ---------------- 水印 ---------------- */
+  var WM_TEXT = "马原刷题 · nh42s2o8 · 禁止转售";
+  var wmTimer = null;
+  function buildWatermark() {
+    var box = document.getElementById("wm");
+    if (!box) return;
+    var w = window.innerWidth || 375;
+    var h = window.innerHeight || 667;
+    var cols = Math.max(2, Math.ceil(w / 168) + 1);
+    var rows = Math.max(3, Math.ceil(h / 104) + 1);
+    var one = "<span>" + WM_TEXT + "</span>";
+    box.innerHTML = new Array(cols * rows + 1).join(one);
+  }
+  window.addEventListener("resize", function () {
+    clearTimeout(wmTimer);
+    wmTimer = setTimeout(buildWatermark, 200);
+  });
+
   /* ---------------- 启动 ---------------- */
   function boot() {
     if (!BANK.length) {
@@ -967,6 +985,7 @@
       q.answer = q.answer.map(Number);
       if (!Array.isArray(q.options)) q.options = [];
     });
+    buildWatermark();
     render();
   }
 

@@ -266,5 +266,6 @@ button,.opt,.chip,.tab,.wrong-item{touch-action:manipulation;-webkit-tap-highlig
   color:#3a352c; letter-spacing:.6px; white-space:nowrap;
   transform:rotate(-24deg); transform-origin:center;
 }
+.wm sub{ font-size:.7em; vertical-align:-.18em; letter-spacing:0; }
 @media (max-width:380px){ .wm{opacity:.095} .wm span{font-size:12px} }
 @media print{ .wm{opacity:.16} .wm span{font-size:13px} }

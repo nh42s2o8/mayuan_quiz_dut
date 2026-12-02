@@ -953,7 +953,7 @@
   }
 
   /* ---------------- 水印 ---------------- */
-  var WM_TEXT = "马原刷题 · nh42s2o8 · 禁止转售";
+  var WM_TEXT = "(NH<sub>4</sub>)<sub>2</sub>S<sub>2</sub>O<sub>8</sub> · 完全免费";
   var wmTimer = null;
   function buildWatermark() {
     var box = document.getElementById("wm");

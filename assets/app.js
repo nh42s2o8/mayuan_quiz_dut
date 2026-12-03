@@ -198,6 +198,30 @@
     startSession({ list: list, mode: "wrong", title: "错题重练（" + list.length + " 题）" });
   }
 
+  /* ---------------- 轻提示 ---------------- */
+  function flashTip() {
+    var el = document.querySelector ? document.querySelector(".multi-tip") : null;
+    if (!el) { toast("这是多选题，至少要选两项"); return; }
+    el.className = "hint multi-tip";
+    void el.offsetWidth;
+    el.className = "hint multi-tip flash";
+    clearTimeout(flashTip._t);
+    flashTip._t = setTimeout(function () { el.className = "hint multi-tip"; }, 900);
+  }
+  function toast(text) {
+    var el = document.getElementById("toast");
+    if (!el) {
+      el = document.createElement("div");
+      el.id = "toast";
+      el.className = "toast";
+      if (document.body) document.body.appendChild(el);
+    }
+    el.textContent = text;
+    el.className = "toast show";
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function () { el.className = "toast"; }, 1900);
+  }
+
   /* ---------------- 作答 ---------------- */
   function currentQ() {
     if (!session) return null;
@@ -222,6 +246,7 @@
     if (!q || session.judged[q.id]) return;
     var pick = session.picks[q.id] || [];
     if (!pick.length) return;
+    if (q.type === "multi" && pick.length < 2) { flashTip(); return; }
     var ok = sameSet(pick, q.answer);
     session.judged[q.id] = true;
     session.results = session.results || {};
@@ -572,12 +597,15 @@
     ]);
 
     if (!judged) {
-      var needSubmit = q.type === "multi" || true;
+      var multiShort = q.type === "multi" && pick.length === 1;
+      if (multiShort) {
+        card.appendChild(h("div", { class: "hint multi-tip", text: "这是多选题：需要选出全部正确项（至少两项），只选一项不会提交。" }));
+      }
       card.appendChild(h("div", { class: "answer-bar" }, [
         h("button", {
           class: "btn primary",
-          text: pick.length ? "提交答案 (Enter)" : "请选择答案",
-          disabled: pick.length === 0,
+          text: pick.length ? (multiShort ? "请再选一项" : "提交答案 (Enter)") : "请选择答案",
+          disabled: pick.length === 0 || multiShort,
           onclick: submitAnswer
         }),
         h("button", { class: "btn ghost small", text: "跳过", onclick: function () { session.idx++; save(); if (session.idx >= session.ids.length) finishSession(); else { scrollToCard = true; render(); } } })

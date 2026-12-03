@@ -269,3 +269,27 @@ button,.opt,.chip,.tab,.wrong-item{touch-action:manipulation;-webkit-tap-highlig
 .wm sub{ font-size:.7em; vertical-align:-.18em; letter-spacing:0; }
 @media (max-width:380px){ .wm{opacity:.095} .wm span{font-size:12px} }
 @media print{ .wm{opacity:.16} .wm span{font-size:13px} }
+
+
+/* ================= 轻提示 toast ================= */
+.toast{
+  position:fixed; left:50%; bottom:250px; z-index:9600;
+  transform:translateX(-50%) translateY(10px);
+  max-width:78vw; padding:10px 16px; border-radius:11px;
+  background:rgba(34,32,29,.94); color:#f6f2e9;
+  font-size:13.5px; line-height:1.45; text-align:center;
+  opacity:0; pointer-events:none; transition:opacity .18s ease, transform .18s ease;
+  box-shadow:0 6px 20px rgba(0,0,0,.18);
+}
+.toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
+.multi-tip{ margin:14px 0 0; color:#9a5b32; transition:color .15s; }
+.multi-tip.flash{ color:#b3261e; animation:tipFlash .5s ease; }
+@keyframes tipFlash{
+  0%,100%{ transform:translateX(0) }
+  20%{ transform:translateX(-4px) }
+  45%{ transform:translateX(4px) }
+  70%{ transform:translateX(-3px) }
+  90%{ transform:translateX(2px) }
+}
+
+@media print{ .toast{ display:none } }

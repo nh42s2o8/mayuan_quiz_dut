@@ -21,6 +21,7 @@
       wrong: {},
       stats: { answered: 0, correct: 0, chapters: {}, types: {} },
       seen: {},
+      qstat: {},
       session: null,
       settings: { autoRemove: true, shuffle: true },
       read: { marked: {}, pos: {}, auto: false }
@@ -35,12 +36,18 @@
       base.stats.chapters = (s.stats && s.stats.chapters) || {};
       base.stats.types = (s.stats && s.stats.types) || {};
       base.seen = s.seen || {};
+      base.qstat = s.qstat || {};
       base.session = s.session || null;
       base.settings = Object.assign(base.settings, s.settings || {});
       base.read = s.read || base.read;
       base.read.marked = (s.read && s.read.marked) || {};
       base.read.pos = (s.read && s.read.pos) || {};
       base.read.auto = !!base.read.auto;
+      Object.keys(base.seen).forEach(function (id) {
+        if (base.qstat[id]) return;
+        var n = base.seen[id] || 0;
+        base.qstat[id] = { n: n, ok: base.wrong[id] ? Math.max(n - 1, 0) : n, last: 0 };
+      });
       return base;
     } catch (e) {
       storageOK = false;
@@ -95,6 +102,28 @@
       var t = a[i]; a[i] = a[j]; a[j] = t;
     }
     return a;
+  }
+  /* 抽题权重：没做过最高，错题本次之，做对过的很低（还会随时间轻微回升） */
+  var DAY = 24 * 60 * 60 * 1000;
+  function qWeight(id) {
+    var st = store.qstat[id];
+    var w;
+    if (!st || !st.n) w = 3;
+    else if (store.wrong[id]) w = 2.2;
+    else {
+      var rate = st.ok / st.n;
+      if (rate >= 0.999) w = st.n >= 2 ? 0.12 : 0.3;   // 连对两次几乎不再出现
+      else w = 1.2 + 0.8 * (1 - rate);
+    }
+    if (st && st.last && Date.now() - st.last > 2 * DAY) w *= 1.3;
+    return w;
+  }
+  /* 加权无放回抽样：Efraimidis-Spirakis，key = random^(1/w)，按 key 降序 */
+  function weightedOrder(list) {
+    return list
+      .map(function (q) { return { q: q, k: Math.pow(Math.random(), 1 / qWeight(q.id)) }; })
+      .sort(function (a, b) { return b.k - a.k; })
+      .map(function (x) { return x.q; });
   }
   function pct(a, b) { return b > 0 ? Math.round((a / b) * 100) : 0; }
   function sameSet(a, b) {
@@ -171,7 +200,7 @@
     var plan = mixedPlan(list, limit);
     var out = [];
     TYPE_ORDER.forEach(function (t) {
-      var pool = shuffle(list.filter(function (q) { return q.type === t; }));
+      var pool = weightedOrder(list.filter(function (q) { return q.type === t; }));
       out = out.concat(pool.slice(0, plan[t]));
     });
     return out;
@@ -184,7 +213,7 @@
       (mixed ? "单选→多选→判断" : TYPE_NAME[ui.type]);
     var limit = ui.count === "all" ? 0 : ui.count;
     var chosen = mixed ? buildMixedList(list, limit)
-      : shuffle(list).slice(0, limit > 0 ? Math.min(limit, list.length) : list.length);
+      : weightedOrder(list).slice(0, limit > 0 ? Math.min(limit, list.length) : list.length);
     if (!chosen.length) { alert("当前筛选条件下没有题目，请换个范围试试。"); return; }
     startSession({ list: chosen, mode: "practice", title: title, ordered: true });
   }
@@ -263,6 +292,11 @@
     store.stats.types[tk].a += 1;
     if (ok) store.stats.types[tk].c += 1;
     store.seen[q.id] = (store.seen[q.id] || 0) + 1;
+    var qs = store.qstat[q.id] || { n: 0, ok: 0, last: 0 };
+    qs.n += 1;
+    if (ok) qs.ok += 1;
+    qs.last = Date.now();
+    store.qstat[q.id] = qs;
 
     if (!ok) {
       var w = store.wrong[q.id] || { count: 0, last: 0 };
@@ -526,11 +560,11 @@
       }),
       h("span", { class: "hint", text: (function () {
         if (ui.type !== "all") {
-          return "当前范围共 " + filtered.length + " 题，随机抽 " + (ui.count === "all" ? filtered.length : Math.min(ui.count, filtered.length)) + " 题" + (ui.freshOnly ? "（已排除做过的题）" : "");
+          return "当前范围共 " + filtered.length + " 题，随机抽 " + (ui.count === "all" ? filtered.length : Math.min(ui.count, filtered.length)) + " 题" + (ui.freshOnly ? "（已排除做过的题）" : "（优先抽没做过、做错的题）");
         }
         var plan = mixedPlan(filtered, ui.count === "all" ? 0 : ui.count);
         return "当前范围共 " + filtered.length + " 题，本次抽 " + plan.total + " 题：单选 " + plan.single +
-          " / 多选 " + plan.multi + " / 判断 " + plan.judge + "（按 单选→多选→判断 顺序）" + (ui.freshOnly ? "（已排除做过的题）" : "");
+          " / 多选 " + plan.multi + " / 判断 " + plan.judge + "（按 单选→多选→判断 顺序）" + (ui.freshOnly ? "（已排除做过的题）" : "（优先抽没做过、做错的题）");
       })() })
     ]);
     filterCard.appendChild(startRow);
@@ -970,7 +1004,7 @@
           class: "btn ghost small danger", text: "清空所有记录",
           onclick: function () {
             if (!confirm("将清空错题本、作答记录与统计，确定吗？")) return;
-            store.wrong = {}; store.stats = { answered: 0, correct: 0, chapters: {}, types: {} }; store.seen = {}; store.session = null;
+            store.wrong = {}; store.stats = { answered: 0, correct: 0, chapters: {}, types: {} }; store.seen = {}; store.qstat = {}; store.session = null;
             session = null; save(); render();
           }
         })

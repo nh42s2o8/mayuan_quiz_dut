@@ -329,7 +329,9 @@ button,.opt,.chip,.tab,.wrong-item{touch-action:manipulation;-webkit-tap-highlig
 [data-theme="dark"] .opt.selected{ background:#2e2718; border-color:var(--gold); box-shadow:0 0 0 1px rgba(210,164,92,.4) inset }
 [data-theme="dark"] .opt.selected .badge{ background:var(--gold); color:#171512; border-color:var(--gold) }
 [data-theme="dark"] .opt.correct .badge,[data-theme="dark"] .opt.wrong .badge{ color:#171512 }
-[data-theme="dark"] .opt .badge.mark,[data-theme="dark"] .opt.hide-answer .badge{ background:#282420 }
+[data-theme="dark"] .opt .badge.mark{ background:#2b2620; color:#cfc8b8; border-color:#453f36 }
+[data-theme="dark"] .opt.hide-answer .badge{ background:#282420; color:#b6ae9e; border-color:var(--line) }
+[data-theme="dark"] .opt.selected .badge.mark{ background:var(--gold); color:#171512; border-color:var(--gold) }
 [data-theme="dark"] .explain{ background:#1e1b16 }
 [data-theme="dark"] .explain p{ color:#cfc8b8 }
 [data-theme="dark"] .quote{ background:#241f19; color:#cfc8b8 }

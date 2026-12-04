@@ -14,6 +14,35 @@
   var TYPE_NAME = { single: "单选题", multi: "多选题", judge: "判断题" };
   var LETTERS = ["A", "B", "C", "D", "E", "F"];
 
+  /* ---------------- 主题 ---------------- */
+  var THEME_KEY = "mayuan-ui-theme";
+  function systemTheme() {
+    try { return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; }
+    catch (e) { return "light"; }
+  }
+  function currentTheme() {
+    var de = document.documentElement;
+    return de && de.getAttribute && de.getAttribute("data-theme") === "dark" ? "dark" : "light";
+  }
+  function readTheme() {
+    try { return localStorage.getItem(THEME_KEY) === "dark" ? "dark" : (localStorage.getItem(THEME_KEY) === "light" ? "light" : null); }
+    catch (e) { return null; }
+  }
+  function applyTheme(t) {
+    var dark = t === "dark";
+    var de = document.documentElement;
+    if (de && de.setAttribute) de.setAttribute("data-theme", dark ? "dark" : "light");
+    var m = document.querySelector && document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute("content", dark ? "#171512" : "#f6f2e9");
+  }
+  function saveTheme(t) {
+    try { localStorage.setItem(THEME_KEY, t); } catch (e) {}
+  }
+  function toggleTheme() {
+    var t = currentTheme() === "dark" ? "light" : "dark";
+    applyTheme(t); saveTheme(t); render();
+  }
+
   var storageOK = true;
   function loadStore() {
     var base = {
@@ -428,6 +457,16 @@
     }
   }
 
+  function themeButton() {
+    var dark = currentTheme() === "dark";
+    var label = dark ? "切换到浅色模式" : "切换到暗色模式";
+    return h("button", {
+      class: "theme-btn", type: "button", title: label, "aria-label": label,
+      text: dark ? "\u2600" : "\u263e",
+      onclick: toggleTheme
+    });
+  }
+
   function topbar() {
     var tabs = [
       ["home", "练习"],
@@ -440,6 +479,7 @@
         h("h1", { text: "马原刷题" }),
         h("div", { class: "sub", text: "《马克思主义基本原理》2023年版" })
       ]),
+      themeButton(),
       h("div", { class: "tabs" }, tabs.map(function (t) {
         return h("button", {
           class: "tab" + (ui.tab === t[0] || (ui.tab === "quiz" && t[0] === "home") || (ui.tab === "done" && t[0] === "home") ? " active" : ""),
@@ -1047,6 +1087,7 @@
       q.answer = q.answer.map(Number);
       if (!Array.isArray(q.options)) q.options = [];
     });
+    applyTheme(readTheme() || systemTheme());
     buildWatermark();
     render();
   }

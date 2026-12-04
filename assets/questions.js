@@ -8465,6 +8465,28 @@ window.QUESTION_BANK = [
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
   "section": "",
+  "stem": "发展在本质上是指（ ）。",
+  "options": [
+   "物质世界的一般变化",
+   "新事物的产生和旧事物的灭亡",
+   "同一事物的简单重复",
+   "事物的前进上升运动"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "发展的实质是新事物的产生和旧事物的灭亡（B）。A 把发展等同于一般变化（含倒退），C 是循环论，D 只是发展的一般定义（前进上升的运动），都不是对“本质上”的回答。",
+  "quote": "",
+  "page": 0,
+  "difficulty": 2,
+  "source": "mp"
+ },
+ {
+  "id": "q384",
+  "type": "single",
+  "chapter": 1,
+  "chapterName": "第一章 世界的物质性及发展规律",
+  "section": "",
   "stem": "在哲学史上第一次科学地对哲学基本问题作出完整概括和论证的是：",
   "options": [
    "黑格尔",
@@ -8482,7 +8504,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q384",
+  "id": "q385",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8504,7 +8526,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q385",
+  "id": "q386",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8526,7 +8548,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q386",
+  "id": "q387",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8548,7 +8570,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q387",
+  "id": "q388",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8570,7 +8592,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q388",
+  "id": "q389",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8592,29 +8614,29 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q389",
+  "id": "q390",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
   "section": "",
-  "stem": "人类意识是自然界长期发展的产物，它大致经历了以下三个决定性环节：",
+  "stem": "人类意识是自然界长期发展的产物，在其形成过程中依次经历了",
   "options": [
    "感觉、知觉、表象",
    "概念、判断、推理",
    "感性认识、理性认识、实践",
-   "刺激感应性、感觉和心理、意识"
+   "物质的反应特性、低等生物的刺激感应性、高等动物的感觉和心理"
   ],
   "answer": [
    3
   ],
-  "explanation": "正确答案是D。本题考查基本概念，正确选项为「刺激感应性、感觉和心理、意识」。",
+  "explanation": "人类意识的形成经历了三个决定性环节：由一切物质都具有的反应特性到低等生物的刺激感应性，由刺激感应性到动物的感觉和心理，由动物心理到人类意识。A、B 是感性认识和理性认识的形式，C 是认识过程的两次飞跃，都不是意识起源的环节。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
   "source": "pdf"
  },
  {
-  "id": "q390",
+  "id": "q391",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8636,7 +8658,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q391",
+  "id": "q392",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8658,7 +8680,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q392",
+  "id": "q393",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8680,7 +8702,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q393",
+  "id": "q394",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8702,7 +8724,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q394",
+  "id": "q395",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8724,7 +8746,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q395",
+  "id": "q396",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8746,7 +8768,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q396",
+  "id": "q397",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8768,7 +8790,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q397",
+  "id": "q398",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8790,7 +8812,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q398",
+  "id": "q399",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8812,7 +8834,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q399",
+  "id": "q400",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8834,7 +8856,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q400",
+  "id": "q401",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8856,7 +8878,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q401",
+  "id": "q402",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8878,7 +8900,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q402",
+  "id": "q403",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8900,7 +8922,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q403",
+  "id": "q404",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8922,7 +8944,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q404",
+  "id": "q405",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8944,7 +8966,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q405",
+  "id": "q406",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8966,7 +8988,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q406",
+  "id": "q407",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -8988,7 +9010,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q407",
+  "id": "q408",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9010,7 +9032,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q408",
+  "id": "q409",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9032,7 +9054,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q409",
+  "id": "q410",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9054,7 +9076,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q410",
+  "id": "q411",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9076,7 +9098,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q411",
+  "id": "q412",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9098,7 +9120,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q412",
+  "id": "q413",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9120,7 +9142,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q413",
+  "id": "q414",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9142,7 +9164,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q414",
+  "id": "q415",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9164,7 +9186,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q415",
+  "id": "q416",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9186,7 +9208,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q416",
+  "id": "q417",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9208,7 +9230,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q417",
+  "id": "q418",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9230,7 +9252,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q418",
+  "id": "q419",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9252,7 +9274,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q419",
+  "id": "q420",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9274,7 +9296,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q420",
+  "id": "q421",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9296,7 +9318,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q421",
+  "id": "q422",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9318,7 +9340,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q422",
+  "id": "q423",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9340,7 +9362,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q423",
+  "id": "q424",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9362,7 +9384,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q424",
+  "id": "q425",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9384,7 +9406,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q425",
+  "id": "q426",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9406,7 +9428,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q426",
+  "id": "q427",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9428,7 +9450,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q427",
+  "id": "q428",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9450,7 +9472,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q428",
+  "id": "q429",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9472,7 +9494,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q429",
+  "id": "q430",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9494,7 +9516,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q430",
+  "id": "q431",
   "type": "single",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9516,7 +9538,7 @@ window.QUESTION_BANK = [
   "source": "pdf"
  },
  {
-  "id": "q431",
+  "id": "q432",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9540,7 +9562,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q432",
+  "id": "q433",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9564,7 +9586,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q433",
+  "id": "q434",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9588,7 +9610,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q434",
+  "id": "q435",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9612,7 +9634,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q435",
+  "id": "q436",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9637,7 +9659,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q436",
+  "id": "q437",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9661,7 +9683,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q437",
+  "id": "q438",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9686,7 +9708,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q438",
+  "id": "q439",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9711,7 +9733,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q439",
+  "id": "q440",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9736,7 +9758,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q440",
+  "id": "q441",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9760,7 +9782,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q441",
+  "id": "q442",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9784,7 +9806,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q442",
+  "id": "q443",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9809,7 +9831,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q443",
+  "id": "q444",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9834,7 +9856,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q444",
+  "id": "q445",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9860,7 +9882,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q445",
+  "id": "q446",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9884,7 +9906,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q446",
+  "id": "q447",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9910,7 +9932,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q447",
+  "id": "q448",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9934,7 +9956,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q448",
+  "id": "q449",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9961,7 +9983,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q449",
+  "id": "q450",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -9985,7 +10007,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q450",
+  "id": "q451",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10010,7 +10032,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q451",
+  "id": "q452",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10035,7 +10057,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q452",
+  "id": "q453",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10061,7 +10083,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q453",
+  "id": "q454",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10088,7 +10110,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q454",
+  "id": "q455",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10114,7 +10136,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q455",
+  "id": "q456",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10139,7 +10161,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q456",
+  "id": "q457",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10164,7 +10186,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q457",
+  "id": "q458",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10190,7 +10212,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q458",
+  "id": "q459",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10217,7 +10239,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q459",
+  "id": "q460",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10241,7 +10263,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q460",
+  "id": "q461",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10266,7 +10288,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q461",
+  "id": "q462",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10292,7 +10314,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q462",
+  "id": "q463",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10317,7 +10339,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q463",
+  "id": "q464",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10342,7 +10364,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q464",
+  "id": "q465",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10366,7 +10388,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q465",
+  "id": "q466",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10391,7 +10413,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q466",
+  "id": "q467",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10415,7 +10437,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q467",
+  "id": "q468",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10431,17 +10453,16 @@ window.QUESTION_BANK = [
   "answer": [
    0,
    1,
-   2,
-   4
+   2
   ],
-  "explanation": "人与动物的区别在于：人的活动是有意识、有目的的，动物只是本能活动；人能制造工具从事生产劳动，动物不能；人能动地改造自然，动物只能消极适应。D、E表述不严谨：自然环境对人类社会仍有重要影响，动物活动也会引起自然界变化，但命题着眼于自觉能动性的有无。",
+  "explanation": "人的活动是有意识、有目的的，动物只是本能活动；人能制造工具从事生产劳动，动物不能；人能动地改造自然，动物只能消极适应，故 A、B、C 正确。D 把自然环境的决定作用一概而论、E 否认动物活动也会引起自然界变化，表述都不严谨。",
   "quote": "人类社会与自然界的不同主要在于，在自然界中一切都是自发产生的，而在人类社会中一切都打着人的意识的印记，是人有目的的实践活动的结果。",
   "page": 31,
   "difficulty": 2,
   "source": ""
  },
  {
-  "id": "q468",
+  "id": "q469",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10465,7 +10486,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q469",
+  "id": "q470",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10489,7 +10510,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q470",
+  "id": "q471",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10514,7 +10535,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q471",
+  "id": "q472",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10540,7 +10561,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q472",
+  "id": "q473",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10564,7 +10585,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q473",
+  "id": "q474",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10589,7 +10610,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q474",
+  "id": "q475",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10615,7 +10636,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q475",
+  "id": "q476",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10640,7 +10661,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q476",
+  "id": "q477",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10664,7 +10685,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q477",
+  "id": "q478",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10688,7 +10709,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q478",
+  "id": "q479",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10712,7 +10733,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q479",
+  "id": "q480",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10736,7 +10757,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q480",
+  "id": "q481",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10761,7 +10782,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q481",
+  "id": "q482",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10787,7 +10808,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q482",
+  "id": "q483",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10812,7 +10833,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q483",
+  "id": "q484",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10837,7 +10858,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q484",
+  "id": "q485",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10863,7 +10884,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q485",
+  "id": "q486",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10890,7 +10911,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q486",
+  "id": "q487",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10914,7 +10935,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q487",
+  "id": "q488",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10940,7 +10961,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q488",
+  "id": "q489",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10964,7 +10985,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q489",
+  "id": "q490",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -10988,7 +11009,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q490",
+  "id": "q491",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11003,16 +11024,17 @@ window.QUESTION_BANK = [
   ],
   "answer": [
    0,
-   2
+   2,
+   3
   ],
-  "explanation": "唯心主义的根本观点是精神第一性、物质第二性，精神是世界的本原，故A、C正确。B是不可知论；D讲的是唯心主义的认识路线，并不能概括一切唯心主义的本体论主张；E的绝对精神只是客观唯心主义的说法，不是一切唯心主义的共同观点。",
+  "explanation": "唯心主义都主张精神第一性、物质第二性，精神是世界的本原（A、C）；在认识论上也都坚持从思想和感觉到物的认识路线，即从精神到物质（D）。B 是不可知论；E 的“绝对精神”只是客观唯心主义的说法。",
   "quote": "一是存在和思维、物质和意识谁为本原的问题，即何者为第一性的问题；对这一问题的不同回答，形成了唯物主义和唯心主义两种根本对立的哲学派别。",
   "page": 26,
   "difficulty": 2,
   "source": ""
  },
  {
-  "id": "q491",
+  "id": "q492",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11036,7 +11058,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q492",
+  "id": "q493",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11062,7 +11084,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q493",
+  "id": "q494",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11086,7 +11108,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q494",
+  "id": "q495",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11113,7 +11135,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q495",
+  "id": "q496",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11139,7 +11161,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q496",
+  "id": "q497",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11163,7 +11185,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q497",
+  "id": "q498",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11188,7 +11210,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q498",
+  "id": "q499",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11213,7 +11235,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q499",
+  "id": "q500",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11238,7 +11260,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q500",
+  "id": "q501",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11264,7 +11286,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q501",
+  "id": "q502",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11290,7 +11312,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q502",
+  "id": "q503",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11317,7 +11339,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q503",
+  "id": "q504",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11343,7 +11365,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q504",
+  "id": "q505",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11367,7 +11389,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q505",
+  "id": "q506",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11392,7 +11414,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q506",
+  "id": "q507",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11416,7 +11438,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q507",
+  "id": "q508",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11440,7 +11462,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q508",
+  "id": "q509",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11463,7 +11485,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q509",
+  "id": "q510",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11487,7 +11509,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q510",
+  "id": "q511",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11511,7 +11533,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q511",
+  "id": "q512",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11535,7 +11557,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q512",
+  "id": "q513",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11559,7 +11581,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q513",
+  "id": "q514",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11583,7 +11605,7 @@ window.QUESTION_BANK = [
   "source": ""
  },
  {
-  "id": "q514",
+  "id": "q515",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11610,7 +11632,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q515",
+  "id": "q516",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11635,7 +11657,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q516",
+  "id": "q517",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11659,7 +11681,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q517",
+  "id": "q518",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11685,7 +11707,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q518",
+  "id": "q519",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11710,7 +11732,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q519",
+  "id": "q520",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11736,7 +11758,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q520",
+  "id": "q521",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11763,7 +11785,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q521",
+  "id": "q522",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11790,7 +11812,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q522",
+  "id": "q523",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11817,7 +11839,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q523",
+  "id": "q524",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11843,7 +11865,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q524",
+  "id": "q525",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11869,7 +11891,7 @@ window.QUESTION_BANK = [
   "source": "mp"
  },
  {
-  "id": "q525",
+  "id": "q526",
   "type": "multi",
   "chapter": 1,
   "chapterName": "第一章 世界的物质性及发展规律",
@@ -11888,29 +11910,6 @@ window.QUESTION_BANK = [
    4
   ],
   "explanation": "辩证的否定是事物的自我否定，是既克服又保留的扬弃，是发展环节和联系环节的统一。A、B是形而上学否定观。",
-  "quote": "",
-  "page": 0,
-  "difficulty": 2,
-  "source": "mp"
- },
- {
-  "id": "q526",
-  "type": "multi",
-  "chapter": 1,
-  "chapterName": "第一章 世界的物质性及发展规律",
-  "section": "",
-  "stem": "发展在本质上是指（ ）。",
-  "options": [
-   "物质世界的一般变化",
-   "新事物的产生和旧事物的灭亡",
-   "同一事物的简单重复",
-   "事物的前进上升运动"
-  ],
-  "answer": [
-   1,
-   3
-  ],
-  "explanation": "发展的实质是新事物的产生和旧事物的灭亡，是前进上升的运动。A把发展等同于一般变化（包括倒退），C是循环论。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -12552,9 +12551,10 @@ window.QUESTION_BANK = [
   ],
   "answer": [
    0,
-   2
+   2,
+   3
   ],
-  "explanation": "正确答案是AC。A项「根据实际情况，积极创造有利条件」，C项「从现实条件出发，尊重客观规律」，均符合题意。",
+  "explanation": "A、C、D 都强调从实际出发、尊重客观规律、具体情况具体分析，能够正确引导主观能动性的发挥。B“没有条件也要上”是忽视客观条件的主观蛮干。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -15346,9 +15346,9 @@ window.QUESTION_BANK = [
    "实践是检验认识的真理性的唯一标准"
   ],
   "answer": [
-   0
+   2
   ],
-  "explanation": "正确答案是A。本题考查基本概念，正确选项为「实践产生了认识的需要」。",
+  "explanation": "恩格斯这句话强调社会对技术的需要推动科学前进，说明实践的需要是认识发展的动力，即实践使认识得以产生和发展（C）。A、B、D 也都是实践对认识作用的表现，但与“需要推动”这一层意思最吻合的是 C。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -15676,9 +15676,9 @@ window.QUESTION_BANK = [
    "唯心主义经验论"
   ],
   "answer": [
-   1
+   0
   ],
-  "explanation": "正确答案是B。本题考查基本概念，正确选项为「辩证唯物主义反映论」。",
+  "explanation": "霍尔巴赫坚持认识起源于感觉、理智机能由感觉派生，属于唯物主义经验论（A）。他带有机械性，尚未达到以社会实践为基础的辩证唯物主义反映论（B），也不是唯理论（C）或唯心主义经验论（D）。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -16940,10 +16940,9 @@ window.QUESTION_BANK = [
   "answer": [
    0,
    2,
-   3,
    4
   ],
-  "explanation": "主体与客体的关系包括实践关系、认识关系、价值关系和审美关系。主从关系不是主体与客体关系的内涵。",
+  "explanation": "教材指出，实践的主体和客体相互作用的关系包括实践关系、认识关系和价值关系，其中实践关系是最根本的关系（A、C、E）。审美关系不在教材列举的三种关系之内。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -19068,12 +19067,12 @@ window.QUESTION_BANK = [
    "无产阶级和资产阶级的矛盾",
    "人民内部矛盾",
    "僵化的经济体制同先进的政治制度的矛盾",
-   "人民日益增长的物质文化需要同落后的社会生产力之间的矛盾"
+   "人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾"
   ],
   "answer": [
    3
   ],
-  "explanation": "社会主要矛盾是在一定发展阶段上处于支配地位、起主导作用的矛盾。教材指出我国社会主要矛盾已经转化为人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾，D是转化前的旧表述，但在四个选项中只有D反映需要与生产的矛盾性质，故保留并注明。A、B、C均不是主要矛盾。",
+  "explanation": "党的十九大指出，我国社会主要矛盾已经转化为人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾（D）。A 是过渡时期的矛盾，B 属于两类不同性质矛盾中的一类，C 不是主要矛盾的规范表述。",
   "quote": "社会主要矛盾是处于支配地位，在社会发展过程一定阶段上起主导作用的矛盾。社会主要矛盾的存在和发展，规定或影响着社会非主要矛盾的存在和发展。",
   "page": 155,
   "difficulty": 3,
@@ -19749,13 +19748,13 @@ window.QUESTION_BANK = [
   "options": [
    "从事物质资料生产的劳动者",
    "经济上占统治地位的阶级",
-   "物质资料生产方式",
+   "生产力",
    "作为阶级统治工具的国家"
   ],
   "answer": [
    2
   ],
-  "explanation": "物质资料生产方式是社会历史发展的决定力量，C 正确。A 劳动者是生产力中的首要因素，B 经济上占统治地位的阶级、D 国家都是一定生产方式之上的社会现象，本身要由生产方式来说明；把阶级或国家看作最终决定力量，就是唯心史观。",
+  "explanation": "生产力是社会发展的最终决定力量（C）。劳动者是生产力中最活跃的因素，但单讲劳动者不能涵盖生产的物质条件；阶级和国家都是一定生产方式之上的社会现象，本身要由生产方式来解释。",
   "quote": "在人们的社会物质生活条件中，生产方式是社会历史发展的决定力量。首先，物质生产活动及生产方式是人类社会赖以存在和发展的基础，是人类其他一切活动的首要前提。",
   "page": 127,
   "difficulty": 1,
@@ -27485,11 +27484,10 @@ window.QUESTION_BANK = [
   ],
   "answer": [
    0,
-   1,
    2,
    3
   ],
-  "explanation": "正确答案是ABCD。A项「使用价值是交换价值和价值的物质承担者」，B项「交换价值和价值寓于使用价值之中」，C项「价值是交换价值的基础和内容」，D项「交换价值是价值的表现形式」，均符合题意。",
+  "explanation": "使用价值是交换价值和价值的物质承担者（A）；价值是交换价值的基础和内容（C），交换价值是价值的表现形式（D）。B 不准确：交换价值是两种使用价值相交换的量的关系或比例，不能说它“寓于”使用价值之中。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -27606,10 +27604,9 @@ window.QUESTION_BANK = [
   "answer": [
    0,
    1,
-   2,
-   3
+   2
   ],
-  "explanation": "正确答案是ABCD。A项「商品的价值量由生产商品的社会必要劳动时间决定」，B项「商品交换以商品的价值量为基础」，C项「商品交换必须实行等价交换」，D项「商品价格围绕商品价值自发波动」，均符合题意。",
+  "explanation": "价值规律的主要内容和客观要求是：商品的价值量由生产商品的社会必要劳动时间决定，商品交换以价值量为基础，按照等价交换的原则进行（A、B、C）。D 价格围绕价值自发波动是价值规律的表现形式，不属于内容和要求本身。",
   "quote": "",
   "page": 0,
   "difficulty": 2,
@@ -28548,9 +28545,9 @@ window.QUESTION_BANK = [
    "错误"
   ],
   "answer": [
-   0
+   1
   ],
-  "explanation": "√。题干表述正确，符合马克思主义基本原理。",
+  "explanation": "×。资本主义生产过程是劳动过程和价值增殖过程的统一；劳动过程和价值形成过程的统一是商品生产过程的一般表述，抽掉了资本主义生产的实质。",
   "quote": "",
   "page": 0,
   "difficulty": 2,

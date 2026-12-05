@@ -294,6 +294,12 @@ button,.opt,.chip,.tab,.wrong-item{touch-action:manipulation;-webkit-tap-highlig
 
 @media print{ .toast{ display:none } }
 
+
+/* ---------- 跨设备同步 ---------- */
+.sync-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.sync-code{margin-top:16px}
+.sync-code summary{cursor:pointer;font-size:13px;color:var(--ink-mute)}
+.sync-text{width:100%;margin-top:12px;font:12px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg2);color:var(--ink);resize:vertical}
 /* ================= 暗色模式 ================= */
 :root{ color-scheme:light }
 [data-theme="dark"]{

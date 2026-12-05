@@ -1050,8 +1050,188 @@
         })
       ])
     ]);
+    var syncCard = h("div", { class: "card" }, [
+      h("div", { class: "section-title", text: "跨设备同步" }),
+      h("div", { class: "hint", text: "做题进度存在这台设备的浏览器里，换手机、换电脑不会自动带过去。换设备时：旧设备点「导出进度」，把下载的文件发到新设备（微信「文件传输助手」就行），新设备点「导入进度」。" }),
+      h("div", { class: "sync-actions" }, [
+        h("button", { class: "btn small", text: "导出进度", onclick: exportProgress }),
+        h("button", { class: "btn ghost small", text: "导入进度", onclick: pickProgressFile })
+      ]),
+      h("details", { class: "sync-code" }, [
+        h("summary", { text: "也可以复制一段「同步码」（不方便传文件时用）" }),
+        h("div", { class: "sync-actions" }, [
+          h("button", { class: "btn ghost small", text: "生成同步码", onclick: makeSyncCode }),
+          h("button", { class: "btn ghost small", text: "复制同步码", onclick: copySyncCode }),
+          h("button", { class: "btn ghost small", text: "粘贴后恢复", onclick: restoreSyncCode })
+        ]),
+        h("textarea", { class: "sync-text", id: "syncText", rows: "4", placeholder: "点「生成同步码」，这里会出现一段文字，复制发到另一台设备；或者在别处复制的同步码粘贴到这里，再点「粘贴后恢复」" })
+      ])
+    ]);
+    wrap.appendChild(syncCard);
+
     wrap.appendChild(setCard);
     return wrap;
+  }
+
+  /* ---------------- 进度备份 / 跨设备同步 ---------------- */
+  function progressPayload() {
+    return {
+      app: "mayuan-quiz", version: 3, at: new Date().toISOString(),
+      wrong: store.wrong, stats: store.stats, seen: store.seen,
+      qstat: store.qstat, session: store.session,
+      read: { marked: store.read.marked, pos: store.read.pos, auto: store.read.auto },
+      settings: store.settings
+    };
+  }
+
+  function applyProgress(data) {
+    if (!data || typeof data !== "object" || !data.stats) return false;
+    store.wrong = data.wrong || {};
+    var st = data.stats || {};
+    store.stats = {
+      answered: st.answered || 0, correct: st.correct || 0,
+      chapters: st.chapters || {}, types: st.types || {}
+    };
+    store.seen = data.seen || {};
+    store.qstat = data.qstat || {};
+    store.session = data.session || null;
+    if (data.read) {
+      store.read.marked = data.read.marked || {};
+      store.read.pos = data.read.pos || {};
+      store.read.auto = !!data.read.auto;
+    }
+    if (data.settings) store.settings = Object.assign(store.settings, data.settings);
+    session = store.session;
+    save();
+    return true;
+  }
+
+  function progressFileName() {
+    var d = new Date();
+    var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+    return "马原刷题-进度-" + d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + "-" + pad(d.getHours()) + pad(d.getMinutes()) + ".json";
+  }
+
+  function exportProgress() {
+    try {
+      var blob = new Blob([JSON.stringify(progressPayload(), null, 2)], { type: "application/json" });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement("a");
+      a.href = url;
+      a.download = progressFileName();
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 5000);
+      toast("已导出，把下载的文件发到另一台设备再导入");
+    } catch (e) {
+      toast("导出失败，可能是浏览器限制了下载");
+    }
+  }
+
+  function pickProgressFile() {
+    var inp = document.createElement("input");
+    inp.type = "file";
+    inp.accept = ".json,application/json";
+    inp.onchange = function () {
+      var f = inp.files && inp.files[0];
+      if (!f) return;
+      var fr = new FileReader();
+      fr.onload = function () {
+        var data;
+        try { data = JSON.parse(String(fr.result)); }
+        catch (e) { toast("这不是导出的进度文件"); return; }
+        confirmImport(data);
+      };
+      fr.readAsText(f);
+    };
+    inp.click();
+  }
+
+  function confirmImport(data) {
+    var a = (data && data.stats && data.stats.answered) || 0;
+    var w = data && data.wrong ? Object.keys(data.wrong).length : 0;
+    var when = data && data.at ? String(data.at).slice(0, 10) : "";
+    var msg = "导入会覆盖本机当前的进度。" + "\n\n" + "将导入：累计作答 " + a + " 题、错题 " + w + " 道" + (when ? "（导出于 " + when + "）" : "") + "\n\n" + "继续吗？";
+    if (!confirm(msg)) return;
+    if (!applyProgress(data)) { toast("这份数据不完整，没有导入"); return; }
+    render();
+    toast("进度已导入");
+  }
+
+  function b64FromBytes(bytes) {
+    var s = "", chunk = 0x8000;
+    for (var i = 0; i < bytes.length; i += chunk) {
+      s += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
+    }
+    return btoa(s);
+  }
+  function bytesFromB64(str) {
+    var bin = atob(String(str).replace(/\s+/g, ""));
+    var out = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+
+  function makeSyncCode() {
+    var bytes = new TextEncoder().encode(JSON.stringify(progressPayload()));
+    var show = function (out) {
+      var box = document.getElementById("syncText");
+      if (box) { box.value = out; box.focus(); box.select(); }
+      toast("同步码已生成，复制后发到另一台设备");
+    };
+    try {
+      if (window.CompressionStream) {
+        var stream = new Blob([bytes]).stream().pipeThrough(new CompressionStream("deflate-raw"));
+        new Response(stream).arrayBuffer().then(function (buf) {
+          show("MYQ1:" + b64FromBytes(new Uint8Array(buf)));
+        }).catch(function () { show("MYQ0:" + b64FromBytes(bytes)); });
+        return;
+      }
+    } catch (e) { /* 回退 */ }
+    show("MYQ0:" + b64FromBytes(bytes));
+  }
+
+  function copySyncCode() {
+    var box = document.getElementById("syncText");
+    if (!box || !box.value) { toast("先点「生成同步码」"); return; }
+    var done = function () { toast("已复制，粘贴到微信发给自己就行"); };
+    var fallback = function () {
+      try { box.focus(); box.select(); document.execCommand("copy"); done(); }
+      catch (e) { toast("复制失败，请手动全选复制"); }
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(box.value).then(done, fallback);
+      return;
+    }
+    fallback();
+  }
+
+  function restoreSyncCode() {
+    var box = document.getElementById("syncText");
+    var raw = (box && box.value) || "";
+    var code = raw.trim();
+    if (!code) { toast("先把同步码粘贴到下面这个框里"); return; }
+    var m = /^(MYQ[01]):([\s\S]+)$/.exec(code);
+    var body = m ? m[2] : code;
+    var finish = function (bytes) {
+      var data;
+      try { data = JSON.parse(new TextDecoder().decode(bytes)); }
+      catch (e) { toast("同步码不完整或已损坏"); return; }
+      confirmImport(data);
+    };
+    var bytes;
+    try { bytes = bytesFromB64(body); }
+    catch (e) { toast("同步码格式不对"); return; }
+    if (m && m[1] === "MYQ1") {
+      if (!window.DecompressionStream) { toast("当前浏览器不支持这种同步码，请改用导出进度文件"); return; }
+      var stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("deflate-raw"));
+      new Response(stream).arrayBuffer().then(function (buf) {
+        finish(new Uint8Array(buf));
+      }).catch(function () { toast("同步码解压失败，可能复制时漏了字符"); });
+      return;
+    }
+    finish(bytes);
   }
 
   /* ---------------- 水印 ---------------- */
